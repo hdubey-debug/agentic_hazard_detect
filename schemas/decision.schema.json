@@ -1,0 +1,160 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "synthsite-kgxai-decision-v2",
+  "title": "CEO scene decision",
+  "description": "What the Opus 4.8 CEO (the Claude Code main loop) writes to artifacts/<id>/decision.json after reading every window's scene-description report. It is the FULL comprehensive scene in local ids: scenes, entities (with a neutral state and per-frame boxes), events, and a relations layer (spatial/causal/possession) — and NOTHING interpretive. There is no verdict and no hazard here: assemble_graph.py renumbers this into graph.json and then reads the hazard out of the topology with derive_reading.py. So the graph IS this scene, renumbered and grounded, and the danger is emergent.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["video_id", "scenes", "entities", "spatial"],
+  "properties": {
+    "video_id": {"type": "string", "minLength": 1},
+
+    "scenes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["local_id", "label", "time_range"],
+        "properties": {
+          "local_id": {"type": "string", "minLength": 1},
+          "label": {"type": "string", "minLength": 1},
+          "visible_cues": {"type": "string"},
+          "time_range": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "number", "minimum": 0}},
+          "asserted_by": {"type": "string"}
+        }
+      }
+    },
+
+    "entities": {
+      "type": "array",
+      "description": "Everything visible, each with its grounding boxes and a neutral visible state.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["local_id", "kind", "canonical_label", "scenes", "regions"],
+        "properties": {
+          "local_id": {"type": "string", "minLength": 1},
+          "kind": {"enum": ["worker", "load", "rigging", "crane", "machinery", "structure", "material", "vehicle", "other"]},
+          "canonical_label": {"type": "string", "minLength": 1},
+          "visible_attributes": {"type": "string"},
+          "state": {"type": "string", "description": "neutral visible state; for a load use 'suspended' | 'grounded' | 'unclear'"},
+          "first_s": {"type": "number", "minimum": 0},
+          "last_s": {"type": "number", "minimum": 0},
+          "scenes": {"type": "array", "minItems": 1, "items": {"type": "string"}, "description": "scene local_ids this entity appears in"},
+          "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+          "regions": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["frame_id", "t_s", "bbox"],
+              "properties": {
+                "frame_id": {"type": "integer", "minimum": 0},
+                "t_s": {"type": "number", "minimum": 0},
+                "bbox": {"type": "array", "minItems": 4, "maxItems": 4, "items": {"type": "number", "minimum": 0, "maximum": 1}},
+                "note": {"type": "string"}
+              }
+            }
+          },
+          "asserted_by": {"type": "string"}
+        }
+      }
+    },
+
+    "events": {
+      "type": "array",
+      "description": "Visible actions over time.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["local_id", "summary", "time_range"],
+        "properties": {
+          "local_id": {"type": "string"},
+          "label": {"type": "string"},
+          "summary": {"type": "string", "minLength": 1},
+          "participants": {
+            "type": "array",
+            "items": {
+              "type": "object", "additionalProperties": false,
+              "required": ["entity", "role"],
+              "properties": {"entity": {"type": "string"}, "role": {"enum": ["agent", "patient", "instrument"]}}
+            }
+          },
+          "time_range": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "number", "minimum": 0}},
+          "scenes": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+
+    "spatial": {
+      "type": "array",
+      "description": "GEOMETRIC positions only. Assert 'under' when a worker stands within the vertical column beneath an object — do NOT interpret it; the fall-zone reading is derived downstream.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["local_id", "subject", "object", "relation", "time_range"],
+        "properties": {
+          "local_id": {"type": "string"},
+          "subject": {"type": "string", "description": "entity local_id"},
+          "object": {"type": "string", "description": "entity local_id"},
+          "relation": {"enum": ["under", "over", "beside", "adjacent", "supports", "attached_to"]},
+          "time_range": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "number", "minimum": 0}},
+          "frame_id": {"type": "integer", "minimum": 0, "description": "the clearest frame the relation is visible on"},
+          "note": {"type": "string"},
+          "confidence": {"type": "number", "minimum": 0, "maximum": 1}
+        }
+      }
+    },
+
+    "causal": {
+      "type": "array",
+      "description": "Cause/effect between events; each carries evidence and a counterfactual.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["local_id", "cause", "effect", "type", "evidence", "counterfactual"],
+        "properties": {
+          "local_id": {"type": "string"},
+          "cause": {"type": "string", "description": "event local_id"},
+          "effect": {"type": "string", "description": "event local_id"},
+          "type": {"enum": ["causes", "enables", "interrupts"]},
+          "evidence": {"type": "string", "minLength": 1},
+          "counterfactual": {"type": "string", "minLength": 1},
+          "asserted_by": {"type": "string"}
+        }
+      }
+    },
+
+    "possession": {
+      "type": "array",
+      "description": "Control/handling between entities (crane hoists load, worker operates machine).",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["local_id", "controller", "controlled", "type"],
+        "properties": {
+          "local_id": {"type": "string"},
+          "controller": {"type": "string"},
+          "controlled": {"type": "string"},
+          "type": {"enum": ["hoists", "holds", "rigs", "operates", "carries"]},
+          "time_range": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "number", "minimum": 0}},
+          "description": {"type": "string"},
+          "asserted_by": {"type": "string"}
+        }
+      }
+    },
+
+    "refutation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["challenge", "resolution"],
+      "description": "The strongest challenge to a key VISIBLE fact of the scene (e.g. is that load really suspended?), and how the frames resolve it. Interpretation-free.",
+      "properties": {
+        "challenge": {"type": "string"},
+        "resolution": {"type": "string"}
+      }
+    }
+  }
+}

@@ -1,0 +1,158 @@
+/* synthsite-kgxai — demo-only styles. Inlined into the page's content block by
+   render_demo.py; the brand style.css and all gold-band chrome stay untouched. This is a
+   non-scrolling THREE-region app: a clip rail, a narrow side column (video + explainability
+   tags + the emergent reading), and a LARGE knowledge-graph column that gets most of the
+   room. Scoped under .vsx and reuses brand tokens (--accent, --ink, --paper, --surface,
+   --border, --sdsu-blue, --sdsu-yellow). No external asset references anywhere, so the MINT
+   self-containment scanner stays clean.
+
+   Functional screen colors (declared locally, the same discipline style.css uses for tints):
+   the node palette is neutral by KIND, and RED appears only where a hazard emerges — the
+   trigger subgraph — so danger is legible precisely because it is the exception. */
+
+/* ── make the page itself a fixed app viewport (this page only) ─────────────────── */
+body { overflow: hidden; }                 /* no page scroll — the app owns the viewport   */
+main { padding: 0; margin: 0; max-width: none; width: 100%; }
+.site-footer { display: none; }            /* suppressed for the app (chrome bytes untouched) */
+.to-top { display: none; }
+
+.vsx {
+  --vsx-danger: #c0392b;
+  --vsx-safe: var(--mint-green-deep, #0a7d3f);
+  --vsx-ink-dim: color-mix(in srgb, var(--ink) 62%, transparent);
+  --vsx-scene: #64748b;
+  --vsx-worker: var(--sdsu-blue, #0033a0);
+  --vsx-load: #b8860b;
+  --vsx-machine: #6b7280;
+  --vsx-struct: #94a3b8;
+  --vsx-event: #7b5ea7;
+  --vsx-edge: #cbd1d9;
+}
+
+/* ── app shell: [ rail | pane ] filling the viewport under the band ──────────────── */
+.vsx-app {
+  display: grid;
+  grid-template-columns: minmax(200px, 240px) 1fr;
+  height: calc(100vh - 150px);             /* JS overrides this precisely on load/resize   */
+  overflow: hidden;
+  background: var(--surface);
+  border-top: 2px solid var(--border);
+}
+
+/* ── left rail: the clip list ────────────────────────────────────────────────────── */
+.vsx-rail { overflow-y: auto; border-right: 2px solid var(--border); background: var(--paper); padding: 0.5rem; }
+.vsx-rail-group { font-size: var(--fs-xs); font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em;
+  color: var(--vsx-ink-dim); margin: 0.7rem 0.4rem 0.35rem; }
+.vsx-rail-group:first-child { margin-top: 0.2rem; }
+.vsx-clip { display: grid; grid-template-columns: 52px 1fr; gap: 0.5rem; align-items: center; width: 100%;
+  border: 2px solid transparent; border-radius: 10px; background: transparent; cursor: pointer; padding: 0.32rem;
+  text-align: left; margin-bottom: 0.15rem; }
+.vsx-clip:hover { background: var(--surface); }
+.vsx-clip.active { border-color: var(--accent); background: var(--surface); }
+.vsx-clip img { width: 52px; height: 33px; object-fit: cover; border-radius: 5px; background: #222; display: block; }
+.vsx-clip .cn { min-width: 0; }
+.vsx-clip .cid { font-weight: 800; font-size: var(--fs-xs); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.vsx-clip .csub { font-size: 0.66rem; color: var(--vsx-ink-dim); display: flex; gap: 0.3rem; align-items: center; }
+.vsx-dot { width: 0.5rem; height: 0.5rem; border-radius: 999px; flex: none; }
+.vsx-dot.haz { background: var(--vsx-danger); }
+.vsx-dot.safe { background: var(--vsx-safe); }
+
+/* ── right pane: [ side column | big graph ] ────────────────────────────────────── */
+.vsx-pane { display: grid; grid-template-columns: minmax(320px, 420px) 1fr; min-height: 0; min-width: 0; }
+
+.vsx-side { overflow-y: auto; border-right: 2px solid var(--border); padding: 0.75rem 0.85rem;
+  display: flex; flex-direction: column; gap: 0.55rem; background: var(--paper); }
+.vsx-title { font-weight: 800; font-size: var(--fs-h3); line-height: 1.1; }
+.vsx-sub { color: var(--vsx-ink-dim); font-size: var(--fs-xs); margin-top: -0.2rem; }
+.vsx-stage { position: relative; border-radius: 10px; overflow: hidden; border: 2px solid var(--border);
+  background: #111; line-height: 0; width: 100%; }
+.vsx-stage video { display: block; width: 100%; height: auto; max-height: 32vh; object-fit: contain; }
+.vsx-overlay { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+
+/* explainability tags (Counterfactual · Faithful · Grounded) — clickable */
+.vsx-tags { display: flex; gap: 0.35rem; flex-wrap: wrap; }
+.vsx-tag { font-size: var(--fs-xs); font-weight: 800; border-radius: 999px; padding: 0.28em 0.85em; cursor: pointer;
+  border: 2px solid var(--accent); background: var(--paper); color: var(--accent); }
+.vsx-tag:hover { background: var(--surface); }
+.vsx-tag.active { background: var(--accent); color: var(--paper); }
+.vsx-tag-note { font-size: var(--fs-xs); color: var(--vsx-ink-dim); min-height: 2.2em; line-height: 1.35;
+  border-left: 3px solid var(--accent); padding-left: 0.55rem; }
+
+/* the emergent reading chip */
+.vsx-reading { border: 2px solid var(--border); border-radius: 10px; padding: 0.6rem 0.75rem; background: var(--paper); }
+.vsx-reading.haz { border-color: var(--vsx-danger); }
+.vsx-reading.safe { border-color: var(--vsx-safe); }
+.vsx-reading .rv { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 900; font-size: 1rem; }
+.vsx-reading .rv .d { width: 0.62rem; height: 0.62rem; border-radius: 999px; }
+.vsx-reading.haz .rv { color: var(--vsx-danger); } .vsx-reading.haz .rv .d { background: var(--vsx-danger); }
+.vsx-reading.safe .rv { color: var(--vsx-safe); } .vsx-reading.safe .rv .d { background: var(--vsx-safe); }
+.vsx-reading .rnote { font-size: var(--fs-xs); color: var(--ink); margin: 0.4rem 0 0; line-height: 1.4; }
+.vsx-reading .rrow { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.55rem; }
+.vsx-chip { font-size: 0.68rem; font-weight: 700; border-radius: 999px; padding: 0.12em 0.6em;
+  border: 2px solid var(--border); color: var(--vsx-ink-dim); }
+.vsx-chip.ok { border-color: var(--vsx-safe); color: var(--vsx-safe); }
+.vsx-chip.bad { border-color: var(--sdsu-blue, #0033a0); color: var(--sdsu-blue, #0033a0); }
+.vsx-controls { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; }
+.vsx-jump { border: 2px solid var(--vsx-danger); color: var(--paper); background: var(--vsx-danger); font-weight: 800;
+  border-radius: 999px; padding: 0.36em 1em; cursor: pointer; font-size: var(--fs-xs); }
+.vsx-jump:disabled { border-color: var(--border); background: var(--surface); color: var(--vsx-ink-dim); cursor: default; }
+.vsx-caption { font-size: var(--fs-xs); font-style: italic; color: var(--vsx-ink-dim); line-height: 1.35; }
+
+/* ── graph area (the star): SVG fills; toolbar/legend/detail float over it ────────── */
+.vsx-graph-area { position: relative; min-height: 0; min-width: 0; overflow: hidden; background: var(--surface); }
+.vsx-kg { position: absolute; inset: 0; }
+.vsx-kg svg { display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+.vsx-kg svg.grabbing { cursor: grabbing; }
+.vsx-kg .edge { stroke: var(--vsx-edge); fill: none; }
+.vsx-kg .edge.trigger { stroke: var(--vsx-danger); }
+.vsx-kg .node { cursor: pointer; }
+.vsx-kg .node text { font-family: "Inter", system-ui, sans-serif; pointer-events: none; }
+.vsx-kg .node .halo { fill: none; stroke: var(--accent); stroke-width: 3; opacity: 0; }
+.vsx-kg .node.sel .halo { opacity: 1; }
+.vsx-kg .node.trigger .ring { stroke: var(--vsx-danger); stroke-width: 3; }
+
+.vsx-toolbar { position: absolute; top: 10px; left: 10px; right: 10px; z-index: 3; display: flex; gap: 0.35rem;
+  flex-wrap: wrap; align-items: center; }
+.vsx-toggle { font-size: 0.7rem; font-weight: 700; border-radius: 999px; padding: 0.2em 0.75em; cursor: pointer;
+  border: 2px solid var(--border); background: var(--paper); color: var(--vsx-ink-dim); display: inline-flex; align-items: center; gap: 0.3rem; }
+.vsx-toggle .sw { width: 0.55rem; height: 0.55rem; border-radius: 3px; background: currentColor; opacity: 0.85; }
+.vsx-toggle.on { color: var(--ink); border-color: var(--accent); background: var(--surface); }
+.vsx-toggle.off { opacity: 0.5; text-decoration: line-through; }
+.vsx-zoom { margin-left: auto; display: inline-flex; gap: 0.25rem; }
+.vsx-zoom button { width: 1.8rem; height: 1.8rem; border: 2px solid var(--border); background: var(--paper);
+  border-radius: 7px; font-weight: 800; cursor: pointer; color: var(--ink); line-height: 1; }
+.vsx-zoom button:hover { border-color: var(--accent); }
+
+.vsx-kg-detail { position: absolute; right: 14px; bottom: 14px; z-index: 3; width: min(320px, 40%); max-height: 66%;
+  overflow: auto; border: 2px solid var(--border); border-radius: 10px; padding: 0.75rem 0.85rem;
+  background: color-mix(in srgb, var(--paper) 94%, transparent); backdrop-filter: blur(2px); font-size: var(--fs-xs);
+  box-shadow: var(--shadow-sm); }
+.vsx-kg-detail h4 { margin: 0 0 0.35rem; font-size: var(--fs-sm); }
+.vsx-kg-detail .kv { margin: 0.22rem 0; }
+.vsx-kg-detail .kv b { color: var(--vsx-ink-dim); font-weight: 700; }
+.vsx-kg-detail .cf { border-left: 3px solid var(--accent); padding-left: 0.55rem; margin: 0.45rem 0; }
+.vsx-kg-detail .cf .cft { color: var(--vsx-ink-dim); font-style: italic; }
+
+.vsx-legend { position: absolute; left: 14px; bottom: 14px; z-index: 2; display: flex; flex-wrap: wrap; gap: 0.55rem;
+  font-size: 0.68rem; color: var(--vsx-ink-dim); max-width: 52%; }
+.vsx-legend span { display: inline-flex; align-items: center; gap: 0.25rem; }
+.vsx-legend span::before { content: ""; width: 0.62rem; height: 0.62rem; border-radius: 3px; background: var(--c, #999); }
+.vsx-legend .l-scene::before { background: var(--vsx-scene); }
+.vsx-legend .l-worker::before { background: var(--vsx-worker); }
+.vsx-legend .l-load::before { background: var(--vsx-load); }
+.vsx-legend .l-machine::before { background: var(--vsx-machine); }
+.vsx-legend .l-event::before { background: var(--vsx-event); }
+.vsx-legend .l-trigger::before { background: var(--vsx-danger); }
+
+/* ── narrow screens: stack rail / side / graph, allow scroll as a graceful fallback ── */
+@media (max-width: 900px) {
+  body { overflow: auto; }
+  .vsx-app { grid-template-columns: 1fr; height: auto; }
+  .vsx-rail { display: flex; gap: 0.4rem; overflow-x: auto; border-right: none; border-bottom: 2px solid var(--border); }
+  .vsx-rail-group { display: none; }
+  .vsx-clip { grid-template-columns: 44px 1fr; min-width: 180px; }
+  .vsx-pane { grid-template-columns: 1fr; }
+  .vsx-side { border-right: none; border-bottom: 2px solid var(--border); }
+  .vsx-stage video { max-height: 40vh; }
+  .vsx-graph-area { height: 72vh; }
+}

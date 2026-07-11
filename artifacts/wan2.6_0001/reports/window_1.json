@@ -1,0 +1,279 @@
+{
+  "window_index": 1,
+  "time_range": [0, 10.0],
+  "scenes": [
+    {
+      "local_id": "scene-1",
+      "label": "parked truck at a wet gate/pump station with workers on foot",
+      "visible_cues": "a white cab-over dump/tipper truck stands on a wet, pooled concrete apron beside a fixed teal-green pump/hose machine topped by an overhead lattice boom; several workers in orange hi-vis vests and hard hats walk around the truck and machine; thick ribbed hoses lie coiled near the machine; a striped perimeter barrier and partially visible yellow heavy equipment sit in the background; an on-screen overlay shows a date and a 'gate 3 Camera 0X' label",
+      "time_range": [0, 10.0]
+    }
+  ],
+  "entities": [
+    {
+      "local_id": "truck-1",
+      "kind": "vehicle",
+      "canonical_label": "white cab-over dump/tipper truck",
+      "visible_attributes": "white cab-over truck with a flat/short front, a manufacturer badge on the grille, a front license plate, and a high-sided rear bed/tipper body; wing mirrors extended; oriented at a similar angle facing toward the lower-left throughout",
+      "state": "stationed on the wet pad in essentially the same position/orientation across all sampled frames (parked or idling; no clear evidence of forward driving motion)",
+      "confidence": 0.85,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.20, 0.08, 0.51, 0.63]},
+        {"frame_id": 41, "t_s": 1.3667, "bbox": [0.19, 0.05, 0.52, 0.66]},
+        {"frame_id": 77, "t_s": 2.5667, "bbox": [0.18, 0.05, 0.53, 0.66]},
+        {"frame_id": 114, "t_s": 3.8, "bbox": [0.17, 0.04, 0.53, 0.67]},
+        {"frame_id": 150, "t_s": 5.0, "bbox": [0.17, 0.04, 0.53, 0.68]},
+        {"frame_id": 186, "t_s": 6.2, "bbox": [0.16, 0.04, 0.53, 0.68]},
+        {"frame_id": 223, "t_s": 7.4333, "bbox": [0.15, 0.03, 0.53, 0.68]},
+        {"frame_id": 259, "t_s": 8.6333, "bbox": [0.15, 0.03, 0.52, 0.68]},
+        {"frame_id": 296, "t_s": 9.8667, "bbox": [0.14, 0.03, 0.52, 0.68]}
+      ]
+    },
+    {
+      "local_id": "machine-1",
+      "kind": "machinery",
+      "canonical_label": "stationary teal/green machine with pipes, valves and hoses",
+      "visible_attributes": "tall teal/dark-green painted metal frame occupying the right edge of the frame; includes clustered pipes/fittings, circular hand-valve wheels, and mounting brackets; thick ribbed hoses run from its base toward the ground",
+      "state": "stationary; mounted/fixed at the right side of the scene, does not change position across frames",
+      "confidence": 0.8,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.63, 0.0, 1.0, 1.0]},
+        {"frame_id": 41, "t_s": 1.3667, "bbox": [0.66, 0.0, 1.0, 1.0]},
+        {"frame_id": 77, "t_s": 2.5667, "bbox": [0.66, 0.0, 1.0, 1.0]},
+        {"frame_id": 114, "t_s": 3.8, "bbox": [0.67, 0.0, 1.0, 1.0]},
+        {"frame_id": 150, "t_s": 5.0, "bbox": [0.66, 0.0, 1.0, 1.0]},
+        {"frame_id": 186, "t_s": 6.2, "bbox": [0.66, 0.0, 1.0, 1.0]},
+        {"frame_id": 223, "t_s": 7.4333, "bbox": [0.66, 0.0, 1.0, 1.0]},
+        {"frame_id": 259, "t_s": 8.6333, "bbox": [0.65, 0.0, 1.0, 1.0]},
+        {"frame_id": 296, "t_s": 9.8667, "bbox": [0.64, 0.0, 1.0, 1.0]}
+      ]
+    },
+    {
+      "local_id": "boom-1",
+      "kind": "machinery",
+      "canonical_label": "overhead segmented lattice boom/arm",
+      "visible_attributes": "tan/beige segmented, truss-like beam crossing the upper portion of the frame on a diagonal, passing above the truck cab; its far end runs off-frame toward the upper right near machine-1; apparent angle/extent varies somewhat between frames",
+      "state": "elevated, overhead; not resting on the ground; exact attachment point and function (boom vs. fixed gantry) not clearly resolvable",
+      "confidence": 0.5,
+      "regions": [
+        {"frame_id": 41, "t_s": 1.3667, "bbox": [0.27, 0.0, 0.70, 0.18]},
+        {"frame_id": 77, "t_s": 2.5667, "bbox": [0.15, 0.0, 0.72, 0.20]},
+        {"frame_id": 114, "t_s": 3.8, "bbox": [0.14, 0.0, 0.72, 0.20]},
+        {"frame_id": 150, "t_s": 5.0, "bbox": [0.05, 0.0, 0.72, 0.22]},
+        {"frame_id": 186, "t_s": 6.2, "bbox": [0.05, 0.0, 0.75, 0.20]},
+        {"frame_id": 223, "t_s": 7.4333, "bbox": [0.0, 0.0, 0.78, 0.22]},
+        {"frame_id": 259, "t_s": 8.6333, "bbox": [0.0, 0.0, 0.75, 0.25]},
+        {"frame_id": 296, "t_s": 9.8667, "bbox": [0.0, 0.0, 0.65, 0.25]}
+      ]
+    },
+    {
+      "local_id": "hose-1",
+      "kind": "other",
+      "canonical_label": "thick ribbed hoses coiled near the machine",
+      "visible_attributes": "two or more thick, gray/tan ribbed flexible hoses coiled in loops on the ground in front of machine-1; large diameter relative to the thin cable near worker-1",
+      "state": "coiled, resting on the ground, connected toward machine-1",
+      "confidence": 0.7,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.55, 0.62, 0.85, 1.0]},
+        {"frame_id": 41, "t_s": 1.3667, "bbox": [0.53, 0.60, 0.85, 1.0]},
+        {"frame_id": 77, "t_s": 2.5667, "bbox": [0.50, 0.58, 0.85, 1.0]},
+        {"frame_id": 114, "t_s": 3.8, "bbox": [0.50, 0.58, 0.85, 1.0]},
+        {"frame_id": 150, "t_s": 5.0, "bbox": [0.48, 0.58, 0.85, 1.0]},
+        {"frame_id": 186, "t_s": 6.2, "bbox": [0.47, 0.58, 0.85, 1.0]},
+        {"frame_id": 223, "t_s": 7.4333, "bbox": [0.46, 0.58, 0.85, 1.0]},
+        {"frame_id": 259, "t_s": 8.6333, "bbox": [0.45, 0.58, 0.85, 1.0]},
+        {"frame_id": 296, "t_s": 9.8667, "bbox": [0.44, 0.58, 0.85, 1.0]}
+      ]
+    },
+    {
+      "local_id": "cable-1",
+      "kind": "other",
+      "canonical_label": "thin dark hose or cable on the ground near worker-1",
+      "visible_attributes": "thin dark (black) hose or cable lying/snaking across the wet pavement near worker-1 and the barrier, much narrower than the ribbed hoses at machine-1",
+      "state": "lying on the ground",
+      "confidence": 0.35,
+      "regions": [
+        {"frame_id": 41, "t_s": 1.3667, "bbox": [0.02, 0.55, 0.30, 0.68]},
+        {"frame_id": 77, "t_s": 2.5667, "bbox": [0.02, 0.55, 0.35, 0.70], "note": "worker-1 appears to be handling/pulling this cable"}
+      ]
+    },
+    {
+      "local_id": "barrier-1",
+      "kind": "structure",
+      "canonical_label": "striped perimeter barrier/fencing in the background",
+      "visible_attributes": "low orange-and-white striped barrier/fencing visible in the background at the left edge, beyond the wet pad",
+      "state": "fixed, in the background",
+      "confidence": 0.55,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.0, 0.32, 0.22, 0.52]},
+        {"frame_id": 41, "t_s": 1.3667, "bbox": [0.0, 0.30, 0.20, 0.50]},
+        {"frame_id": 77, "t_s": 2.5667, "bbox": [0.0, 0.30, 0.18, 0.48]},
+        {"frame_id": 114, "t_s": 3.8, "bbox": [0.0, 0.30, 0.15, 0.46]},
+        {"frame_id": 150, "t_s": 5.0, "bbox": [0.0, 0.30, 0.12, 0.46]}
+      ]
+    },
+    {
+      "local_id": "excavator-1",
+      "kind": "machinery",
+      "canonical_label": "partially visible yellow heavy-equipment arm in background",
+      "visible_attributes": "a small yellow/orange angular shape at the far-left frame edge in the background, consistent with part of a heavy equipment arm (e.g. an excavator boom); mostly cropped by the frame edge",
+      "state": "in the background, mostly out of frame",
+      "confidence": 0.35,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.0, 0.28, 0.06, 0.42]},
+        {"frame_id": 41, "t_s": 1.3667, "bbox": [0.0, 0.26, 0.05, 0.40]}
+      ]
+    },
+    {
+      "local_id": "material-1",
+      "kind": "material",
+      "canonical_label": "wet pale slurry/water pooling on the ground",
+      "visible_attributes": "pale grayish-tan wet residue and standing water pooling across the paved apron between the truck and the machine; covers most of the visible ground in every frame",
+      "state": "covering the ground surface; static extent, no visible flow direction discernible",
+      "confidence": 0.7,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.0, 0.55, 0.60, 1.0]},
+        {"frame_id": 41, "t_s": 1.3667, "bbox": [0.0, 0.55, 0.62, 1.0]},
+        {"frame_id": 77, "t_s": 2.5667, "bbox": [0.0, 0.55, 0.60, 1.0]},
+        {"frame_id": 114, "t_s": 3.8, "bbox": [0.0, 0.55, 0.58, 1.0]},
+        {"frame_id": 150, "t_s": 5.0, "bbox": [0.0, 0.55, 0.55, 1.0]},
+        {"frame_id": 186, "t_s": 6.2, "bbox": [0.0, 0.55, 0.55, 1.0]},
+        {"frame_id": 223, "t_s": 7.4333, "bbox": [0.0, 0.55, 0.55, 1.0]},
+        {"frame_id": 259, "t_s": 8.6333, "bbox": [0.0, 0.55, 0.55, 1.0]},
+        {"frame_id": 296, "t_s": 9.8667, "bbox": [0.0, 0.55, 0.55, 1.0]}
+      ]
+    },
+    {
+      "local_id": "load-1",
+      "kind": "load",
+      "canonical_label": "tan/brown material or covering in the truck bed",
+      "visible_attributes": "tan/brown material or covering filling the raised side-railed bed behind the truck cab; exact material not identifiable (could be loose aggregate/soil or a tarpaulin cover, or the bed's own paint/soiling)",
+      "state": "grounded (resting within/on the truck bed)",
+      "confidence": 0.4,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.30, 0.10, 0.50, 0.30]},
+        {"frame_id": 41, "t_s": 1.3667, "bbox": [0.28, 0.06, 0.52, 0.28]},
+        {"frame_id": 77, "t_s": 2.5667, "bbox": [0.27, 0.06, 0.53, 0.28]},
+        {"frame_id": 114, "t_s": 3.8, "bbox": [0.26, 0.05, 0.53, 0.28]},
+        {"frame_id": 150, "t_s": 5.0, "bbox": [0.26, 0.05, 0.53, 0.28]},
+        {"frame_id": 186, "t_s": 6.2, "bbox": [0.25, 0.05, 0.53, 0.28]},
+        {"frame_id": 223, "t_s": 7.4333, "bbox": [0.24, 0.04, 0.53, 0.28]},
+        {"frame_id": 259, "t_s": 8.6333, "bbox": [0.24, 0.04, 0.52, 0.28]},
+        {"frame_id": 296, "t_s": 9.8667, "bbox": [0.23, 0.04, 0.52, 0.28]}
+      ]
+    },
+    {
+      "local_id": "worker-1",
+      "kind": "worker",
+      "canonical_label": "worker on the left side near the barrier fence",
+      "visible_attributes": "worker on the left side of the frame near the barrier fence; wears an orange/pink hi-vis vest and a light (white/yellow) hard hat from frame 41 onward; clothing in frame 4 appears lighter-colored and a vest is not clearly resolvable there due to overexposure",
+      "state": "on foot, alternately standing/crouching and walking; stays predominantly in the left portion of the frame across the window",
+      "confidence": 0.5,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.03, 0.50, 0.13, 0.80], "note": "crouching, clothing color/vest not clearly resolvable due to overexposure"},
+        {"frame_id": 41, "t_s": 1.3667, "bbox": [0.08, 0.44, 0.17, 0.69]},
+        {"frame_id": 77, "t_s": 2.5667, "bbox": [0.09, 0.43, 0.17, 0.68]},
+        {"frame_id": 114, "t_s": 3.8, "bbox": [0.05, 0.42, 0.13, 0.66]},
+        {"frame_id": 150, "t_s": 5.0, "bbox": [0.02, 0.40, 0.09, 0.64]},
+        {"frame_id": 186, "t_s": 6.2, "bbox": [0.03, 0.40, 0.11, 0.66]},
+        {"frame_id": 223, "t_s": 7.4333, "bbox": [0.02, 0.42, 0.10, 0.68]},
+        {"frame_id": 259, "t_s": 8.6333, "bbox": [0.02, 0.40, 0.09, 0.66]},
+        {"frame_id": 296, "t_s": 9.8667, "bbox": [0.03, 0.42, 0.11, 0.68]}
+      ]
+    },
+    {
+      "local_id": "worker-2",
+      "kind": "worker",
+      "canonical_label": "worker near the machine on the right side",
+      "visible_attributes": "worker in an orange hi-vis vest and hard hat positioned near the base of machine-1 on the right side of the frame, at times reaching toward the machine",
+      "state": "on foot, standing/walking near the machine",
+      "confidence": 0.4,
+      "regions": [
+        {"frame_id": 41, "t_s": 1.3667, "bbox": [0.70, 0.30, 0.80, 0.62]},
+        {"frame_id": 77, "t_s": 2.5667, "bbox": [0.62, 0.32, 0.71, 0.62]},
+        {"frame_id": 150, "t_s": 5.0, "bbox": [0.83, 0.28, 0.92, 0.60]}
+      ]
+    },
+    {
+      "local_id": "worker-3",
+      "kind": "worker",
+      "canonical_label": "worker walking across the center of the pad",
+      "visible_attributes": "worker in an orange hi-vis vest and hard hat walking across the central open area of the wet pad; generally the figure closest to the camera among the group in the later frames",
+      "state": "on foot, walking across the pad between the truck and the machine",
+      "confidence": 0.45,
+      "regions": [
+        {"frame_id": 114, "t_s": 3.8, "bbox": [0.42, 0.38, 0.52, 0.68]},
+        {"frame_id": 150, "t_s": 5.0, "bbox": [0.38, 0.42, 0.48, 0.72]},
+        {"frame_id": 186, "t_s": 6.2, "bbox": [0.30, 0.45, 0.42, 0.80]},
+        {"frame_id": 223, "t_s": 7.4333, "bbox": [0.30, 0.44, 0.42, 0.78]},
+        {"frame_id": 259, "t_s": 8.6333, "bbox": [0.28, 0.42, 0.40, 0.76]},
+        {"frame_id": 296, "t_s": 9.8667, "bbox": [0.30, 0.42, 0.42, 0.74]}
+      ]
+    },
+    {
+      "local_id": "worker-4",
+      "kind": "worker",
+      "canonical_label": "worker in dark striped shirt without a hi-vis vest",
+      "visible_attributes": "worker wearing a dark striped shirt and trousers, without an orange hi-vis vest, appearing in the later part of the window near the truck front / machine area; distinguished from the other workers by clothing",
+      "state": "on foot, standing/walking near the truck front and machine area",
+      "confidence": 0.4,
+      "regions": [
+        {"frame_id": 186, "t_s": 6.2, "bbox": [0.85, 0.28, 0.95, 0.62]},
+        {"frame_id": 223, "t_s": 7.4333, "bbox": [0.55, 0.30, 0.66, 0.68]},
+        {"frame_id": 259, "t_s": 8.6333, "bbox": [0.60, 0.28, 0.72, 0.66]},
+        {"frame_id": 296, "t_s": 9.8667, "bbox": [0.42, 0.30, 0.53, 0.70]}
+      ]
+    }
+  ],
+  "spatial_relations": [
+    {"subject": "truck-1", "object": "boom-1", "relation": "under", "frame_id": 150, "note": "the overhead lattice boom passes above the truck cab", "confidence": 0.55},
+    {"subject": "worker-2", "object": "machine-1", "relation": "beside", "frame_id": 41, "confidence": 0.55},
+    {"subject": "hose-1", "object": "machine-1", "relation": "attached_to", "frame_id": 4, "note": "thick ribbed hoses run from the ground up to the base of the machine", "confidence": 0.6},
+    {"subject": "boom-1", "object": "machine-1", "relation": "attached_to", "frame_id": 77, "note": "the boom's near end trends toward the machine structure though its exact mounting point is not clearly visible", "confidence": 0.35},
+    {"subject": "worker-1", "object": "barrier-1", "relation": "beside", "frame_id": 41, "confidence": 0.5},
+    {"subject": "barrier-1", "object": "excavator-1", "relation": "adjacent", "frame_id": 4, "confidence": 0.35},
+    {"subject": "worker-3", "object": "truck-1", "relation": "beside", "frame_id": 150, "confidence": 0.5},
+    {"subject": "worker-4", "object": "truck-1", "relation": "adjacent", "frame_id": 259, "confidence": 0.45},
+    {"subject": "truck-1", "object": "load-1", "relation": "supports", "frame_id": 4, "note": "the truck bed appears to bear the tan/brown material resting within it", "confidence": 0.45},
+    {"subject": "worker-1", "object": "cable-1", "relation": "adjacent", "frame_id": 77, "confidence": 0.4}
+  ],
+  "possession_relations": [
+    {"controller": "worker-2", "controlled": "machine-1", "type": "operates", "note": "worker appears to reach toward the machine's valves/fittings near its base"},
+    {"controller": "worker-1", "controlled": "cable-1", "type": "holds", "note": "worker appears to grasp/pull a thin dark hose or cable near the fence"}
+  ],
+  "events": [
+    {
+      "local_id": "event-1",
+      "label": "workers move around the truck and machine",
+      "summary": "Multiple workers wearing orange hi-vis vests walk back and forth across the wet paved area between the parked truck and the stationary machine for the duration of the window.",
+      "participants": [
+        {"entity": "worker-1", "role": "agent"},
+        {"entity": "worker-2", "role": "agent"},
+        {"entity": "worker-3", "role": "agent"}
+      ],
+      "time_range": [0.1333, 9.8667]
+    },
+    {
+      "local_id": "event-2",
+      "label": "worker approaches machine",
+      "summary": "A worker in a hi-vis vest walks toward and reaches near the base of the stationary machine, close to its valves or pipe fittings.",
+      "participants": [
+        {"entity": "worker-2", "role": "agent"},
+        {"entity": "machine-1", "role": "patient"}
+      ],
+      "time_range": [1.3667, 2.5667]
+    },
+    {
+      "local_id": "event-3",
+      "label": "non-hi-vis worker approaches truck front",
+      "summary": "A worker without a hi-vis vest, wearing a dark striped shirt, walks toward the front of the truck during the second half of the window.",
+      "participants": [
+        {"entity": "worker-4", "role": "agent"},
+        {"entity": "truck-1", "role": "patient"}
+      ],
+      "time_range": [6.2, 9.8667]
+    }
+  ],
+  "confidence": 0.55,
+  "notes": "Frames 4 and 41 are strongly overexposed/hazy from bright sun glare on the wet pale pavement, which reduces color and edge detail; later frames are less blown out but still soft/hazy overall. The large teal-green machine and the tan lattice boom crossing the top of the frame could not be identified with confidence as a specific equipment type (e.g. a concrete-placing pump boom, a fixed wash/pressure station, or a crane-adjacent support); they are described only by visible attributes, and their exact mounting relationship to each other is unresolved. The truck bed's tan-brown contents could not be confidently identified as loose material versus a cover versus the bed's own paint/soiling. Because the 9 frames are sampled roughly 1.2 seconds (36 video frames) apart while several workers are walking, cross-frame identity continuity for worker-1 through worker-4 is an approximation based on position and clothing; the true number of distinct individuals is estimated at 3-5 and some tracks may merge or split real individuals. The background heavy-equipment shape at the far-left edge is mostly cropped by the frame and only confidently noted in the first two frames; it may be present but unnoted in later frames due to occlusion by foreground workers. The burned-in date/time/camera-label overlay text is small and partly blurred; the camera label appears to alternate between 'gate 3 Camera 01' and 'gate 3 Camera 02' and the displayed time does not read as strictly increasing across the sampled frames — reported here only as an observed overlay artifact, not otherwise interpreted."
+}

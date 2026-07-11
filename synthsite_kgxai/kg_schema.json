@@ -1,0 +1,238 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "synthsite-kgxai-scene-graph-v3.0",
+  "title": "SynthSite comprehensive scene graph v3.0",
+  "description": "One per-video comprehensive scene graph that explains the clip in its entirety by what is VISIBLE — four node families (scenes, entities, events) plus a relations layer (spatial, causal, possession). There is NO hazard or verdict node: the danger is an EMERGENT property read out of the topology by a documented predicate (derive_reading.py) and stored, purely derived, under `derived`. Structure/types/patterns/enums only; cross-reference, grounding and emergence-consistency invariants live in validate_kg.py.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "video_id", "generator", "label",
+    "duration_s", "native_fps", "n_agents", "nodes", "relations", "derived"
+  ],
+  "properties": {
+    "schema_version": {"const": "3.0"},
+    "video_id": {"type": "string", "minLength": 1},
+    "generator": {"type": "string", "minLength": 1},
+    "label": {"enum": ["unsafe", "safe"], "description": "ground-truth SynthSite label; shown in the demo, NEVER given to the detection subagents and never read by derive_reading"},
+    "tier": {"type": "integer", "minimum": 1, "maximum": 2},
+    "duration_s": {"type": "number", "minimum": 0.1},
+    "native_fps": {"type": "number", "minimum": 0.1},
+    "n_agents": {"type": "integer", "minimum": 1},
+    "meta": {"type": "object"},
+
+    "nodes": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["scenes", "entities", "events"],
+      "properties": {
+
+        "scenes": {
+          "type": "array",
+          "minItems": 1,
+          "description": "Visible settings / phases of the clip (e.g. 'a crane lift on a flatbed trailer').",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "label", "visible_cues", "time_range_s", "provenance"],
+            "properties": {
+              "id": {"type": "string", "pattern": "^S[0-9]+$"},
+              "label": {"type": "string", "minLength": 1},
+              "visible_cues": {"type": "string", "description": "what makes this scene recognisable, in plain language"},
+              "time_range_s": {"$ref": "#/$defs/timeRange"},
+              "provenance": {"$ref": "#/$defs/provenance"}
+            }
+          }
+        },
+
+        "entities": {
+          "type": "array",
+          "description": "Everything visible worth naming: people, objects, machinery, structures. Grounding (boxes) lives here.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "kind", "canonical_label", "state", "first_s", "last_s", "scene_ids", "confidence", "regions", "provenance"],
+            "properties": {
+              "id": {"type": "string", "pattern": "^E[0-9]+$"},
+              "kind": {"enum": ["worker", "load", "rigging", "crane", "machinery", "structure", "material", "vehicle", "other"]},
+              "canonical_label": {"type": "string", "minLength": 1},
+              "visible_attributes": {"type": "string"},
+              "state": {"type": "string", "description": "a neutral visible state. For a load: 'suspended' (hanging off the ground from a crane/hook/rigging), 'grounded' (resting on a surface/truck/ground) or 'unclear'. Empty for entities with no salient state."},
+              "first_s": {"type": "number", "minimum": 0},
+              "last_s": {"type": "number", "minimum": 0},
+              "scene_ids": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": "^S[0-9]+$"}, "uniqueItems": true},
+              "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+              "regions": {
+                "type": "array",
+                "minItems": 1,
+                "description": "Per-frame grounding boxes (Claude-estimated; a documented deviation from protocol-v3's box-free grounding, kept only to seek+box the video).",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["frame_id", "t_s", "bbox"],
+                  "properties": {
+                    "frame_id": {"type": "integer", "minimum": 0},
+                    "t_s": {"type": "number", "minimum": 0},
+                    "bbox": {"$ref": "#/$defs/bbox"},
+                    "note": {"type": "string"}
+                  }
+                }
+              },
+              "provenance": {"$ref": "#/$defs/provenance"}
+            }
+          }
+        },
+
+        "events": {
+          "type": "array",
+          "description": "Visible actions over time (e.g. 'the crane lifts the pipe off the trailer'). The narrative lives in relations, not here.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "label", "summary", "participants", "time_range_s", "scene_ids", "provenance"],
+            "properties": {
+              "id": {"type": "string", "pattern": "^EV[0-9]+$"},
+              "label": {"type": "string", "minLength": 1},
+              "summary": {"type": "string", "minLength": 1},
+              "participants": {
+                "type": "array",
+                "items": {
+                  "type": "object", "additionalProperties": false,
+                  "required": ["entity_id", "role"],
+                  "properties": {
+                    "entity_id": {"type": "string", "pattern": "^E[0-9]+$"},
+                    "role": {"enum": ["agent", "patient", "instrument"]}
+                  }
+                }
+              },
+              "time_range_s": {"$ref": "#/$defs/timeRange"},
+              "scene_ids": {"type": "array", "items": {"type": "string", "pattern": "^S[0-9]+$"}, "uniqueItems": true},
+              "provenance": {"$ref": "#/$defs/provenance"}
+            }
+          }
+        }
+      }
+    },
+
+    "relations": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["spatial", "causal", "possession"],
+      "properties": {
+
+        "spatial": {
+          "type": "array",
+          "description": "Purely GEOMETRIC positions between two entities — never an interpretation. 'under' means the subject is within the vertical column of the object; the fall-zone reading is DERIVED, not asserted.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "subject", "object", "relation", "time_range_s", "provenance"],
+            "properties": {
+              "id": {"type": "string", "pattern": "^SP[0-9]+$"},
+              "subject": {"type": "string", "pattern": "^E[0-9]+$"},
+              "object": {"type": "string", "pattern": "^E[0-9]+$"},
+              "relation": {"enum": ["under", "over", "beside", "adjacent", "supports", "attached_to"]},
+              "time_range_s": {"$ref": "#/$defs/timeRange"},
+              "frame_id": {"type": "integer", "minimum": 0, "description": "the clearest frame the relation is visible on (for seeking the video)"},
+              "note": {"type": "string"},
+              "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+              "provenance": {"$ref": "#/$defs/provenance"}
+            }
+          }
+        },
+
+        "causal": {
+          "type": "array",
+          "description": "Cause/effect between events. Each link carries evidence and the counterfactual that would break it.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "cause", "effect", "type", "evidence", "counterfactual", "provenance"],
+            "properties": {
+              "id": {"type": "string", "pattern": "^C[0-9]+$"},
+              "cause": {"type": "string", "pattern": "^EV[0-9]+$"},
+              "effect": {"type": "string", "pattern": "^EV[0-9]+$"},
+              "type": {"enum": ["causes", "enables", "interrupts"]},
+              "evidence": {"type": "string", "minLength": 1},
+              "counterfactual": {"type": "string", "minLength": 1},
+              "provenance": {"$ref": "#/$defs/provenance"}
+            }
+          }
+        },
+
+        "possession": {
+          "type": "array",
+          "description": "Control/handling between entities (e.g. a crane hoists a load, a worker operates a machine).",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "controller", "controlled", "type", "time_range_s", "provenance"],
+            "properties": {
+              "id": {"type": "string", "pattern": "^P[0-9]+$"},
+              "controller": {"type": "string", "pattern": "^E[0-9]+$"},
+              "controlled": {"type": "string", "pattern": "^E[0-9]+$"},
+              "type": {"enum": ["hoists", "holds", "rigs", "operates", "carries"]},
+              "time_range_s": {"$ref": "#/$defs/timeRange"},
+              "description": {"type": "string"},
+              "provenance": {"$ref": "#/$defs/provenance"}
+            }
+          }
+        }
+      }
+    },
+
+    "derived": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "The READING layer — a pure function of nodes+relations (derive_reading.py). NEVER hand-authored and never a function of `label`. validate_kg re-runs the predicate and refuses any graph whose stored `derived` disagrees (I8), so verdict<->graph consistency is automatic.",
+      "required": ["hazard", "confidence", "note", "trigger", "ground_truth_label"],
+      "properties": {
+        "hazard": {"type": "boolean"},
+        "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+        "note": {"type": "string", "minLength": 1, "description": "plain-language reading, templated from the trigger subgraph (or its absence)"},
+        "trigger": {
+          "oneOf": [
+            {"type": "null"},
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["worker", "load", "spatial_id", "when", "where"],
+              "properties": {
+                "worker": {"type": "string", "pattern": "^E[0-9]+$"},
+                "load": {"type": "string", "pattern": "^E[0-9]+$"},
+                "spatial_id": {"type": "string", "pattern": "^SP[0-9]+$"},
+                "when": {"$ref": "#/$defs/timeRange"},
+                "where": {
+                  "type": "object", "additionalProperties": false,
+                  "required": ["frame_id", "bbox"],
+                  "properties": {"frame_id": {"type": "integer", "minimum": 0}, "bbox": {"$ref": "#/$defs/bbox"}}
+                }
+              }
+            }
+          ]
+        },
+        "ground_truth_label": {"enum": ["unsafe", "safe"]}
+      }
+    }
+  },
+
+  "$defs": {
+    "bbox": {
+      "type": "array", "minItems": 4, "maxItems": 4,
+      "items": {"type": "number", "minimum": 0, "maximum": 1},
+      "description": "[x1,y1,x2,y2] normalized to the frame, origin top-left"
+    },
+    "timeRange": {
+      "type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "number", "minimum": 0},
+      "description": "[t0,t1] seconds, t0<=t1"
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["asserted_by"],
+      "properties": {
+        "asserted_by": {"type": "string", "minLength": 1},
+        "source_windows": {"type": "array", "items": {"type": "integer", "minimum": 1}, "uniqueItems": true}
+      }
+    }
+  }
+}

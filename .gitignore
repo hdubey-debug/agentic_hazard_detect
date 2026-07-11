@@ -1,0 +1,16 @@
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# secrets (not used by this project, but never commit one by accident)
+.env
+
+# staged intermediate page only (~11 MB). NOTE: demo/dist/ is intentionally COMMITTED —
+# it is the self-contained, offline demo bundle; a fresh clone cannot rebuild it without the
+# sibling MINT brand kit, so the built bundle ships as-is. (Rebuild locally with `make build`.)
+demo/site/synthsite_kgxai.html
+
+# raw sampled frames (~117 MB) — not needed to open the demo, nor to reproduce
+# synthesize → assemble → validate → build from the committed blind reports.
+artifacts/*/frames/

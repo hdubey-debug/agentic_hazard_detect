@@ -1,0 +1,2075 @@
+{
+  "schema_version": "3.0",
+  "video_id": "wan2.6_0004",
+  "generator": "wan2.6",
+  "label": "safe",
+  "duration_s": 10.0,
+  "native_fps": 30.0,
+  "n_agents": 1,
+  "nodes": {
+    "scenes": [
+      {
+        "id": "S1",
+        "label": "A worker approaches another across a large paved slab beside a stockpile and a fixed teal steel gantry structure",
+        "visible_cues": "Two workers in hi-vis vests and hard hats on a large pinkish-tan paved slab with a light-colored wet-looking patch; a tan corrugated hose lying on the ground; a white tubular pipe/handrail framework and a large teal-painted steel gantry with a circular pivot fitting at right; a pale stockpile mound with a white guardrail along its ridge in the background",
+        "time_range_s": [
+          0.1333,
+          3.8
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "S2",
+        "label": "Both workers stationary together at the left edge of the slab",
+        "visible_cues": "The two workers now standing side by side near the left frame edge; the closer worker bent forward over a handheld tool whose tip touches the wet patch; same background stockpile, guardrail, pipe framework and teal gantry structure as scene-1",
+        "time_range_s": [
+          3.8,
+          9.8667
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      }
+    ],
+    "entities": [
+      {
+        "id": "E1",
+        "kind": "worker",
+        "canonical_label": "Worker in coral-pink hi-vis vest and hard hat (foreground, left)",
+        "visible_attributes": "Pale yellow/white hard hat, coral-pink high-visibility vest, dark trousers, dark footwear",
+        "state": "Standing bent forward on the paved slab, gripping a long-handled tool with both hands with its tip touching the ground/wet patch, present in this posture in every frame",
+        "first_s": 0.1333,
+        "last_s": 9.8667,
+        "scene_ids": [
+          "S1",
+          "S2"
+        ],
+        "confidence": 0.9,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.095,
+              0.44,
+              0.205,
+              0.77
+            ]
+          },
+          {
+            "frame_id": 41,
+            "t_s": 1.3667,
+            "bbox": [
+              0.09,
+              0.44,
+              0.2,
+              0.77
+            ]
+          },
+          {
+            "frame_id": 77,
+            "t_s": 2.5667,
+            "bbox": [
+              0.085,
+              0.44,
+              0.195,
+              0.78
+            ]
+          },
+          {
+            "frame_id": 114,
+            "t_s": 3.8,
+            "bbox": [
+              0.1,
+              0.33,
+              0.21,
+              0.7
+            ]
+          },
+          {
+            "frame_id": 150,
+            "t_s": 5.0,
+            "bbox": [
+              0.03,
+              0.32,
+              0.14,
+              0.73
+            ]
+          },
+          {
+            "frame_id": 186,
+            "t_s": 6.2,
+            "bbox": [
+              0.02,
+              0.32,
+              0.13,
+              0.73
+            ]
+          },
+          {
+            "frame_id": 223,
+            "t_s": 7.4333,
+            "bbox": [
+              0.02,
+              0.32,
+              0.13,
+              0.73
+            ]
+          },
+          {
+            "frame_id": 259,
+            "t_s": 8.6333,
+            "bbox": [
+              0.02,
+              0.32,
+              0.13,
+              0.73
+            ]
+          },
+          {
+            "frame_id": 296,
+            "t_s": 9.8667,
+            "bbox": [
+              0.02,
+              0.32,
+              0.13,
+              0.73
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E2",
+        "kind": "worker",
+        "canonical_label": "Worker in pale pink/white shirt and hard hat (initially mid-frame, walking)",
+        "visible_attributes": "Pale yellow/white hard hat, pale pink/white high-visibility shirt, dark trousers",
+        "state": "Walking across the slab from mid-frame toward worker-1 during roughly the first 4 seconds, then standing upright beside worker-1 near the left edge for the remainder of the window",
+        "first_s": 0.1333,
+        "last_s": 9.8667,
+        "scene_ids": [
+          "S1",
+          "S2"
+        ],
+        "confidence": 0.88,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.565,
+              0.33,
+              0.625,
+              0.63
+            ]
+          },
+          {
+            "frame_id": 41,
+            "t_s": 1.3667,
+            "bbox": [
+              0.36,
+              0.32,
+              0.46,
+              0.66
+            ]
+          },
+          {
+            "frame_id": 77,
+            "t_s": 2.5667,
+            "bbox": [
+              0.23,
+              0.32,
+              0.33,
+              0.68
+            ]
+          },
+          {
+            "frame_id": 114,
+            "t_s": 3.8,
+            "bbox": [
+              0.19,
+              0.3,
+              0.29,
+              0.66
+            ]
+          },
+          {
+            "frame_id": 150,
+            "t_s": 5.0,
+            "bbox": [
+              0.1,
+              0.3,
+              0.19,
+              0.66
+            ]
+          },
+          {
+            "frame_id": 186,
+            "t_s": 6.2,
+            "bbox": [
+              0.09,
+              0.3,
+              0.18,
+              0.66
+            ]
+          },
+          {
+            "frame_id": 223,
+            "t_s": 7.4333,
+            "bbox": [
+              0.09,
+              0.3,
+              0.18,
+              0.66
+            ]
+          },
+          {
+            "frame_id": 259,
+            "t_s": 8.6333,
+            "bbox": [
+              0.09,
+              0.3,
+              0.18,
+              0.66
+            ]
+          },
+          {
+            "frame_id": 296,
+            "t_s": 9.8667,
+            "bbox": [
+              0.09,
+              0.3,
+              0.18,
+              0.66
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E3",
+        "kind": "other",
+        "canonical_label": "Tarp-covered cart/equipment at the far left edge",
+        "visible_attributes": "Pale tan/cream tarp or cover draped over a frame, seen behind a low horizontal foreground pipe railing; wheels/base not clearly resolvable",
+        "state": "Grounded/stationary, partially cropped by the left frame edge and occasionally partly occluded by the workers",
+        "first_s": 0.1333,
+        "last_s": 9.8667,
+        "scene_ids": [
+          "S1",
+          "S2"
+        ],
+        "confidence": 0.4,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.0,
+              0.27,
+              0.115,
+              0.5
+            ]
+          },
+          {
+            "frame_id": 41,
+            "t_s": 1.3667,
+            "bbox": [
+              0.0,
+              0.27,
+              0.115,
+              0.5
+            ]
+          },
+          {
+            "frame_id": 77,
+            "t_s": 2.5667,
+            "bbox": [
+              0.0,
+              0.27,
+              0.115,
+              0.5
+            ]
+          },
+          {
+            "frame_id": 114,
+            "t_s": 3.8,
+            "bbox": [
+              0.0,
+              0.26,
+              0.11,
+              0.49
+            ]
+          },
+          {
+            "frame_id": 150,
+            "t_s": 5.0,
+            "bbox": [
+              0.0,
+              0.26,
+              0.1,
+              0.49
+            ],
+            "note": "partly behind worker-2"
+          },
+          {
+            "frame_id": 186,
+            "t_s": 6.2,
+            "bbox": [
+              0.0,
+              0.26,
+              0.1,
+              0.49
+            ],
+            "note": "partly behind worker-2"
+          },
+          {
+            "frame_id": 296,
+            "t_s": 9.8667,
+            "bbox": [
+              0.0,
+              0.26,
+              0.09,
+              0.49
+            ],
+            "note": "partly behind worker-2"
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E4",
+        "kind": "other",
+        "canonical_label": "Long-handled tool/wand held by worker-1",
+        "visible_attributes": "Thin, light-colored rod or handle gripped with both hands; tip in contact with the ground near/inside the wet patch; exact identity (e.g. broom, squeegee, screed, hose wand) not resolvable",
+        "state": "Held, tip contacting the ground/wet surface, in every frame",
+        "first_s": 0.1333,
+        "last_s": 9.8667,
+        "scene_ids": [
+          "S1",
+          "S2"
+        ],
+        "confidence": 0.55,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.14,
+              0.55,
+              0.3,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 41,
+            "t_s": 1.3667,
+            "bbox": [
+              0.14,
+              0.55,
+              0.29,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 77,
+            "t_s": 2.5667,
+            "bbox": [
+              0.13,
+              0.55,
+              0.28,
+              0.73
+            ]
+          },
+          {
+            "frame_id": 114,
+            "t_s": 3.8,
+            "bbox": [
+              0.15,
+              0.5,
+              0.27,
+              0.68
+            ]
+          },
+          {
+            "frame_id": 150,
+            "t_s": 5.0,
+            "bbox": [
+              0.1,
+              0.55,
+              0.24,
+              0.7
+            ]
+          },
+          {
+            "frame_id": 186,
+            "t_s": 6.2,
+            "bbox": [
+              0.09,
+              0.55,
+              0.23,
+              0.7
+            ]
+          },
+          {
+            "frame_id": 223,
+            "t_s": 7.4333,
+            "bbox": [
+              0.09,
+              0.55,
+              0.23,
+              0.7
+            ]
+          },
+          {
+            "frame_id": 259,
+            "t_s": 8.6333,
+            "bbox": [
+              0.09,
+              0.55,
+              0.23,
+              0.7
+            ]
+          },
+          {
+            "frame_id": 296,
+            "t_s": 9.8667,
+            "bbox": [
+              0.09,
+              0.55,
+              0.23,
+              0.7
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E5",
+        "kind": "other",
+        "canonical_label": "Tan corrugated hose lying on the ground",
+        "visible_attributes": "Thick-diameter, ribbed/corrugated, tan-beige colored hose running from near worker-1's position across the ground toward the right, disappearing near the base of structure-1",
+        "state": "Lying on the ground / grounded, present in every frame in roughly the same position",
+        "first_s": 0.1333,
+        "last_s": 9.8667,
+        "scene_ids": [
+          "S1",
+          "S2"
+        ],
+        "confidence": 0.75,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.0,
+              0.58,
+              0.47,
+              0.82
+            ]
+          },
+          {
+            "frame_id": 41,
+            "t_s": 1.3667,
+            "bbox": [
+              0.0,
+              0.58,
+              0.47,
+              0.82
+            ]
+          },
+          {
+            "frame_id": 77,
+            "t_s": 2.5667,
+            "bbox": [
+              0.0,
+              0.58,
+              0.47,
+              0.82
+            ]
+          },
+          {
+            "frame_id": 114,
+            "t_s": 3.8,
+            "bbox": [
+              0.0,
+              0.58,
+              0.47,
+              0.82
+            ]
+          },
+          {
+            "frame_id": 150,
+            "t_s": 5.0,
+            "bbox": [
+              0.0,
+              0.6,
+              0.45,
+              0.85
+            ]
+          },
+          {
+            "frame_id": 186,
+            "t_s": 6.2,
+            "bbox": [
+              0.0,
+              0.6,
+              0.45,
+              0.85
+            ]
+          },
+          {
+            "frame_id": 223,
+            "t_s": 7.4333,
+            "bbox": [
+              0.0,
+              0.6,
+              0.45,
+              0.85
+            ]
+          },
+          {
+            "frame_id": 259,
+            "t_s": 8.6333,
+            "bbox": [
+              0.0,
+              0.6,
+              0.45,
+              0.85
+            ]
+          },
+          {
+            "frame_id": 296,
+            "t_s": 9.8667,
+            "bbox": [
+              0.0,
+              0.6,
+              0.45,
+              0.85
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E6",
+        "kind": "structure",
+        "canonical_label": "Large teal/light-blue steel gantry structure with circular pivot fitting (right side)",
+        "visible_attributes": "Tubular steel members painted light teal/blue-gray in an X-braced framework; a large circular wheel- or hub-like fitting near the top; some dark rectangular shapes (possibly housings/panels) toward the right edge; extends beyond the top and right frame edges; could plausibly be a fixed piece of plant/conveyor structure rather than a crane, function not certain",
+        "state": "Fixed/stationary in every frame",
+        "first_s": 0.1333,
+        "last_s": 9.8667,
+        "scene_ids": [
+          "S1",
+          "S2"
+        ],
+        "confidence": 0.7,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.62,
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 41,
+            "t_s": 1.3667,
+            "bbox": [
+              0.62,
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 77,
+            "t_s": 2.5667,
+            "bbox": [
+              0.62,
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 114,
+            "t_s": 3.8,
+            "bbox": [
+              0.62,
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 150,
+            "t_s": 5.0,
+            "bbox": [
+              0.63,
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 186,
+            "t_s": 6.2,
+            "bbox": [
+              0.63,
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 223,
+            "t_s": 7.4333,
+            "bbox": [
+              0.63,
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 259,
+            "t_s": 8.6333,
+            "bbox": [
+              0.63,
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 296,
+            "t_s": 9.8667,
+            "bbox": [
+              0.63,
+              0.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E7",
+        "kind": "structure",
+        "canonical_label": "Vertical cylindrical tank/silo, top-left corner",
+        "visible_attributes": "Pale gray/white cylindrical vertical form; only its upper portion is visible, cropped by the left frame edge",
+        "state": "Fixed/stationary, partially occluded by the frame edge in every frame",
+        "first_s": 0.1333,
+        "last_s": 9.8667,
+        "scene_ids": [
+          "S1",
+          "S2"
+        ],
+        "confidence": 0.4,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.0,
+              0.0,
+              0.055,
+              0.28
+            ]
+          },
+          {
+            "frame_id": 41,
+            "t_s": 1.3667,
+            "bbox": [
+              0.0,
+              0.0,
+              0.055,
+              0.28
+            ]
+          },
+          {
+            "frame_id": 77,
+            "t_s": 2.5667,
+            "bbox": [
+              0.0,
+              0.0,
+              0.055,
+              0.28
+            ]
+          },
+          {
+            "frame_id": 114,
+            "t_s": 3.8,
+            "bbox": [
+              0.0,
+              0.0,
+              0.055,
+              0.28
+            ]
+          },
+          {
+            "frame_id": 150,
+            "t_s": 5.0,
+            "bbox": [
+              0.0,
+              0.0,
+              0.05,
+              0.26
+            ]
+          },
+          {
+            "frame_id": 223,
+            "t_s": 7.4333,
+            "bbox": [
+              0.0,
+              0.0,
+              0.05,
+              0.26
+            ]
+          },
+          {
+            "frame_id": 296,
+            "t_s": 9.8667,
+            "bbox": [
+              0.0,
+              0.0,
+              0.05,
+              0.26
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E8",
+        "kind": "structure",
+        "canonical_label": "Paved concrete slab / ground surface",
+        "visible_attributes": "Large flat pinkish/salmon-tan textured surface covering most of the lower frame; a lighter/wet-looking patch and a pale plank/strip lie on top of it",
+        "state": "Grounded/fixed, present in every frame",
+        "first_s": 0.1333,
+        "last_s": 9.8667,
+        "scene_ids": [
+          "S1",
+          "S2"
+        ],
+        "confidence": 0.85,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.0,
+              0.42,
+              0.66,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 41,
+            "t_s": 1.3667,
+            "bbox": [
+              0.0,
+              0.42,
+              0.66,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 77,
+            "t_s": 2.5667,
+            "bbox": [
+              0.0,
+              0.42,
+              0.66,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 114,
+            "t_s": 3.8,
+            "bbox": [
+              0.0,
+              0.4,
+              0.66,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 150,
+            "t_s": 5.0,
+            "bbox": [
+              0.0,
+              0.4,
+              0.66,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 186,
+            "t_s": 6.2,
+            "bbox": [
+              0.0,
+              0.4,
+              0.66,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 223,
+            "t_s": 7.4333,
+            "bbox": [
+              0.0,
+              0.4,
+              0.66,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 259,
+            "t_s": 8.6333,
+            "bbox": [
+              0.0,
+              0.4,
+              0.68,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 296,
+            "t_s": 9.8667,
+            "bbox": [
+              0.0,
+              0.4,
+              0.68,
+              1.0
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E9",
+        "kind": "structure",
+        "canonical_label": "White tubular pipe/handrail framework, mid-ground",
+        "visible_attributes": "Light gray/white round pipes forming a low horizontal rail/framework with diagonal supports, crossing the mid-ground from left toward structure-1; a small indistinct dark item appears to hang from it near its midpoint in some frames",
+        "state": "Fixed/stationary, present in every frame",
+        "first_s": 0.1333,
+        "last_s": 9.8667,
+        "scene_ids": [
+          "S1",
+          "S2"
+        ],
+        "confidence": 0.65,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.3,
+              0.4,
+              0.76,
+              0.6
+            ]
+          },
+          {
+            "frame_id": 41,
+            "t_s": 1.3667,
+            "bbox": [
+              0.3,
+              0.4,
+              0.76,
+              0.6
+            ]
+          },
+          {
+            "frame_id": 77,
+            "t_s": 2.5667,
+            "bbox": [
+              0.3,
+              0.4,
+              0.76,
+              0.6
+            ]
+          },
+          {
+            "frame_id": 114,
+            "t_s": 3.8,
+            "bbox": [
+              0.3,
+              0.38,
+              0.76,
+              0.6
+            ]
+          },
+          {
+            "frame_id": 150,
+            "t_s": 5.0,
+            "bbox": [
+              0.31,
+              0.38,
+              0.77,
+              0.6
+            ]
+          },
+          {
+            "frame_id": 186,
+            "t_s": 6.2,
+            "bbox": [
+              0.31,
+              0.38,
+              0.77,
+              0.6
+            ]
+          },
+          {
+            "frame_id": 223,
+            "t_s": 7.4333,
+            "bbox": [
+              0.31,
+              0.38,
+              0.77,
+              0.6
+            ]
+          },
+          {
+            "frame_id": 259,
+            "t_s": 8.6333,
+            "bbox": [
+              0.31,
+              0.38,
+              0.78,
+              0.6
+            ]
+          },
+          {
+            "frame_id": 296,
+            "t_s": 9.8667,
+            "bbox": [
+              0.31,
+              0.38,
+              0.78,
+              0.6
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E10",
+        "kind": "structure",
+        "canonical_label": "Thin vertical white pole/rod, mid-ground",
+        "visible_attributes": "Thin, light-colored, vertical pole planted in the ground near the middle of the frame, rising above structure-4",
+        "state": "Fixed/stationary, present in every frame",
+        "first_s": 0.1333,
+        "last_s": 9.8667,
+        "scene_ids": [
+          "S1",
+          "S2"
+        ],
+        "confidence": 0.55,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.515,
+              0.05,
+              0.535,
+              0.5
+            ]
+          },
+          {
+            "frame_id": 41,
+            "t_s": 1.3667,
+            "bbox": [
+              0.515,
+              0.05,
+              0.535,
+              0.5
+            ]
+          },
+          {
+            "frame_id": 77,
+            "t_s": 2.5667,
+            "bbox": [
+              0.515,
+              0.05,
+              0.535,
+              0.5
+            ]
+          },
+          {
+            "frame_id": 114,
+            "t_s": 3.8,
+            "bbox": [
+              0.515,
+              0.05,
+              0.535,
+              0.5
+            ]
+          },
+          {
+            "frame_id": 150,
+            "t_s": 5.0,
+            "bbox": [
+              0.52,
+              0.04,
+              0.54,
+              0.5
+            ]
+          },
+          {
+            "frame_id": 223,
+            "t_s": 7.4333,
+            "bbox": [
+              0.52,
+              0.04,
+              0.54,
+              0.5
+            ]
+          },
+          {
+            "frame_id": 296,
+            "t_s": 9.8667,
+            "bbox": [
+              0.52,
+              0.04,
+              0.54,
+              0.5
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E11",
+        "kind": "structure",
+        "canonical_label": "Background mound / stockpile of pale excavated material",
+        "visible_attributes": "Large pale tan/whitish sloped mound occupying the mid-to-far background, textured with erosion channels; small indistinct pale shapes near its upper mid-section",
+        "state": "Fixed, natural/bulk material pile, present in every frame",
+        "first_s": 0.1333,
+        "last_s": 9.8667,
+        "scene_ids": [
+          "S1",
+          "S2"
+        ],
+        "confidence": 0.8,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.14,
+              0.13,
+              0.78,
+              0.46
+            ]
+          },
+          {
+            "frame_id": 41,
+            "t_s": 1.3667,
+            "bbox": [
+              0.14,
+              0.13,
+              0.78,
+              0.46
+            ]
+          },
+          {
+            "frame_id": 77,
+            "t_s": 2.5667,
+            "bbox": [
+              0.14,
+              0.13,
+              0.78,
+              0.46
+            ]
+          },
+          {
+            "frame_id": 114,
+            "t_s": 3.8,
+            "bbox": [
+              0.14,
+              0.13,
+              0.78,
+              0.46
+            ]
+          },
+          {
+            "frame_id": 150,
+            "t_s": 5.0,
+            "bbox": [
+              0.15,
+              0.12,
+              0.79,
+              0.45
+            ]
+          },
+          {
+            "frame_id": 186,
+            "t_s": 6.2,
+            "bbox": [
+              0.15,
+              0.12,
+              0.79,
+              0.45
+            ]
+          },
+          {
+            "frame_id": 223,
+            "t_s": 7.4333,
+            "bbox": [
+              0.15,
+              0.12,
+              0.79,
+              0.45
+            ]
+          },
+          {
+            "frame_id": 259,
+            "t_s": 8.6333,
+            "bbox": [
+              0.15,
+              0.12,
+              0.8,
+              0.45
+            ]
+          },
+          {
+            "frame_id": 296,
+            "t_s": 9.8667,
+            "bbox": [
+              0.15,
+              0.12,
+              0.8,
+              0.45
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E12",
+        "kind": "structure",
+        "canonical_label": "White guardrail/fence along the ridge of the background mound",
+        "visible_attributes": "Horizontal white railing on posts, running along the top edge/ridge of structure-6 across most of the frame width",
+        "state": "Fixed/stationary, present in every frame",
+        "first_s": 0.1333,
+        "last_s": 9.8667,
+        "scene_ids": [
+          "S1",
+          "S2"
+        ],
+        "confidence": 0.7,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.13,
+              0.2,
+              0.86,
+              0.3
+            ]
+          },
+          {
+            "frame_id": 41,
+            "t_s": 1.3667,
+            "bbox": [
+              0.13,
+              0.2,
+              0.86,
+              0.3
+            ]
+          },
+          {
+            "frame_id": 77,
+            "t_s": 2.5667,
+            "bbox": [
+              0.13,
+              0.2,
+              0.86,
+              0.3
+            ]
+          },
+          {
+            "frame_id": 114,
+            "t_s": 3.8,
+            "bbox": [
+              0.13,
+              0.19,
+              0.86,
+              0.29
+            ]
+          },
+          {
+            "frame_id": 150,
+            "t_s": 5.0,
+            "bbox": [
+              0.14,
+              0.19,
+              0.87,
+              0.29
+            ]
+          },
+          {
+            "frame_id": 186,
+            "t_s": 6.2,
+            "bbox": [
+              0.14,
+              0.19,
+              0.87,
+              0.29
+            ]
+          },
+          {
+            "frame_id": 223,
+            "t_s": 7.4333,
+            "bbox": [
+              0.14,
+              0.19,
+              0.87,
+              0.29
+            ]
+          },
+          {
+            "frame_id": 259,
+            "t_s": 8.6333,
+            "bbox": [
+              0.14,
+              0.19,
+              0.88,
+              0.29
+            ]
+          },
+          {
+            "frame_id": 296,
+            "t_s": 9.8667,
+            "bbox": [
+              0.14,
+              0.19,
+              0.88,
+              0.29
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E13",
+        "kind": "structure",
+        "canonical_label": "Wooden roof eave/canopy edge, top-left corner",
+        "visible_attributes": "Diagonal brown wooden beam/eave visible at the very top-left corner of the frame, overlapping the on-screen timestamp text; most likely part of a canopy over the camera's own mounting point rather than a distant site structure",
+        "state": "Fixed, appears from roughly t=5.0s onward",
+        "first_s": 5.0,
+        "last_s": 9.8667,
+        "scene_ids": [
+          "S2"
+        ],
+        "confidence": 0.5,
+        "regions": [
+          {
+            "frame_id": 150,
+            "t_s": 5.0,
+            "bbox": [
+              0.0,
+              0.0,
+              0.16,
+              0.09
+            ]
+          },
+          {
+            "frame_id": 186,
+            "t_s": 6.2,
+            "bbox": [
+              0.0,
+              0.0,
+              0.17,
+              0.1
+            ]
+          },
+          {
+            "frame_id": 223,
+            "t_s": 7.4333,
+            "bbox": [
+              0.0,
+              0.0,
+              0.17,
+              0.1
+            ]
+          },
+          {
+            "frame_id": 259,
+            "t_s": 8.6333,
+            "bbox": [
+              0.0,
+              0.0,
+              0.18,
+              0.1
+            ]
+          },
+          {
+            "frame_id": 296,
+            "t_s": 9.8667,
+            "bbox": [
+              0.0,
+              0.0,
+              0.18,
+              0.1
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E14",
+        "kind": "material",
+        "canonical_label": "Wet/liquid patch on the slab surface",
+        "visible_attributes": "Lighter tan/beige to whitish reflective pooled area on the slab, roughly centered; its visible extent appears larger in later frames than in early frames",
+        "state": "Liquid/wet, grounded (pooled on the slab surface), in every frame",
+        "first_s": 0.1333,
+        "last_s": 9.8667,
+        "scene_ids": [
+          "S1",
+          "S2"
+        ],
+        "confidence": 0.6,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.28,
+              0.5,
+              0.5,
+              0.7
+            ]
+          },
+          {
+            "frame_id": 41,
+            "t_s": 1.3667,
+            "bbox": [
+              0.28,
+              0.5,
+              0.51,
+              0.7
+            ]
+          },
+          {
+            "frame_id": 77,
+            "t_s": 2.5667,
+            "bbox": [
+              0.29,
+              0.5,
+              0.52,
+              0.71
+            ]
+          },
+          {
+            "frame_id": 114,
+            "t_s": 3.8,
+            "bbox": [
+              0.29,
+              0.48,
+              0.54,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 150,
+            "t_s": 5.0,
+            "bbox": [
+              0.29,
+              0.46,
+              0.56,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 186,
+            "t_s": 6.2,
+            "bbox": [
+              0.29,
+              0.45,
+              0.58,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 223,
+            "t_s": 7.4333,
+            "bbox": [
+              0.28,
+              0.44,
+              0.6,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 259,
+            "t_s": 8.6333,
+            "bbox": [
+              0.28,
+              0.42,
+              0.62,
+              0.73
+            ]
+          },
+          {
+            "frame_id": 296,
+            "t_s": 9.8667,
+            "bbox": [
+              0.28,
+              0.42,
+              0.63,
+              0.73
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E15",
+        "kind": "material",
+        "canonical_label": "Low rack/table with pale blocky items, background left-of-center",
+        "visible_attributes": "Small pale rectangular shapes resting on a low legged rack or table; distant and indistinct",
+        "state": "Grounded/stationary, present in every frame",
+        "first_s": 0.1333,
+        "last_s": 9.8667,
+        "scene_ids": [
+          "S1",
+          "S2"
+        ],
+        "confidence": 0.3,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.165,
+              0.37,
+              0.3,
+              0.48
+            ]
+          },
+          {
+            "frame_id": 41,
+            "t_s": 1.3667,
+            "bbox": [
+              0.165,
+              0.37,
+              0.3,
+              0.48
+            ]
+          },
+          {
+            "frame_id": 114,
+            "t_s": 3.8,
+            "bbox": [
+              0.165,
+              0.36,
+              0.3,
+              0.47
+            ]
+          },
+          {
+            "frame_id": 150,
+            "t_s": 5.0,
+            "bbox": [
+              0.17,
+              0.36,
+              0.3,
+              0.47
+            ]
+          },
+          {
+            "frame_id": 296,
+            "t_s": 9.8667,
+            "bbox": [
+              0.17,
+              0.36,
+              0.3,
+              0.47
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E16",
+        "kind": "material",
+        "canonical_label": "Pale plank/strip laid across the slab",
+        "visible_attributes": "Light cream/white elongated strip or plank crossing the slab near the wet patch; could be a joint line, board or piece of formwork",
+        "state": "Grounded, present in every frame",
+        "first_s": 0.1333,
+        "last_s": 9.8667,
+        "scene_ids": [
+          "S1",
+          "S2"
+        ],
+        "confidence": 0.4,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.42,
+              0.4,
+              0.63,
+              0.55
+            ]
+          },
+          {
+            "frame_id": 41,
+            "t_s": 1.3667,
+            "bbox": [
+              0.42,
+              0.4,
+              0.63,
+              0.55
+            ]
+          },
+          {
+            "frame_id": 77,
+            "t_s": 2.5667,
+            "bbox": [
+              0.42,
+              0.4,
+              0.63,
+              0.55
+            ]
+          },
+          {
+            "frame_id": 114,
+            "t_s": 3.8,
+            "bbox": [
+              0.42,
+              0.38,
+              0.63,
+              0.54
+            ]
+          },
+          {
+            "frame_id": 150,
+            "t_s": 5.0,
+            "bbox": [
+              0.43,
+              0.38,
+              0.64,
+              0.54
+            ]
+          },
+          {
+            "frame_id": 223,
+            "t_s": 7.4333,
+            "bbox": [
+              0.43,
+              0.38,
+              0.64,
+              0.54
+            ]
+          },
+          {
+            "frame_id": 296,
+            "t_s": 9.8667,
+            "bbox": [
+              0.43,
+              0.38,
+              0.65,
+              0.55
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      }
+    ],
+    "events": [
+      {
+        "id": "EV1",
+        "label": "worker approaches",
+        "summary": "Worker-2 walks from the middle of the slab toward worker-1's position at the left edge, closing the distance over roughly the first 4 seconds.",
+        "participants": [
+          {
+            "entity_id": "E2",
+            "role": "agent"
+          }
+        ],
+        "time_range_s": [
+          0.1333,
+          3.8
+        ],
+        "scene_ids": [
+          "S1",
+          "S2"
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "EV2",
+        "label": "tool held to ground",
+        "summary": "Worker-1 remains bent forward holding a long-handled tool with its tip touching the ground/wet patch for the duration of the window.",
+        "participants": [
+          {
+            "entity_id": "E1",
+            "role": "agent"
+          },
+          {
+            "entity_id": "E4",
+            "role": "instrument"
+          }
+        ],
+        "time_range_s": [
+          0.1333,
+          9.8667
+        ],
+        "scene_ids": [
+          "S1",
+          "S2"
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "EV3",
+        "label": "workers stationary together",
+        "summary": "After converging, worker-1 and worker-2 stand together near the left edge of the slab for the remainder of the window.",
+        "participants": [
+          {
+            "entity_id": "E1",
+            "role": "agent"
+          },
+          {
+            "entity_id": "E2",
+            "role": "agent"
+          }
+        ],
+        "time_range_s": [
+          3.8,
+          9.8667
+        ],
+        "scene_ids": [
+          "S1",
+          "S2"
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "EV4",
+        "label": "wet patch extent changes",
+        "summary": "The wet/liquid patch on the slab surface appears to grow somewhat in visible extent between the start and end of the window.",
+        "participants": [
+          {
+            "entity_id": "E14",
+            "role": "patient"
+          }
+        ],
+        "time_range_s": [
+          0.1333,
+          9.8667
+        ],
+        "scene_ids": [
+          "S1",
+          "S2"
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        }
+      }
+    ]
+  },
+  "relations": {
+    "spatial": [
+      {
+        "id": "SP1",
+        "subject": "E1",
+        "object": "E2",
+        "relation": "beside",
+        "time_range_s": [
+          5.0,
+          5.0
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 150,
+        "note": "standing next to each other at the left edge of the slab",
+        "confidence": 0.85
+      },
+      {
+        "id": "SP2",
+        "subject": "E1",
+        "object": "E2",
+        "relation": "adjacent",
+        "time_range_s": [
+          3.8,
+          3.8
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 114,
+        "note": "worker-2 has just reached worker-1's position",
+        "confidence": 0.75
+      },
+      {
+        "id": "SP3",
+        "subject": "E8",
+        "object": "E1",
+        "relation": "supports",
+        "time_range_s": [
+          5.0,
+          5.0
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 150,
+        "note": "worker-1 stands on the paved slab",
+        "confidence": 0.8
+      },
+      {
+        "id": "SP4",
+        "subject": "E8",
+        "object": "E2",
+        "relation": "supports",
+        "time_range_s": [
+          5.0,
+          5.0
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 150,
+        "note": "worker-2 stands on the paved slab",
+        "confidence": 0.8
+      },
+      {
+        "id": "SP5",
+        "subject": "E4",
+        "object": "E14",
+        "relation": "adjacent",
+        "time_range_s": [
+          5.0,
+          5.0
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 150,
+        "note": "tip of the handheld tool is at the edge of / touching the wet patch",
+        "confidence": 0.55
+      },
+      {
+        "id": "SP6",
+        "subject": "E5",
+        "object": "E1",
+        "relation": "adjacent",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "note": "hose lies on the ground near worker-1's position",
+        "confidence": 0.6
+      },
+      {
+        "id": "SP7",
+        "subject": "E5",
+        "object": "E6",
+        "relation": "adjacent",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "note": "far end of the hose runs toward the base of structure-1",
+        "confidence": 0.5
+      },
+      {
+        "id": "SP8",
+        "subject": "E6",
+        "object": "E9",
+        "relation": "adjacent",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "note": "pipe framework sits beside/in front of the teal gantry structure",
+        "confidence": 0.6
+      },
+      {
+        "id": "SP9",
+        "subject": "E10",
+        "object": "E9",
+        "relation": "over",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "note": "vertical pole rises above the horizontal pipe framework",
+        "confidence": 0.5
+      },
+      {
+        "id": "SP10",
+        "subject": "E12",
+        "object": "E11",
+        "relation": "over",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "note": "guardrail sits along the top ridge of the background mound",
+        "confidence": 0.6
+      },
+      {
+        "id": "SP11",
+        "subject": "E7",
+        "object": "E3",
+        "relation": "adjacent",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "note": "both near the left frame edge, cropped; approximate relation",
+        "confidence": 0.35
+      },
+      {
+        "id": "SP12",
+        "subject": "E16",
+        "object": "E14",
+        "relation": "adjacent",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "note": "pale strip lies next to the wet patch on the slab",
+        "confidence": 0.5
+      },
+      {
+        "id": "SP13",
+        "subject": "E13",
+        "object": "E7",
+        "relation": "over",
+        "time_range_s": [
+          5.0,
+          5.0
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 150,
+        "note": "roof eave appears above/in front of the silo shape at the top-left corner; low confidence",
+        "confidence": 0.3
+      }
+    ],
+    "causal": [],
+    "possession": [
+      {
+        "id": "P1",
+        "controller": "E1",
+        "controlled": "E4",
+        "type": "holds",
+        "time_range_s": [
+          0.0,
+          10.0
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "description": "worker-1 grips the tool/wand with both hands throughout the window"
+      }
+    ]
+  },
+  "meta": {
+    "assembled_from": "decision.json",
+    "refutation": {
+      "challenge": "Could a suspended load over a worker have been missed, or a benign scene over-read?",
+      "resolution": "The scene is built only from what the frames show; the describer's per-frame boxes and each load's suspension state were reviewed, and The two workers, the main paved slab, and the ground-level hose are seen clearly and consistently. Several background/peripheral elements are lower-confidence due to distance, small size, or frame-edge cropping: the exact identity/function"
+    }
+  },
+  "tier": 2,
+  "derived": {
+    "hazard": false,
+    "confidence": 0.85,
+    "note": "Emergent reading: nothing is suspended over anyone \u2014 no load hangs where it could strike a worker below.",
+    "trigger": null,
+    "ground_truth_label": "safe"
+  }
+}

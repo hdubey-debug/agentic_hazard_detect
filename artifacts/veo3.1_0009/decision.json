@@ -1,0 +1,1615 @@
+{
+  "video_id": "veo3.1_0009",
+  "scenes": [
+    {
+      "local_id": "scene-1",
+      "label": "Elevated fixed-camera view of a construction yard: a tower crane beside a concrete mixer truck and a flat precast concrete panel, with material stockpiles and a worker walking across the yard toward the camera",
+      "visible_cues": "Overcast sky; static elevated camera angle; yellow/orange tower crane with hook and cable; blue corrugated site hoarding; white concrete mixer truck; large flat grey precast concrete panel with rigging lines visible on it in later frames; stacked rebar bundles and timber planks in the foreground; wet muddy ground with standing puddles; a PTZ dome security camera on a pole in the foreground; an elevated highway viaduct and a dense city skyline (including a large Ferris wheel) in the background; a worker in hi-vis gear walking across the yard toward the camera; several smaller, distant figures near the hoarding.",
+      "time_range": [
+        0.0,
+        8.0
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "local_id": "worker-1",
+      "kind": "worker",
+      "canonical_label": "Worker walking across the yard",
+      "visible_attributes": "White/light-colored hard hat; orange hi-vis vest/jacket with reflective stripes worn over dark clothing; dark trousers; on foot; no tool or object visibly carried.",
+      "state": "Walking, moving steadily from the mid-ground toward the camera across the window; upright, unobstructed for most frames, partially cropped by the bottom frame edge in the last three frames.",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1"
+      ],
+      "confidence": 0.95,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.43,
+            0.62,
+            0.49,
+            0.8
+          ]
+        },
+        {
+          "frame_id": 27,
+          "t_s": 1.125,
+          "bbox": [
+            0.41,
+            0.65,
+            0.47,
+            0.84
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.39,
+            0.68,
+            0.46,
+            0.9
+          ]
+        },
+        {
+          "frame_id": 73,
+          "t_s": 3.0417,
+          "bbox": [
+            0.42,
+            0.72,
+            0.51,
+            0.97
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.35,
+            0.75,
+            0.46,
+            1.0
+          ],
+          "note": "approaching bottom frame edge"
+        },
+        {
+          "frame_id": 119,
+          "t_s": 4.9583,
+          "bbox": [
+            0.38,
+            0.8,
+            0.53,
+            1.0
+          ],
+          "note": "partially cropped at bottom"
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.31,
+            0.82,
+            0.48,
+            1.0
+          ],
+          "note": "partially cropped at bottom"
+        },
+        {
+          "frame_id": 165,
+          "t_s": 6.875,
+          "bbox": [
+            0.29,
+            0.86,
+            0.47,
+            1.0
+          ],
+          "note": "significantly cropped at bottom"
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.31,
+            0.9,
+            0.48,
+            1.0
+          ],
+          "note": "significantly cropped at bottom"
+        }
+      ]
+    },
+    {
+      "local_id": "worker-2",
+      "kind": "worker",
+      "canonical_label": "Distant worker(s) near the hoarding (cluster A)",
+      "visible_attributes": "One or more small, distant figures standing near the blue hoarding/raised concrete structure to the right of the mixer truck; apparent hi-vis coloring but individual features not resolvable at this distance.",
+      "state": "Largely stationary/standing across the window.",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1"
+      ],
+      "confidence": 0.55,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.67,
+            0.42,
+            0.72,
+            0.48
+          ]
+        },
+        {
+          "frame_id": 27,
+          "t_s": 1.125,
+          "bbox": [
+            0.67,
+            0.42,
+            0.72,
+            0.48
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.67,
+            0.42,
+            0.72,
+            0.48
+          ]
+        },
+        {
+          "frame_id": 73,
+          "t_s": 3.0417,
+          "bbox": [
+            0.67,
+            0.42,
+            0.72,
+            0.48
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.67,
+            0.42,
+            0.72,
+            0.48
+          ]
+        },
+        {
+          "frame_id": 119,
+          "t_s": 4.9583,
+          "bbox": [
+            0.67,
+            0.42,
+            0.72,
+            0.48
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.67,
+            0.42,
+            0.72,
+            0.48
+          ]
+        },
+        {
+          "frame_id": 165,
+          "t_s": 6.875,
+          "bbox": [
+            0.67,
+            0.42,
+            0.72,
+            0.48
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.67,
+            0.42,
+            0.72,
+            0.48
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "worker-3",
+      "kind": "worker",
+      "canonical_label": "Distant worker(s) near the hoarding (cluster B)",
+      "visible_attributes": "One or more small, distant figures further right along the hoarding, near the containers/right-side rebar area; individual features not resolvable at this distance.",
+      "state": "Largely stationary/standing across the window.",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1"
+      ],
+      "confidence": 0.5,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.83,
+            0.4,
+            0.9,
+            0.47
+          ]
+        },
+        {
+          "frame_id": 27,
+          "t_s": 1.125,
+          "bbox": [
+            0.83,
+            0.4,
+            0.9,
+            0.47
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.83,
+            0.4,
+            0.9,
+            0.47
+          ]
+        },
+        {
+          "frame_id": 73,
+          "t_s": 3.0417,
+          "bbox": [
+            0.83,
+            0.4,
+            0.9,
+            0.47
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.83,
+            0.4,
+            0.9,
+            0.47
+          ]
+        },
+        {
+          "frame_id": 119,
+          "t_s": 4.9583,
+          "bbox": [
+            0.83,
+            0.4,
+            0.9,
+            0.47
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.83,
+            0.4,
+            0.9,
+            0.47
+          ]
+        },
+        {
+          "frame_id": 165,
+          "t_s": 6.875,
+          "bbox": [
+            0.83,
+            0.4,
+            0.9,
+            0.47
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.83,
+            0.4,
+            0.9,
+            0.47
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "load-1",
+      "kind": "load",
+      "canonical_label": "Flat precast concrete panel/slab",
+      "visible_attributes": "Large flat rectangular grey precast concrete panel lying on the ground between the mixer truck and the crane base.",
+      "state": "unclear",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1"
+      ],
+      "confidence": 0.8,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.49,
+            0.52,
+            0.63,
+            0.6
+          ],
+          "note": "resting flat on the ground, no rigging visible yet"
+        },
+        {
+          "frame_id": 27,
+          "t_s": 1.125,
+          "bbox": [
+            0.49,
+            0.52,
+            0.63,
+            0.6
+          ],
+          "note": "resting flat on the ground"
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.49,
+            0.52,
+            0.63,
+            0.6
+          ],
+          "note": "resting flat on the ground"
+        },
+        {
+          "frame_id": 73,
+          "t_s": 3.0417,
+          "bbox": [
+            0.49,
+            0.51,
+            0.63,
+            0.59
+          ],
+          "note": "crane cable now descending closer to the panel"
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.48,
+            0.5,
+            0.63,
+            0.58
+          ],
+          "note": "sling lines visible attached at the corners"
+        },
+        {
+          "frame_id": 119,
+          "t_s": 4.9583,
+          "bbox": [
+            0.48,
+            0.5,
+            0.63,
+            0.58
+          ],
+          "note": "sling lines visible attached at the corners"
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.47,
+            0.49,
+            0.62,
+            0.57
+          ],
+          "note": "possible small gap/shadow beneath one edge"
+        },
+        {
+          "frame_id": 165,
+          "t_s": 6.875,
+          "bbox": [
+            0.47,
+            0.48,
+            0.62,
+            0.56
+          ],
+          "note": "gap/shadow beneath the panel more visible; rigging taut"
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.46,
+            0.48,
+            0.61,
+            0.56
+          ],
+          "note": "partly obscured near the mixer truck; state hard to confirm"
+        }
+      ]
+    },
+    {
+      "local_id": "rigging-1",
+      "kind": "rigging",
+      "canonical_label": "Crane hook, cable and lifting sling/bridle",
+      "visible_attributes": "Steel cable descending from the crane jib to a hook block; from roughly the middle of the window, multiple sling lines are visible spreading from the hook down to the four corners of the concrete panel (load-1), forming a bridle shape.",
+      "state": "Hook and bare cable only in frames 4-50; cable lengthening/descending in frame 73; sling/bridle visibly attached to load-1 from frame 96 through frame 165; position less certain in frame 188, appearing closer to the mixer truck.",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1"
+      ],
+      "confidence": 0.68,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.64,
+            0.08,
+            0.7,
+            0.32
+          ]
+        },
+        {
+          "frame_id": 27,
+          "t_s": 1.125,
+          "bbox": [
+            0.63,
+            0.08,
+            0.7,
+            0.33
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.62,
+            0.08,
+            0.69,
+            0.34
+          ]
+        },
+        {
+          "frame_id": 73,
+          "t_s": 3.0417,
+          "bbox": [
+            0.6,
+            0.08,
+            0.68,
+            0.42
+          ],
+          "note": "cable appears to extend lower toward the panel"
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.52,
+            0.08,
+            0.66,
+            0.55
+          ],
+          "note": "bridle/sling lines visible to the panel corners"
+        },
+        {
+          "frame_id": 119,
+          "t_s": 4.9583,
+          "bbox": [
+            0.51,
+            0.08,
+            0.66,
+            0.56
+          ],
+          "note": "bridle/sling lines visible"
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.5,
+            0.07,
+            0.65,
+            0.56
+          ],
+          "note": "lines appear taut"
+        },
+        {
+          "frame_id": 165,
+          "t_s": 6.875,
+          "bbox": [
+            0.5,
+            0.06,
+            0.65,
+            0.54
+          ],
+          "note": "lines appear taut"
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.45,
+            0.09,
+            0.58,
+            0.46
+          ],
+          "note": "hook/cable position appears shifted toward the mixer truck; uncertain"
+        }
+      ]
+    },
+    {
+      "local_id": "crane-1",
+      "kind": "crane",
+      "canonical_label": "Tower crane",
+      "visible_attributes": "Tall tower crane with a yellow/orange lattice mast rising from behind the blue hoarding and extending beyond the top of frame; a horizontal jib arm is visible near the top of frame; the mast base is partially obscured by the hoarding and the raised concrete structure.",
+      "state": "Stationary mast/jib position throughout; only the hook/cable (rigging-1) visibly changes.",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1"
+      ],
+      "confidence": 0.95,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.56,
+            0.0,
+            0.8,
+            0.53
+          ]
+        },
+        {
+          "frame_id": 27,
+          "t_s": 1.125,
+          "bbox": [
+            0.56,
+            0.0,
+            0.8,
+            0.53
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.56,
+            0.0,
+            0.8,
+            0.53
+          ]
+        },
+        {
+          "frame_id": 73,
+          "t_s": 3.0417,
+          "bbox": [
+            0.56,
+            0.0,
+            0.8,
+            0.53
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.56,
+            0.0,
+            0.8,
+            0.53
+          ]
+        },
+        {
+          "frame_id": 119,
+          "t_s": 4.9583,
+          "bbox": [
+            0.56,
+            0.0,
+            0.8,
+            0.53
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.56,
+            0.0,
+            0.8,
+            0.53
+          ]
+        },
+        {
+          "frame_id": 165,
+          "t_s": 6.875,
+          "bbox": [
+            0.56,
+            0.0,
+            0.8,
+            0.53
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.56,
+            0.0,
+            0.8,
+            0.53
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "vehicle-1",
+      "kind": "vehicle",
+      "canonical_label": "Concrete mixer truck",
+      "visible_attributes": "White-cabbed concrete mixer truck with a rotating drum, positioned on the unpaved access road facing away from the camera, roughly between the camera and the crane base.",
+      "state": "Stationary/parked or idling in all frames; no visible wheel motion.",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1"
+      ],
+      "confidence": 0.88,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.36,
+            0.41,
+            0.48,
+            0.53
+          ]
+        },
+        {
+          "frame_id": 27,
+          "t_s": 1.125,
+          "bbox": [
+            0.36,
+            0.41,
+            0.48,
+            0.53
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.36,
+            0.41,
+            0.48,
+            0.53
+          ]
+        },
+        {
+          "frame_id": 73,
+          "t_s": 3.0417,
+          "bbox": [
+            0.36,
+            0.41,
+            0.48,
+            0.53
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.36,
+            0.41,
+            0.48,
+            0.53
+          ]
+        },
+        {
+          "frame_id": 119,
+          "t_s": 4.9583,
+          "bbox": [
+            0.36,
+            0.41,
+            0.48,
+            0.53
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.36,
+            0.41,
+            0.48,
+            0.53
+          ]
+        },
+        {
+          "frame_id": 165,
+          "t_s": 6.875,
+          "bbox": [
+            0.36,
+            0.41,
+            0.48,
+            0.53
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.36,
+            0.41,
+            0.48,
+            0.53
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "structure-1",
+      "kind": "structure",
+      "canonical_label": "Raised concrete foundation/pedestal structure",
+      "visible_attributes": "Grey, blocky, low raised concrete structure at ground level near the crane's base; several distant figures (worker-2) stand on or beside it. Exact function (foundation, pile cap, or pedestal) is not identifiable from this view.",
+      "state": "",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1"
+      ],
+      "confidence": 0.55,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.62,
+            0.45,
+            0.79,
+            0.56
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.62,
+            0.45,
+            0.79,
+            0.56
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.62,
+            0.45,
+            0.79,
+            0.56
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "structure-2",
+      "kind": "structure",
+      "canonical_label": "Blue corrugated-metal site hoarding",
+      "visible_attributes": "Long run of blue corrugated-metal perimeter hoarding spanning the width of the mid-ground, separating the near yard from the rear portion of the site.",
+      "state": "",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1"
+      ],
+      "confidence": 0.9,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.3,
+            0.36,
+            0.92,
+            0.49
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.3,
+            0.36,
+            0.92,
+            0.49
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.3,
+            0.36,
+            0.92,
+            0.49
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.3,
+            0.36,
+            0.92,
+            0.49
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.3,
+            0.36,
+            0.92,
+            0.49
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "structure-3",
+      "kind": "structure",
+      "canonical_label": "Site cabins/containers",
+      "visible_attributes": "Small white-and-blue site cabins/containers clustered in the mid-ground near the access road, partially in front of the hoarding.",
+      "state": "",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1"
+      ],
+      "confidence": 0.7,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.27,
+            0.38,
+            0.41,
+            0.47
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.27,
+            0.38,
+            0.41,
+            0.47
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.27,
+            0.38,
+            0.41,
+            0.47
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "structure-4",
+      "kind": "structure",
+      "canonical_label": "Elevated highway viaduct/flyover",
+      "visible_attributes": "Elevated concrete highway viaduct in the left background, with light poles/lamp posts along its length and greenery beneath and beside it; no visible traffic.",
+      "state": "",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1"
+      ],
+      "confidence": 0.88,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.0,
+            0.14,
+            0.33,
+            0.36
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.0,
+            0.14,
+            0.33,
+            0.36
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.0,
+            0.14,
+            0.33,
+            0.36
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "structure-5",
+      "kind": "structure",
+      "canonical_label": "Excavation pit with blue shoring walls",
+      "visible_attributes": "Recessed excavation pit in the bottom-left foreground with blue-painted shoring/retaining walls and a fenced edge; contains and borders stacked rebar and timber.",
+      "state": "",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1"
+      ],
+      "confidence": 0.7,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.0,
+            0.56,
+            0.23,
+            0.9
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.0,
+            0.56,
+            0.23,
+            0.9
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.0,
+            0.56,
+            0.23,
+            0.9
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "material-1",
+      "kind": "material",
+      "canonical_label": "Bundled rebar (left pit stockpile)",
+      "visible_attributes": "Multiple bundles of straight steel reinforcement bars stacked in parallel rows within/around the bottom-left excavation pit.",
+      "state": "",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1"
+      ],
+      "confidence": 0.85,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.02,
+            0.6,
+            0.22,
+            0.86
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.02,
+            0.6,
+            0.22,
+            0.86
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.02,
+            0.6,
+            0.22,
+            0.86
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "material-2",
+      "kind": "material",
+      "canonical_label": "Bundled rebar (right-side stockpile)",
+      "visible_attributes": "Rows of bundled steel reinforcement bars stacked along the right edge of the yard near the access road.",
+      "state": "",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1"
+      ],
+      "confidence": 0.82,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.77,
+            0.54,
+            1.0,
+            0.83
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.77,
+            0.54,
+            1.0,
+            0.83
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.77,
+            0.54,
+            1.0,
+            0.83
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "material-3",
+      "kind": "material",
+      "canonical_label": "Stacked timber planks",
+      "visible_attributes": "Stacked bundles of wooden planks/timber in the bottom-left foreground, adjacent to the rebar bundles.",
+      "state": "",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1"
+      ],
+      "confidence": 0.78,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.0,
+            0.7,
+            0.19,
+            0.97
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.0,
+            0.7,
+            0.19,
+            0.97
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.0,
+            0.7,
+            0.19,
+            0.97
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "material-4",
+      "kind": "material",
+      "canonical_label": "Wet muddy ground with standing puddles",
+      "visible_attributes": "Wet, muddy ground across the central yard and access road, with multiple standing-water puddles reflecting the sky.",
+      "state": "",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1"
+      ],
+      "confidence": 0.88,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.14,
+            0.55,
+            0.78,
+            0.88
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.14,
+            0.55,
+            0.78,
+            0.88
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.14,
+            0.55,
+            0.78,
+            0.88
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "other-1",
+      "kind": "other",
+      "canonical_label": "PTZ dome security camera on pole",
+      "visible_attributes": "White pan-tilt-zoom (PTZ) dome security camera mounted on a pole/mast in the left-of-center foreground, overlooking the site.",
+      "state": "Stationary across all frames.",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1"
+      ],
+      "confidence": 0.85,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.24,
+            0.08,
+            0.34,
+            0.22
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.24,
+            0.08,
+            0.34,
+            0.22
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.24,
+            0.08,
+            0.34,
+            0.22
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.24,
+            0.08,
+            0.34,
+            0.22
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.24,
+            0.08,
+            0.34,
+            0.22
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "other-2",
+      "kind": "other",
+      "canonical_label": "Large Ferris wheel on the skyline",
+      "visible_attributes": "Large observation Ferris wheel visible on the distant skyline in the background, left-of-center; a background landmark, not part of the active construction site.",
+      "state": "",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1"
+      ],
+      "confidence": 0.92,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.41,
+            0.15,
+            0.55,
+            0.31
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.41,
+            0.15,
+            0.55,
+            0.31
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.41,
+            0.15,
+            0.55,
+            0.31
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "other-3",
+      "kind": "other",
+      "canonical_label": "Distant city skyline",
+      "visible_attributes": "Distant skyline of high-rise glass office/residential towers along the horizon, spanning the center-right background; background context, not part of the active construction site.",
+      "state": "",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1"
+      ],
+      "confidence": 0.88,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.58,
+            0.04,
+            1.0,
+            0.36
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.58,
+            0.04,
+            1.0,
+            0.36
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.58,
+            0.04,
+            1.0,
+            0.36
+          ]
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "local_id": "event-1",
+      "label": "Worker walks across the yard",
+      "summary": "A worker in a white hard hat and orange hi-vis vest walks across the open yard, moving from the mid-ground toward the camera, growing progressively closer/larger across the window until only partially visible near the bottom frame edge in the last frames.",
+      "participants": [
+        {
+          "entity": "worker-1",
+          "role": "agent"
+        }
+      ],
+      "time_range": [
+        0.1667,
+        7.8333
+      ],
+      "scenes": [
+        "scene-1"
+      ]
+    },
+    {
+      "local_id": "event-2",
+      "label": "Crane rigging attached to the concrete panel",
+      "summary": "The tower crane's hook and cable descend, and by roughly the middle of the window multiple sling lines are visibly attached from the hook to the four corners of the flat concrete panel resting on the ground.",
+      "participants": [
+        {
+          "entity": "crane-1",
+          "role": "agent"
+        },
+        {
+          "entity": "rigging-1",
+          "role": "instrument"
+        },
+        {
+          "entity": "load-1",
+          "role": "patient"
+        }
+      ],
+      "time_range": [
+        3.0417,
+        4.9583
+      ],
+      "scenes": [
+        "scene-1"
+      ]
+    },
+    {
+      "local_id": "event-3",
+      "label": "Panel shows possible ground clearance",
+      "summary": "In the later frames, the concrete panel shows a visible gap and shadow along one edge relative to the ground beneath the taut rigging lines, consistent with the panel being raised slightly off the ground; full separation from the ground is not fully certain at this resolution.",
+      "participants": [
+        {
+          "entity": "crane-1",
+          "role": "agent"
+        },
+        {
+          "entity": "load-1",
+          "role": "patient"
+        }
+      ],
+      "time_range": [
+        5.9167,
+        6.875
+      ],
+      "scenes": [
+        "scene-1"
+      ]
+    }
+  ],
+  "spatial": [
+    {
+      "local_id": "sp-1",
+      "subject": "rigging-1",
+      "object": "crane-1",
+      "relation": "attached_to",
+      "time_range": [
+        0.1667,
+        0.1667
+      ],
+      "frame_id": 4,
+      "note": "Hook and cable hang from the crane jib in all frames.",
+      "confidence": 0.85
+    },
+    {
+      "local_id": "sp-2",
+      "subject": "load-1",
+      "object": "vehicle-1",
+      "relation": "beside",
+      "time_range": [
+        0.1667,
+        0.1667
+      ],
+      "frame_id": 4,
+      "note": "Panel rests on the ground near the parked mixer truck.",
+      "confidence": 0.75
+    },
+    {
+      "local_id": "sp-3",
+      "subject": "crane-1",
+      "object": "structure-2",
+      "relation": "adjacent",
+      "time_range": [
+        0.1667,
+        0.1667
+      ],
+      "frame_id": 4,
+      "note": "Crane mast rises directly behind/adjacent to the blue hoarding.",
+      "confidence": 0.8
+    },
+    {
+      "local_id": "sp-4",
+      "subject": "vehicle-1",
+      "object": "structure-2",
+      "relation": "adjacent",
+      "time_range": [
+        0.1667,
+        0.1667
+      ],
+      "frame_id": 4,
+      "confidence": 0.7
+    },
+    {
+      "local_id": "sp-5",
+      "subject": "structure-1",
+      "object": "crane-1",
+      "relation": "adjacent",
+      "time_range": [
+        0.1667,
+        0.1667
+      ],
+      "frame_id": 4,
+      "note": "Raised concrete structure sits near the crane's base.",
+      "confidence": 0.65
+    },
+    {
+      "local_id": "sp-6",
+      "subject": "material-1",
+      "object": "material-3",
+      "relation": "adjacent",
+      "time_range": [
+        0.1667,
+        0.1667
+      ],
+      "frame_id": 4,
+      "note": "Rebar bundles and timber stacks sit next to each other in the left pit.",
+      "confidence": 0.75
+    },
+    {
+      "local_id": "sp-7",
+      "subject": "material-1",
+      "object": "structure-5",
+      "relation": "adjacent",
+      "time_range": [
+        0.1667,
+        0.1667
+      ],
+      "frame_id": 4,
+      "note": "Rebar bundles stored within/beside the excavation pit's shoring.",
+      "confidence": 0.7
+    },
+    {
+      "local_id": "sp-8",
+      "subject": "structure-3",
+      "object": "structure-2",
+      "relation": "adjacent",
+      "time_range": [
+        0.1667,
+        0.1667
+      ],
+      "frame_id": 4,
+      "note": "Site cabins sit just in front of/beside the blue hoarding.",
+      "confidence": 0.7
+    },
+    {
+      "local_id": "sp-9",
+      "subject": "worker-2",
+      "object": "structure-2",
+      "relation": "beside",
+      "time_range": [
+        0.1667,
+        0.1667
+      ],
+      "frame_id": 4,
+      "confidence": 0.5
+    },
+    {
+      "local_id": "sp-10",
+      "subject": "worker-3",
+      "object": "structure-3",
+      "relation": "adjacent",
+      "time_range": [
+        0.1667,
+        0.1667
+      ],
+      "frame_id": 4,
+      "confidence": 0.45
+    },
+    {
+      "local_id": "sp-11",
+      "subject": "load-1",
+      "object": "rigging-1",
+      "relation": "under",
+      "time_range": [
+        4.0,
+        4.0
+      ],
+      "frame_id": 96,
+      "note": "Panel sits within the vertical column beneath the crane hook once the sling lines are attached.",
+      "confidence": 0.7
+    },
+    {
+      "local_id": "sp-12",
+      "subject": "rigging-1",
+      "object": "load-1",
+      "relation": "attached_to",
+      "time_range": [
+        4.9583,
+        4.9583
+      ],
+      "frame_id": 119,
+      "note": "Multiple sling lines visibly converge from the hook to the panel's corners.",
+      "confidence": 0.6
+    },
+    {
+      "local_id": "sp-13",
+      "subject": "load-1",
+      "object": "rigging-1",
+      "relation": "under",
+      "time_range": [
+        6.875,
+        6.875
+      ],
+      "frame_id": 165,
+      "confidence": 0.65
+    }
+  ],
+  "causal": [],
+  "possession": [
+    {
+      "local_id": "p-1",
+      "controller": "crane-1",
+      "controlled": "load-1",
+      "type": "rigs",
+      "time_range": [
+        0.0,
+        8.0
+      ],
+      "description": "By frame 96 (t=4.0s) sling/bridle lines from the crane hook are visibly attached to the concrete panel's four corners."
+    },
+    {
+      "local_id": "p-2",
+      "controller": "crane-1",
+      "controlled": "load-1",
+      "type": "hoists",
+      "time_range": [
+        0.0,
+        8.0
+      ],
+      "description": "In frames 142-165 (t=5.9-6.9s) the panel shows a possible small gap/shadow beneath one edge, suggesting it may be lifting; full ground clearance is not certain at this resolution."
+    }
+  ],
+  "refutation": {
+    "challenge": "Could a suspended load over a worker have been missed, or a benign scene over-read?",
+    "resolution": "The scene is built only from what the frames show; the describer's per-frame boxes and each load's suspension state were reviewed, and This is a single continuous, apparently static (non-panning) elevated camera shot of a construction yard; no scene cuts. Each frame carries a burned-in on-screen timestamp reading 'Tue HH:MM:SS' in the top-right corner, but the displayed ti"
+  }
+}

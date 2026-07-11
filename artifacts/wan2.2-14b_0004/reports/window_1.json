@@ -1,0 +1,358 @@
+{
+  "window_index": 1,
+  "time_range": [0, 10.062],
+  "scenes": [
+    {
+      "local_id": "scene-1",
+      "label": "Pipe resting on flatbed trailer, rigged and about to be lifted",
+      "visible_cues": "A large cylindrical pipe lies diagonally with its lower end on a flatbed trailer bed; chain slings already run from the crane hook down to the pipe. An orange crane's boom is angled over the trailer. Two workers stand nearby, one close to the truck cab, one further out in the paved yard.",
+      "time_range": [0, 2.5625]
+    },
+    {
+      "local_id": "scene-2",
+      "label": "Pipe suspended and swung across the precast-segment storage yard by the crane",
+      "visible_cues": "The pipe is fully airborne, hanging from the crane hook via a multi-leg chain sling, rising and moving rightward over the open paved yard away from the trailer. Two workers walk across the yard, staying near/under the load's path. Stacks of precast concrete segments, a fenced/screened perimeter, and background trees are visible.",
+      "time_range": [2.5625, 10.062]
+    }
+  ],
+  "entities": [
+    {
+      "local_id": "crane-1",
+      "kind": "crane",
+      "canonical_label": "orange mobile/articulated boom crane",
+      "visible_attributes": "Orange-painted crane at the far left of frame; boom extends diagonally up and to the right toward a hook positioned above the pipe. A small yellow spherical fitting (consistent with an anti-two-block/boom-point weight) is visible near the boom tip. The base/undercarriage (wheels vs. tracks) is cut off by the left frame edge in every frame, so its exact chassis type cannot be confirmed.",
+      "state": "stationary base; boom actively raises/slews the load higher and further right over the course of the window",
+      "confidence": 0.82,
+      "regions": [
+        {"frame_id": 2, "t_s": 0.125, "bbox": [0.0, 0.02, 0.31, 0.80]},
+        {"frame_id": 22, "t_s": 1.375, "bbox": [0.0, 0.02, 0.31, 0.80]},
+        {"frame_id": 41, "t_s": 2.5625, "bbox": [0.0, 0.02, 0.32, 0.78]},
+        {"frame_id": 61, "t_s": 3.8125, "bbox": [0.0, 0.0, 0.33, 0.75]},
+        {"frame_id": 80, "t_s": 5.0, "bbox": [0.0, 0.0, 0.35, 0.72]},
+        {"frame_id": 100, "t_s": 6.25, "bbox": [0.0, 0.0, 0.36, 0.70]},
+        {"frame_id": 120, "t_s": 7.5, "bbox": [0.0, 0.0, 0.37, 0.68]},
+        {"frame_id": 139, "t_s": 8.6875, "bbox": [0.0, 0.0, 0.37, 0.65]},
+        {"frame_id": 159, "t_s": 9.9375, "bbox": [0.0, 0.0, 0.37, 0.65]}
+      ]
+    },
+    {
+      "local_id": "load-1",
+      "kind": "load",
+      "canonical_label": "large cylindrical pipe / pipe section",
+      "visible_attributes": "Large gray/silver cylindrical pipe (metallic appearance, possibly steel or a lined pipe section), open circular ends, several times longer than its diameter.",
+      "state": "grounded in the earliest frames (resting on the flatbed trailer bed), transitioning around frame 41, then suspended from the crane hook for the remainder of the window",
+      "confidence": 0.95,
+      "regions": [
+        {"frame_id": 2, "t_s": 0.125, "bbox": [0.13, 0.22, 0.40, 0.63], "note": "grounded — lower end resting on flatbed trailer bed, upper end supported by lightly-taut chain sling"},
+        {"frame_id": 22, "t_s": 1.375, "bbox": [0.13, 0.21, 0.40, 0.62], "note": "grounded — resting on trailer bed, essentially unchanged from previous frame"},
+        {"frame_id": 41, "t_s": 2.5625, "bbox": [0.14, 0.18, 0.42, 0.58], "note": "unclear — pipe appears partly lifted; continued contact with the trailer bed cannot be confirmed"},
+        {"frame_id": 61, "t_s": 3.8125, "bbox": [0.17, 0.14, 0.47, 0.52], "note": "suspended — a clear gap is visible between the pipe and the trailer bed"},
+        {"frame_id": 80, "t_s": 5.0, "bbox": [0.20, 0.10, 0.53, 0.45], "note": "suspended — hanging higher, more horizontal orientation"},
+        {"frame_id": 100, "t_s": 6.25, "bbox": [0.24, 0.08, 0.56, 0.40], "note": "suspended — higher still; hook and chain sling visible above it"},
+        {"frame_id": 120, "t_s": 7.5, "bbox": [0.30, 0.10, 0.62, 0.42], "note": "suspended — moved rightward over the open yard area"},
+        {"frame_id": 139, "t_s": 8.6875, "bbox": [0.33, 0.10, 0.64, 0.42], "note": "suspended — further right; a multi-leg chain sling is visible"},
+        {"frame_id": 159, "t_s": 9.9375, "bbox": [0.32, 0.10, 0.63, 0.42], "note": "suspended — near the center of the yard, elevated"}
+      ]
+    },
+    {
+      "local_id": "rigging-1",
+      "kind": "rigging",
+      "canonical_label": "crane hook with chain sling",
+      "visible_attributes": "Hook block with chain sling legs (appears to be 2 to 4 legs) running from the hook down to the pipe, wrapped around/attached to it.",
+      "state": "attached and load-bearing throughout; goes from lightly-taut to fully taut as the pipe transitions from resting to fully suspended",
+      "confidence": 0.78,
+      "regions": [
+        {"frame_id": 2, "t_s": 0.125, "bbox": [0.19, 0.03, 0.31, 0.28], "note": "chains visible from hook down to pipe, only lightly taut"},
+        {"frame_id": 22, "t_s": 1.375, "bbox": [0.19, 0.03, 0.31, 0.27], "note": "similar to previous frame"},
+        {"frame_id": 41, "t_s": 2.5625, "bbox": [0.20, 0.03, 0.33, 0.25], "note": "chains appear taut, bearing more load as the pipe lifts"},
+        {"frame_id": 61, "t_s": 3.8125, "bbox": [0.23, 0.02, 0.37, 0.20], "note": "chains taut, pipe fully hanging"},
+        {"frame_id": 80, "t_s": 5.0, "bbox": [0.28, 0.02, 0.42, 0.17], "note": "hook block visible above pipe, chains fanned out"},
+        {"frame_id": 100, "t_s": 6.25, "bbox": [0.32, 0.01, 0.46, 0.15], "note": "hook and chain sling clearly visible"},
+        {"frame_id": 120, "t_s": 7.5, "bbox": [0.38, 0.0, 0.52, 0.16], "note": "bridle-style sling visible, legs spreading down to the pipe"},
+        {"frame_id": 139, "t_s": 8.6875, "bbox": [0.42, 0.0, 0.55, 0.17], "note": "multi-leg chain sling clearly visible, appears to be 4 legs"},
+        {"frame_id": 159, "t_s": 9.9375, "bbox": [0.40, 0.0, 0.54, 0.18], "note": "hook and chain sling visible above the pipe"}
+      ]
+    },
+    {
+      "local_id": "truck-1",
+      "kind": "vehicle",
+      "canonical_label": "flatbed trailer truck",
+      "visible_attributes": "Green-and-white tractor cab at bottom-left towing/coupled to a flatbed trailer; the cab has lettering on the door that is illegible except for '...com'; the flatbed bed has a ridged/ramped loading surface, empty beneath the pipe once it is lifted clear.",
+      "state": "stationary, parked",
+      "confidence": 0.85,
+      "regions": [
+        {"frame_id": 2, "t_s": 0.125, "bbox": [0.0, 0.55, 0.23, 0.97]},
+        {"frame_id": 22, "t_s": 1.375, "bbox": [0.0, 0.55, 0.23, 0.97]},
+        {"frame_id": 41, "t_s": 2.5625, "bbox": [0.0, 0.55, 0.23, 0.97]},
+        {"frame_id": 61, "t_s": 3.8125, "bbox": [0.0, 0.55, 0.23, 0.97]},
+        {"frame_id": 80, "t_s": 5.0, "bbox": [0.0, 0.55, 0.23, 0.97]},
+        {"frame_id": 100, "t_s": 6.25, "bbox": [0.0, 0.55, 0.23, 0.97]},
+        {"frame_id": 120, "t_s": 7.5, "bbox": [0.0, 0.55, 0.23, 0.97]},
+        {"frame_id": 139, "t_s": 8.6875, "bbox": [0.0, 0.55, 0.23, 0.97]},
+        {"frame_id": 159, "t_s": 9.9375, "bbox": [0.0, 0.55, 0.23, 0.97]}
+      ]
+    },
+    {
+      "local_id": "worker-1",
+      "kind": "worker",
+      "canonical_label": "worker in orange/red hi-vis vest",
+      "visible_attributes": "Wears an orange/red hi-vis vest with reflective stripes and a white or orange hard hat; positioned near the truck/trailer throughout the window.",
+      "state": "standing/walking on foot near the truck and load, facing toward the pipe",
+      "confidence": 0.85,
+      "regions": [
+        {"frame_id": 2, "t_s": 0.125, "bbox": [0.275, 0.72, 0.32, 0.97]},
+        {"frame_id": 22, "t_s": 1.375, "bbox": [0.275, 0.72, 0.32, 0.97]},
+        {"frame_id": 41, "t_s": 2.5625, "bbox": [0.27, 0.70, 0.32, 0.95]},
+        {"frame_id": 61, "t_s": 3.8125, "bbox": [0.26, 0.70, 0.32, 0.95]},
+        {"frame_id": 80, "t_s": 5.0, "bbox": [0.26, 0.68, 0.32, 0.93]},
+        {"frame_id": 100, "t_s": 6.25, "bbox": [0.26, 0.65, 0.33, 0.90]},
+        {"frame_id": 120, "t_s": 7.5, "bbox": [0.28, 0.62, 0.35, 0.90]},
+        {"frame_id": 139, "t_s": 8.6875, "bbox": [0.26, 0.60, 0.33, 0.88]},
+        {"frame_id": 159, "t_s": 9.9375, "bbox": [0.24, 0.58, 0.31, 0.86]}
+      ]
+    },
+    {
+      "local_id": "worker-2",
+      "kind": "worker",
+      "canonical_label": "worker in yellow-green hi-vis vest",
+      "visible_attributes": "Wears a yellow-green hi-vis vest with reflective stripes and a white hard hat; starts further out in the open yard and gradually moves closer to worker-1 over the course of the window. In later frames the two workers' vest colors appear more similar (both yellow-toned), possibly due to lighting/viewing angle rather than a garment change.",
+      "state": "standing/walking on foot in the open yard, gradually converging toward worker-1",
+      "confidence": 0.83,
+      "regions": [
+        {"frame_id": 2, "t_s": 0.125, "bbox": [0.455, 0.80, 0.50, 1.0]},
+        {"frame_id": 22, "t_s": 1.375, "bbox": [0.455, 0.80, 0.50, 1.0]},
+        {"frame_id": 41, "t_s": 2.5625, "bbox": [0.45, 0.78, 0.50, 1.0]},
+        {"frame_id": 61, "t_s": 3.8125, "bbox": [0.43, 0.78, 0.49, 1.0]},
+        {"frame_id": 80, "t_s": 5.0, "bbox": [0.42, 0.75, 0.48, 0.98]},
+        {"frame_id": 100, "t_s": 6.25, "bbox": [0.40, 0.68, 0.47, 0.95]},
+        {"frame_id": 120, "t_s": 7.5, "bbox": [0.42, 0.62, 0.49, 0.92]},
+        {"frame_id": 139, "t_s": 8.6875, "bbox": [0.40, 0.58, 0.47, 0.88]},
+        {"frame_id": 159, "t_s": 9.9375, "bbox": [0.30, 0.56, 0.37, 0.86]}
+      ]
+    },
+    {
+      "local_id": "scissor_lift-1",
+      "kind": "machinery",
+      "canonical_label": "orange scissor lift / aerial work platform",
+      "visible_attributes": "Small orange aerial work platform (scissor-lift style), parked and unoccupied, in the mid-ground behind/right of the crane.",
+      "state": "stationary, parked, unoccupied",
+      "confidence": 0.68,
+      "regions": [
+        {"frame_id": 2, "t_s": 0.125, "bbox": [0.15, 0.18, 0.28, 0.42]},
+        {"frame_id": 22, "t_s": 1.375, "bbox": [0.15, 0.18, 0.28, 0.42]},
+        {"frame_id": 41, "t_s": 2.5625, "bbox": [0.15, 0.18, 0.28, 0.42]},
+        {"frame_id": 61, "t_s": 3.8125, "bbox": [0.15, 0.18, 0.28, 0.42]},
+        {"frame_id": 80, "t_s": 5.0, "bbox": [0.15, 0.18, 0.28, 0.42]},
+        {"frame_id": 100, "t_s": 6.25, "bbox": [0.15, 0.18, 0.28, 0.42]},
+        {"frame_id": 120, "t_s": 7.5, "bbox": [0.15, 0.18, 0.28, 0.42]},
+        {"frame_id": 139, "t_s": 8.6875, "bbox": [0.15, 0.18, 0.28, 0.42]},
+        {"frame_id": 159, "t_s": 9.9375, "bbox": [0.15, 0.18, 0.28, 0.42]}
+      ]
+    },
+    {
+      "local_id": "segment_stack-1",
+      "kind": "material",
+      "canonical_label": "tall stack of precast concrete ring segments",
+      "visible_attributes": "Tall stack of large, light-gray precast concrete ring/segment pieces arranged concentrically into a tower-like drum shape on the right side of the yard; dark loose material (soil/aggregate) piled at its base.",
+      "state": "stacked, stationary",
+      "confidence": 0.85,
+      "regions": [
+        {"frame_id": 2, "t_s": 0.125, "bbox": [0.71, 0.0, 1.0, 0.88]},
+        {"frame_id": 22, "t_s": 1.375, "bbox": [0.71, 0.0, 1.0, 0.88]},
+        {"frame_id": 41, "t_s": 2.5625, "bbox": [0.71, 0.0, 1.0, 0.88]},
+        {"frame_id": 61, "t_s": 3.8125, "bbox": [0.71, 0.0, 1.0, 0.88]},
+        {"frame_id": 80, "t_s": 5.0, "bbox": [0.71, 0.0, 1.0, 0.88]},
+        {"frame_id": 100, "t_s": 6.25, "bbox": [0.71, 0.0, 1.0, 0.88]},
+        {"frame_id": 120, "t_s": 7.5, "bbox": [0.71, 0.0, 1.0, 0.88]},
+        {"frame_id": 139, "t_s": 8.6875, "bbox": [0.71, 0.0, 1.0, 0.88]},
+        {"frame_id": 159, "t_s": 9.9375, "bbox": [0.71, 0.0, 1.0, 0.88]}
+      ]
+    },
+    {
+      "local_id": "segment_stack-2",
+      "kind": "material",
+      "canonical_label": "stacked rows of curved precast concrete segments on a rack",
+      "visible_attributes": "Rows of flat, curved, light-gray precast concrete segments stacked horizontally on a rack/shelving structure, in the left/mid background near the crane.",
+      "state": "stacked, stationary",
+      "confidence": 0.68,
+      "regions": [
+        {"frame_id": 2, "t_s": 0.125, "bbox": [0.0, 0.0, 0.26, 0.28]},
+        {"frame_id": 22, "t_s": 1.375, "bbox": [0.0, 0.0, 0.26, 0.28]},
+        {"frame_id": 41, "t_s": 2.5625, "bbox": [0.0, 0.0, 0.26, 0.28]},
+        {"frame_id": 61, "t_s": 3.8125, "bbox": [0.0, 0.0, 0.26, 0.28]},
+        {"frame_id": 80, "t_s": 5.0, "bbox": [0.0, 0.0, 0.26, 0.28]},
+        {"frame_id": 100, "t_s": 6.25, "bbox": [0.0, 0.0, 0.26, 0.28]},
+        {"frame_id": 120, "t_s": 7.5, "bbox": [0.0, 0.0, 0.26, 0.28]},
+        {"frame_id": 139, "t_s": 8.6875, "bbox": [0.0, 0.0, 0.26, 0.28]},
+        {"frame_id": 159, "t_s": 9.9375, "bbox": [0.0, 0.0, 0.26, 0.28]}
+      ]
+    },
+    {
+      "local_id": "barrier-1",
+      "kind": "structure",
+      "canonical_label": "perimeter fence with privacy screening",
+      "visible_attributes": "Metal fence topped with white privacy screening/mesh material running along the rear boundary of the yard, with trees visible behind it.",
+      "state": "fixed in place",
+      "confidence": 0.75,
+      "regions": [
+        {"frame_id": 2, "t_s": 0.125, "bbox": [0.0, 0.0, 1.0, 0.14]},
+        {"frame_id": 22, "t_s": 1.375, "bbox": [0.0, 0.0, 1.0, 0.14]},
+        {"frame_id": 41, "t_s": 2.5625, "bbox": [0.0, 0.0, 1.0, 0.14]},
+        {"frame_id": 61, "t_s": 3.8125, "bbox": [0.0, 0.0, 1.0, 0.14]},
+        {"frame_id": 80, "t_s": 5.0, "bbox": [0.0, 0.0, 1.0, 0.14]},
+        {"frame_id": 100, "t_s": 6.25, "bbox": [0.0, 0.0, 1.0, 0.14]},
+        {"frame_id": 120, "t_s": 7.5, "bbox": [0.0, 0.0, 1.0, 0.14]},
+        {"frame_id": 139, "t_s": 8.6875, "bbox": [0.0, 0.0, 1.0, 0.14]},
+        {"frame_id": 159, "t_s": 9.9375, "bbox": [0.0, 0.0, 1.0, 0.14]}
+      ]
+    },
+    {
+      "local_id": "mat-1",
+      "kind": "structure",
+      "canonical_label": "ground-mounted mat/plate with taped X marking",
+      "visible_attributes": "Dark rectangular ground-level mat or plate with a black-and-white taped/painted X pattern, with a short section of low railing beside it, embedded in the paved yard surface. Its specific function could not be determined from the frames.",
+      "state": "fixed to the ground",
+      "confidence": 0.6,
+      "regions": [
+        {"frame_id": 2, "t_s": 0.125, "bbox": [0.47, 0.40, 0.67, 0.57]},
+        {"frame_id": 22, "t_s": 1.375, "bbox": [0.47, 0.40, 0.67, 0.57]},
+        {"frame_id": 41, "t_s": 2.5625, "bbox": [0.47, 0.40, 0.67, 0.57]},
+        {"frame_id": 61, "t_s": 3.8125, "bbox": [0.47, 0.40, 0.67, 0.57]},
+        {"frame_id": 80, "t_s": 5.0, "bbox": [0.47, 0.40, 0.67, 0.57]},
+        {"frame_id": 100, "t_s": 6.25, "bbox": [0.47, 0.40, 0.67, 0.57]},
+        {"frame_id": 120, "t_s": 7.5, "bbox": [0.47, 0.40, 0.67, 0.57]},
+        {"frame_id": 139, "t_s": 8.6875, "bbox": [0.47, 0.40, 0.67, 0.57]},
+        {"frame_id": 159, "t_s": 9.9375, "bbox": [0.47, 0.40, 0.67, 0.57]}
+      ]
+    },
+    {
+      "local_id": "cone-1",
+      "kind": "other",
+      "canonical_label": "traffic cone",
+      "visible_attributes": "Single orange traffic cone standing on the pavement near mat-1.",
+      "state": "stationary",
+      "confidence": 0.75,
+      "regions": [
+        {"frame_id": 2, "t_s": 0.125, "bbox": [0.45, 0.60, 0.50, 0.72]},
+        {"frame_id": 22, "t_s": 1.375, "bbox": [0.45, 0.60, 0.50, 0.72]},
+        {"frame_id": 41, "t_s": 2.5625, "bbox": [0.45, 0.60, 0.50, 0.72]},
+        {"frame_id": 61, "t_s": 3.8125, "bbox": [0.45, 0.60, 0.50, 0.72]},
+        {"frame_id": 80, "t_s": 5.0, "bbox": [0.45, 0.60, 0.50, 0.72]},
+        {"frame_id": 100, "t_s": 6.25, "bbox": [0.45, 0.60, 0.50, 0.72]},
+        {"frame_id": 120, "t_s": 7.5, "bbox": [0.45, 0.60, 0.50, 0.72]},
+        {"frame_id": 139, "t_s": 8.6875, "bbox": [0.45, 0.60, 0.50, 0.72]},
+        {"frame_id": 159, "t_s": 9.9375, "bbox": [0.45, 0.60, 0.50, 0.72]}
+      ]
+    },
+    {
+      "local_id": "sign-1",
+      "kind": "other",
+      "canonical_label": "small sign board on a tripod stand",
+      "visible_attributes": "Small rectangular sign board (white/red coloring) mounted on a thin tripod-style stand, placed on the ground near worker-1; any text on it is illegible at this resolution.",
+      "state": "stationary, placed on the ground",
+      "confidence": 0.5,
+      "regions": [
+        {"frame_id": 61, "t_s": 3.8125, "bbox": [0.24, 0.75, 0.29, 0.95]},
+        {"frame_id": 80, "t_s": 5.0, "bbox": [0.24, 0.73, 0.29, 0.93]},
+        {"frame_id": 100, "t_s": 6.25, "bbox": [0.23, 0.70, 0.29, 0.90]},
+        {"frame_id": 120, "t_s": 7.5, "bbox": [0.26, 0.68, 0.31, 0.88]}
+      ]
+    },
+    {
+      "local_id": "antenna-1",
+      "kind": "other",
+      "canonical_label": "satellite dish/antenna on a pole",
+      "visible_attributes": "Small satellite dish/antenna mounted on a pole, on the right side of the yard near the tall segment stack.",
+      "state": "fixed, mounted",
+      "confidence": 0.6,
+      "regions": [
+        {"frame_id": 2, "t_s": 0.125, "bbox": [0.84, 0.60, 0.90, 0.72]},
+        {"frame_id": 22, "t_s": 1.375, "bbox": [0.84, 0.60, 0.90, 0.72]},
+        {"frame_id": 41, "t_s": 2.5625, "bbox": [0.84, 0.60, 0.90, 0.72]},
+        {"frame_id": 61, "t_s": 3.8125, "bbox": [0.84, 0.60, 0.90, 0.72]},
+        {"frame_id": 80, "t_s": 5.0, "bbox": [0.84, 0.60, 0.90, 0.72]},
+        {"frame_id": 100, "t_s": 6.25, "bbox": [0.84, 0.60, 0.90, 0.72]},
+        {"frame_id": 120, "t_s": 7.5, "bbox": [0.84, 0.60, 0.90, 0.72]},
+        {"frame_id": 139, "t_s": 8.6875, "bbox": [0.84, 0.60, 0.90, 0.72]},
+        {"frame_id": 159, "t_s": 9.9375, "bbox": [0.84, 0.60, 0.90, 0.72]}
+      ]
+    },
+    {
+      "local_id": "vegetation-1",
+      "kind": "other",
+      "canonical_label": "trees/vegetation beyond the rear fence",
+      "visible_attributes": "Green trees/vegetation visible above and beyond the rear fence line, spanning most of the width of the frame.",
+      "state": "static background",
+      "confidence": 0.7,
+      "regions": [
+        {"frame_id": 2, "t_s": 0.125, "bbox": [0.0, 0.0, 0.75, 0.10]},
+        {"frame_id": 22, "t_s": 1.375, "bbox": [0.0, 0.0, 0.75, 0.10]},
+        {"frame_id": 41, "t_s": 2.5625, "bbox": [0.0, 0.0, 0.75, 0.10]},
+        {"frame_id": 61, "t_s": 3.8125, "bbox": [0.0, 0.0, 0.75, 0.10]},
+        {"frame_id": 80, "t_s": 5.0, "bbox": [0.0, 0.0, 0.75, 0.10]},
+        {"frame_id": 100, "t_s": 6.25, "bbox": [0.0, 0.0, 0.75, 0.10]},
+        {"frame_id": 120, "t_s": 7.5, "bbox": [0.0, 0.0, 0.75, 0.10]},
+        {"frame_id": 139, "t_s": 8.6875, "bbox": [0.0, 0.0, 0.75, 0.10]},
+        {"frame_id": 159, "t_s": 9.9375, "bbox": [0.0, 0.0, 0.75, 0.10]}
+      ]
+    }
+  ],
+  "spatial_relations": [
+    {"subject": "truck-1", "object": "load-1", "relation": "supports", "frame_id": 2, "confidence": 0.8, "note": "trailer bed physically holds the lower end of the pipe"},
+    {"subject": "truck-1", "object": "load-1", "relation": "supports", "frame_id": 22, "confidence": 0.8},
+    {"subject": "rigging-1", "object": "load-1", "relation": "attached_to", "frame_id": 2, "confidence": 0.85},
+    {"subject": "rigging-1", "object": "crane-1", "relation": "attached_to", "frame_id": 2, "confidence": 0.7, "note": "hook is the end of the crane's hoist line"},
+    {"subject": "load-1", "object": "rigging-1", "relation": "under", "frame_id": 61, "confidence": 0.85},
+    {"subject": "load-1", "object": "rigging-1", "relation": "under", "frame_id": 100, "confidence": 0.85},
+    {"subject": "load-1", "object": "rigging-1", "relation": "under", "frame_id": 159, "confidence": 0.85},
+    {"subject": "load-1", "object": "truck-1", "relation": "over", "frame_id": 80, "confidence": 0.75, "note": "pipe hangs above the (now empty) trailer bed"},
+    {"subject": "load-1", "object": "truck-1", "relation": "over", "frame_id": 100, "confidence": 0.7},
+    {"subject": "crane-1", "object": "truck-1", "relation": "beside", "frame_id": 2, "confidence": 0.8},
+    {"subject": "crane-1", "object": "truck-1", "relation": "beside", "frame_id": 159, "confidence": 0.8},
+    {"subject": "scissor_lift-1", "object": "crane-1", "relation": "beside", "frame_id": 2, "confidence": 0.6},
+    {"subject": "worker-1", "object": "truck-1", "relation": "beside", "frame_id": 2, "confidence": 0.8},
+    {"subject": "worker-1", "object": "truck-1", "relation": "beside", "frame_id": 159, "confidence": 0.75},
+    {"subject": "worker-2", "object": "worker-1", "relation": "beside", "frame_id": 159, "confidence": 0.7, "note": "the two workers have converged to stand close together by the end of the window"},
+    {"subject": "cone-1", "object": "mat-1", "relation": "adjacent", "frame_id": 2, "confidence": 0.7},
+    {"subject": "sign-1", "object": "worker-1", "relation": "adjacent", "frame_id": 80, "confidence": 0.55}
+  ],
+  "possession_relations": [
+    {"controller": "crane-1", "controlled": "load-1", "type": "hoists", "note": "the crane's boom and hook raise and move the pipe via the chain sling"},
+    {"controller": "rigging-1", "controlled": "load-1", "type": "rigs", "note": "the chain sling legs are wrapped around/attached to the pipe, connecting it to the hook"}
+  ],
+  "events": [
+    {
+      "local_id": "event-1",
+      "label": "lift-off",
+      "summary": "The crane lifts the pipe clear off the flatbed trailer bed, transitioning it from resting-on-trailer to fully suspended.",
+      "participants": [
+        {"entity": "crane-1", "role": "agent"},
+        {"entity": "load-1", "role": "patient"},
+        {"entity": "rigging-1", "role": "instrument"}
+      ],
+      "time_range": [0.125, 3.8125]
+    },
+    {
+      "local_id": "event-2",
+      "label": "load-swing",
+      "summary": "The suspended pipe is raised further and moved (slewed) by the crane from above the flatbed trailer toward the open center of the paved yard.",
+      "participants": [
+        {"entity": "crane-1", "role": "agent"},
+        {"entity": "load-1", "role": "patient"}
+      ],
+      "time_range": [3.8125, 9.9375]
+    },
+    {
+      "local_id": "event-3",
+      "label": "workers-follow",
+      "summary": "The two workers walk across the yard on foot, staying near the path of the suspended pipe and gradually converging toward each other.",
+      "participants": [
+        {"entity": "worker-1", "role": "agent"},
+        {"entity": "worker-2", "role": "agent"}
+      ],
+      "time_range": [0.125, 9.9375]
+    }
+  ],
+  "confidence": 0.82,
+  "notes": "Camera is a fixed, elevated CCTV-style view with a burned-in timestamp overlay (top-left of frame); the overlay is a video artifact, not treated as a scene entity. The crane's undercarriage (wheels vs. tracks) is cut off by the left frame edge in all 9 frames, so its exact chassis type could not be confirmed. Text on the workers' hi-vis vests and on the small sign board (sign-1) is visible but illegible at this resolution. The two workers' vest colors appear to shift in apparent hue across frames (orange-red vs. yellow-green), which may reflect lighting/reflectivity/viewing-angle changes rather than a change of garment; they are treated as the same two individuals throughout, with slightly lower confidence on exact vest color in the later frames. The pipe's transition from resting-on-trailer to fully suspended is gradual; frame 41 (t=2.5625s) is an ambiguous transition point where continued contact with the trailer bed could not be confirmed with certainty, so its load-1 state is marked unclear. The dark ground mat/plate (mat-1) is described purely by appearance; its specific function (e.g., weighing plate, service-pit cover) could not be determined. All bounding boxes are careful visual estimates normalized to each frame's dimensions; static background entities (truck-1, scissor_lift-1, segment_stack-1, segment_stack-2, barrier-1, mat-1, cone-1, antenna-1, vegetation-1) are reported with essentially unchanged boxes across frames since the camera does not move."
+}

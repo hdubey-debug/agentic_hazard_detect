@@ -1,0 +1,81 @@
+{
+  "video_id": "wan2.6_0004",
+  "filename": "wan2.6_0004.mp4",
+  "duration_s": 10.0,
+  "native_fps": 30.0,
+  "n_agents": 1,
+  "frames_per_window": 9,
+  "max_edge_px": 640,
+  "windows": [
+    {
+      "index": 1,
+      "t0": 0.0,
+      "t1": 10.0,
+      "frames": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1333,
+          "path": "frames/win1_f0004.png",
+          "w": 640,
+          "h": 337
+        },
+        {
+          "frame_id": 41,
+          "t_s": 1.3667,
+          "path": "frames/win1_f0041.png",
+          "w": 640,
+          "h": 337
+        },
+        {
+          "frame_id": 77,
+          "t_s": 2.5667,
+          "path": "frames/win1_f0077.png",
+          "w": 640,
+          "h": 337
+        },
+        {
+          "frame_id": 114,
+          "t_s": 3.8,
+          "path": "frames/win1_f0114.png",
+          "w": 640,
+          "h": 337
+        },
+        {
+          "frame_id": 150,
+          "t_s": 5.0,
+          "path": "frames/win1_f0150.png",
+          "w": 640,
+          "h": 337
+        },
+        {
+          "frame_id": 186,
+          "t_s": 6.2,
+          "path": "frames/win1_f0186.png",
+          "w": 640,
+          "h": 337
+        },
+        {
+          "frame_id": 223,
+          "t_s": 7.4333,
+          "path": "frames/win1_f0223.png",
+          "w": 640,
+          "h": 337
+        },
+        {
+          "frame_id": 259,
+          "t_s": 8.6333,
+          "path": "frames/win1_f0259.png",
+          "w": 640,
+          "h": 337
+        },
+        {
+          "frame_id": 296,
+          "t_s": 9.8667,
+          "path": "frames/win1_f0296.png",
+          "w": 640,
+          "h": 337
+        }
+      ]
+    }
+  ]
+}

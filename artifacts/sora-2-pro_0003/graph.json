@@ -1,0 +1,2456 @@
+{
+  "schema_version": "3.0",
+  "video_id": "sora-2-pro_0003",
+  "generator": "sora-2-pro",
+  "label": "safe",
+  "duration_s": 8.0,
+  "native_fps": 30.0,
+  "n_agents": 1,
+  "nodes": {
+    "scenes": [
+      {
+        "id": "S1",
+        "label": "Bridge-pier construction site with a mobile crane operating beside an elevated overpass",
+        "visible_cues": "A reinforced-concrete column with an exposed vertical rebar cage on top, beside a second, taller adjacent structure wrapped in tan fabric/tarp, both surrounded by tube-and-coupler scaffolding with two workers on it; a green telescopic mobile crane with its boom raised toward the upper left and a hook with a small suspended object hanging from cables; ground-level equipment at lower left (an orange machine, a light-blue panel/structure, small indistinct objects), a reddish rebar/rod bundle and a tarp-covered pile near the column base, orange barrier fencing in the foreground; a background elevated roadway with vehicle(s) crossing beneath/near the crane, and a hazy city skyline under an overcast sky; a CCTV-style on-screen text overlay (camera/site identifier and a date/time readout) in the top-left and top-right corners throughout.",
+        "time_range_s": [
+          0.0,
+          8.0
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      }
+    ],
+    "entities": [
+      {
+        "id": "E1",
+        "kind": "crane",
+        "canonical_label": "Green mobile telescopic crane",
+        "visible_attributes": "Green-painted truck-mounted telescopic boom crane; boom raised at a steep angle from a turret at lower-center toward the upper-left, extending beyond the top edge of the frame; carrier body with cab and extended outriggers visible at ground level; a black sheave/pulley is visible at a bend point partway up the boom.",
+        "state": "stationary; boom raised, outriggers deployed",
+        "first_s": 0.1333,
+        "last_s": 7.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.85,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.08,
+              0.05,
+              0.5,
+              0.93
+            ]
+          },
+          {
+            "frame_id": 33,
+            "t_s": 1.1,
+            "bbox": [
+              0.08,
+              0.05,
+              0.5,
+              0.93
+            ]
+          },
+          {
+            "frame_id": 62,
+            "t_s": 2.0667,
+            "bbox": [
+              0.08,
+              0.05,
+              0.5,
+              0.93
+            ]
+          },
+          {
+            "frame_id": 91,
+            "t_s": 3.0333,
+            "bbox": [
+              0.08,
+              0.05,
+              0.5,
+              0.93
+            ]
+          },
+          {
+            "frame_id": 120,
+            "t_s": 4.0,
+            "bbox": [
+              0.08,
+              0.05,
+              0.5,
+              0.93
+            ]
+          },
+          {
+            "frame_id": 149,
+            "t_s": 4.9667,
+            "bbox": [
+              0.08,
+              0.05,
+              0.5,
+              0.93
+            ]
+          },
+          {
+            "frame_id": 178,
+            "t_s": 5.9333,
+            "bbox": [
+              0.08,
+              0.05,
+              0.5,
+              0.93
+            ]
+          },
+          {
+            "frame_id": 207,
+            "t_s": 6.9,
+            "bbox": [
+              0.08,
+              0.05,
+              0.5,
+              0.93
+            ]
+          },
+          {
+            "frame_id": 236,
+            "t_s": 7.8667,
+            "bbox": [
+              0.08,
+              0.05,
+              0.5,
+              0.93
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E2",
+        "kind": "rigging",
+        "canonical_label": "Crane hook block and hoist cables",
+        "visible_attributes": "Thin cable lines running from the boom-tip pulley up and toward the left, terminating in a small dark hook/block assembly near the top-left corner of the frame; a second cable line is also visible running toward the upper-left, which may be a boom pendant/backstay line rather than a hoist line.",
+        "state": "suspended",
+        "first_s": 0.1333,
+        "last_s": 7.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.5,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.06,
+              0.06,
+              0.32,
+              0.24
+            ]
+          },
+          {
+            "frame_id": 33,
+            "t_s": 1.1,
+            "bbox": [
+              0.06,
+              0.06,
+              0.32,
+              0.24
+            ]
+          },
+          {
+            "frame_id": 62,
+            "t_s": 2.0667,
+            "bbox": [
+              0.06,
+              0.06,
+              0.32,
+              0.24
+            ]
+          },
+          {
+            "frame_id": 91,
+            "t_s": 3.0333,
+            "bbox": [
+              0.06,
+              0.06,
+              0.32,
+              0.24
+            ]
+          },
+          {
+            "frame_id": 120,
+            "t_s": 4.0,
+            "bbox": [
+              0.06,
+              0.06,
+              0.32,
+              0.24
+            ]
+          },
+          {
+            "frame_id": 149,
+            "t_s": 4.9667,
+            "bbox": [
+              0.06,
+              0.06,
+              0.32,
+              0.24
+            ]
+          },
+          {
+            "frame_id": 178,
+            "t_s": 5.9333,
+            "bbox": [
+              0.06,
+              0.06,
+              0.32,
+              0.24
+            ]
+          },
+          {
+            "frame_id": 207,
+            "t_s": 6.9,
+            "bbox": [
+              0.06,
+              0.06,
+              0.32,
+              0.24
+            ]
+          },
+          {
+            "frame_id": 236,
+            "t_s": 7.8667,
+            "bbox": [
+              0.06,
+              0.06,
+              0.32,
+              0.24
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E3",
+        "kind": "load",
+        "canonical_label": "Small object suspended from the crane hook",
+        "visible_attributes": "Small, dark, compact object hanging directly below the hook block near the top-left corner of the frame; too small and distant to identify material or type; may be an empty hook/weight block rather than an actual carried load.",
+        "state": "suspended",
+        "first_s": 0.1333,
+        "last_s": 7.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.4,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.08,
+              0.15,
+              0.15,
+              0.24
+            ]
+          },
+          {
+            "frame_id": 33,
+            "t_s": 1.1,
+            "bbox": [
+              0.08,
+              0.15,
+              0.15,
+              0.24
+            ]
+          },
+          {
+            "frame_id": 62,
+            "t_s": 2.0667,
+            "bbox": [
+              0.08,
+              0.15,
+              0.15,
+              0.24
+            ]
+          },
+          {
+            "frame_id": 91,
+            "t_s": 3.0333,
+            "bbox": [
+              0.08,
+              0.15,
+              0.15,
+              0.24
+            ]
+          },
+          {
+            "frame_id": 120,
+            "t_s": 4.0,
+            "bbox": [
+              0.08,
+              0.15,
+              0.15,
+              0.24
+            ]
+          },
+          {
+            "frame_id": 149,
+            "t_s": 4.9667,
+            "bbox": [
+              0.08,
+              0.15,
+              0.15,
+              0.24
+            ]
+          },
+          {
+            "frame_id": 178,
+            "t_s": 5.9333,
+            "bbox": [
+              0.08,
+              0.15,
+              0.15,
+              0.24
+            ]
+          },
+          {
+            "frame_id": 207,
+            "t_s": 6.9,
+            "bbox": [
+              0.08,
+              0.15,
+              0.15,
+              0.24
+            ]
+          },
+          {
+            "frame_id": 236,
+            "t_s": 7.8667,
+            "bbox": [
+              0.08,
+              0.15,
+              0.15,
+              0.24
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E4",
+        "kind": "structure",
+        "canonical_label": "Concrete column/pier (near, with exposed rebar cage)",
+        "visible_attributes": "Rectangular reinforced-concrete column, tan/gray coloring with formwork tie marks visible on the surface; open top with a projecting cage of vertical reinforcing bars; tube-and-coupler scaffolding erected along its front/left face.",
+        "state": "under construction; fixed in place",
+        "first_s": 0.1333,
+        "last_s": 7.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.85,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.5,
+              0.1,
+              0.68,
+              0.76
+            ]
+          },
+          {
+            "frame_id": 33,
+            "t_s": 1.1,
+            "bbox": [
+              0.5,
+              0.1,
+              0.68,
+              0.76
+            ]
+          },
+          {
+            "frame_id": 62,
+            "t_s": 2.0667,
+            "bbox": [
+              0.5,
+              0.1,
+              0.68,
+              0.76
+            ]
+          },
+          {
+            "frame_id": 91,
+            "t_s": 3.0333,
+            "bbox": [
+              0.5,
+              0.1,
+              0.68,
+              0.76
+            ]
+          },
+          {
+            "frame_id": 120,
+            "t_s": 4.0,
+            "bbox": [
+              0.5,
+              0.1,
+              0.68,
+              0.76
+            ]
+          },
+          {
+            "frame_id": 149,
+            "t_s": 4.9667,
+            "bbox": [
+              0.5,
+              0.1,
+              0.68,
+              0.76
+            ]
+          },
+          {
+            "frame_id": 178,
+            "t_s": 5.9333,
+            "bbox": [
+              0.5,
+              0.1,
+              0.68,
+              0.76
+            ]
+          },
+          {
+            "frame_id": 207,
+            "t_s": 6.9,
+            "bbox": [
+              0.5,
+              0.1,
+              0.68,
+              0.76
+            ]
+          },
+          {
+            "frame_id": 236,
+            "t_s": 7.8667,
+            "bbox": [
+              0.5,
+              0.1,
+              0.68,
+              0.76
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E5",
+        "kind": "material",
+        "canonical_label": "Vertical rebar cage atop structure-1",
+        "visible_attributes": "Dense array (roughly 15-20 visible) of dark, rust-toned vertical reinforcing bars projecting upward from the top of structure-1 in a roughly rectangular grid pattern.",
+        "state": "grounded (fixed/embedded in the column below, not suspended)",
+        "first_s": 0.1333,
+        "last_s": 7.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.75,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.52,
+              0.08,
+              0.66,
+              0.33
+            ]
+          },
+          {
+            "frame_id": 33,
+            "t_s": 1.1,
+            "bbox": [
+              0.52,
+              0.08,
+              0.66,
+              0.33
+            ]
+          },
+          {
+            "frame_id": 62,
+            "t_s": 2.0667,
+            "bbox": [
+              0.52,
+              0.08,
+              0.66,
+              0.33
+            ]
+          },
+          {
+            "frame_id": 91,
+            "t_s": 3.0333,
+            "bbox": [
+              0.52,
+              0.08,
+              0.66,
+              0.33
+            ]
+          },
+          {
+            "frame_id": 120,
+            "t_s": 4.0,
+            "bbox": [
+              0.52,
+              0.08,
+              0.66,
+              0.33
+            ]
+          },
+          {
+            "frame_id": 149,
+            "t_s": 4.9667,
+            "bbox": [
+              0.52,
+              0.08,
+              0.66,
+              0.33
+            ]
+          },
+          {
+            "frame_id": 178,
+            "t_s": 5.9333,
+            "bbox": [
+              0.52,
+              0.08,
+              0.66,
+              0.33
+            ]
+          },
+          {
+            "frame_id": 207,
+            "t_s": 6.9,
+            "bbox": [
+              0.52,
+              0.08,
+              0.66,
+              0.33
+            ]
+          },
+          {
+            "frame_id": 236,
+            "t_s": 7.8667,
+            "bbox": [
+              0.52,
+              0.08,
+              0.66,
+              0.33
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E6",
+        "kind": "structure",
+        "canonical_label": "Taller adjacent structure wrapped in tarp/fabric",
+        "visible_attributes": "Tall vertical structure immediately right of structure-1, fully wrapped top-to-bottom in tan/beige tarp or geotextile fabric (consistent with a curing blanket or formwork cover); scaffolding visible along its right/front face; extends higher than structure-1.",
+        "state": "covered; fixed in place",
+        "first_s": 0.1333,
+        "last_s": 7.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.65,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.68,
+              0.04,
+              0.91,
+              0.88
+            ]
+          },
+          {
+            "frame_id": 33,
+            "t_s": 1.1,
+            "bbox": [
+              0.68,
+              0.04,
+              0.91,
+              0.88
+            ]
+          },
+          {
+            "frame_id": 62,
+            "t_s": 2.0667,
+            "bbox": [
+              0.68,
+              0.04,
+              0.91,
+              0.88
+            ]
+          },
+          {
+            "frame_id": 91,
+            "t_s": 3.0333,
+            "bbox": [
+              0.68,
+              0.04,
+              0.91,
+              0.88
+            ]
+          },
+          {
+            "frame_id": 120,
+            "t_s": 4.0,
+            "bbox": [
+              0.68,
+              0.04,
+              0.91,
+              0.88
+            ]
+          },
+          {
+            "frame_id": 149,
+            "t_s": 4.9667,
+            "bbox": [
+              0.68,
+              0.04,
+              0.91,
+              0.88
+            ]
+          },
+          {
+            "frame_id": 178,
+            "t_s": 5.9333,
+            "bbox": [
+              0.68,
+              0.04,
+              0.91,
+              0.88
+            ]
+          },
+          {
+            "frame_id": 207,
+            "t_s": 6.9,
+            "bbox": [
+              0.68,
+              0.04,
+              0.91,
+              0.88
+            ]
+          },
+          {
+            "frame_id": 236,
+            "t_s": 7.8667,
+            "bbox": [
+              0.68,
+              0.04,
+              0.91,
+              0.88
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E7",
+        "kind": "structure",
+        "canonical_label": "Tube-and-coupler scaffold framework",
+        "visible_attributes": "Metal pipe scaffolding with horizontal and diagonal cross-bracing, erected against/around structure-1 and structure-2 across multiple levels, providing platforms on which the two workers stand.",
+        "state": "erected; fixed in place",
+        "first_s": 0.1333,
+        "last_s": 7.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.8,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.48,
+              0.27,
+              0.91,
+              0.9
+            ]
+          },
+          {
+            "frame_id": 33,
+            "t_s": 1.1,
+            "bbox": [
+              0.48,
+              0.27,
+              0.91,
+              0.9
+            ]
+          },
+          {
+            "frame_id": 62,
+            "t_s": 2.0667,
+            "bbox": [
+              0.48,
+              0.27,
+              0.91,
+              0.9
+            ]
+          },
+          {
+            "frame_id": 91,
+            "t_s": 3.0333,
+            "bbox": [
+              0.48,
+              0.27,
+              0.91,
+              0.9
+            ]
+          },
+          {
+            "frame_id": 120,
+            "t_s": 4.0,
+            "bbox": [
+              0.48,
+              0.27,
+              0.91,
+              0.9
+            ]
+          },
+          {
+            "frame_id": 149,
+            "t_s": 4.9667,
+            "bbox": [
+              0.48,
+              0.27,
+              0.91,
+              0.9
+            ]
+          },
+          {
+            "frame_id": 178,
+            "t_s": 5.9333,
+            "bbox": [
+              0.48,
+              0.27,
+              0.91,
+              0.9
+            ]
+          },
+          {
+            "frame_id": 207,
+            "t_s": 6.9,
+            "bbox": [
+              0.48,
+              0.27,
+              0.91,
+              0.9
+            ]
+          },
+          {
+            "frame_id": 236,
+            "t_s": 7.8667,
+            "bbox": [
+              0.48,
+              0.27,
+              0.91,
+              0.9
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E8",
+        "kind": "worker",
+        "canonical_label": "Worker on upper scaffold platform",
+        "visible_attributes": "Person in an orange/red high-visibility vest and helmet, standing on a scaffold platform near the top of structure-1, at the base of the rebar cage.",
+        "state": "standing",
+        "first_s": 0.1333,
+        "last_s": 7.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.75,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.534,
+              0.28,
+              0.564,
+              0.4
+            ]
+          },
+          {
+            "frame_id": 33,
+            "t_s": 1.1,
+            "bbox": [
+              0.534,
+              0.28,
+              0.564,
+              0.4
+            ]
+          },
+          {
+            "frame_id": 62,
+            "t_s": 2.0667,
+            "bbox": [
+              0.534,
+              0.28,
+              0.564,
+              0.4
+            ]
+          },
+          {
+            "frame_id": 91,
+            "t_s": 3.0333,
+            "bbox": [
+              0.534,
+              0.28,
+              0.564,
+              0.4
+            ]
+          },
+          {
+            "frame_id": 120,
+            "t_s": 4.0,
+            "bbox": [
+              0.534,
+              0.28,
+              0.564,
+              0.4
+            ]
+          },
+          {
+            "frame_id": 149,
+            "t_s": 4.9667,
+            "bbox": [
+              0.534,
+              0.28,
+              0.564,
+              0.4
+            ]
+          },
+          {
+            "frame_id": 178,
+            "t_s": 5.9333,
+            "bbox": [
+              0.534,
+              0.28,
+              0.564,
+              0.4
+            ]
+          },
+          {
+            "frame_id": 207,
+            "t_s": 6.9,
+            "bbox": [
+              0.534,
+              0.28,
+              0.564,
+              0.4
+            ]
+          },
+          {
+            "frame_id": 236,
+            "t_s": 7.8667,
+            "bbox": [
+              0.534,
+              0.28,
+              0.564,
+              0.4
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E9",
+        "kind": "worker",
+        "canonical_label": "Worker near base of column/scaffold",
+        "visible_attributes": "Person in an orange/yellow high-visibility vest, positioned lower on the scaffold structure or at ground level near the base of structure-1.",
+        "state": "standing",
+        "first_s": 0.1333,
+        "last_s": 7.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.55,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.495,
+              0.6,
+              0.525,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 33,
+            "t_s": 1.1,
+            "bbox": [
+              0.495,
+              0.6,
+              0.525,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 62,
+            "t_s": 2.0667,
+            "bbox": [
+              0.495,
+              0.6,
+              0.525,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 91,
+            "t_s": 3.0333,
+            "bbox": [
+              0.495,
+              0.6,
+              0.525,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 120,
+            "t_s": 4.0,
+            "bbox": [
+              0.495,
+              0.6,
+              0.525,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 149,
+            "t_s": 4.9667,
+            "bbox": [
+              0.495,
+              0.6,
+              0.525,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 178,
+            "t_s": 5.9333,
+            "bbox": [
+              0.495,
+              0.6,
+              0.525,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 207,
+            "t_s": 6.9,
+            "bbox": [
+              0.495,
+              0.6,
+              0.525,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 236,
+            "t_s": 7.8667,
+            "bbox": [
+              0.495,
+              0.6,
+              0.525,
+              0.72
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E10",
+        "kind": "machinery",
+        "canonical_label": "Orange mobile ground equipment",
+        "visible_attributes": "Compact orange/red machine at ground level to the left of the crane; shape suggests a boom- or scissor-type aerial work platform, or similar small mobile equipment; exact type not resolvable at this distance/resolution.",
+        "state": "stationary, parked",
+        "first_s": 0.1333,
+        "last_s": 7.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.45,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.13,
+              0.68,
+              0.27,
+              0.86
+            ]
+          },
+          {
+            "frame_id": 33,
+            "t_s": 1.1,
+            "bbox": [
+              0.13,
+              0.68,
+              0.27,
+              0.86
+            ]
+          },
+          {
+            "frame_id": 62,
+            "t_s": 2.0667,
+            "bbox": [
+              0.13,
+              0.68,
+              0.27,
+              0.86
+            ]
+          },
+          {
+            "frame_id": 91,
+            "t_s": 3.0333,
+            "bbox": [
+              0.13,
+              0.68,
+              0.27,
+              0.86
+            ]
+          },
+          {
+            "frame_id": 120,
+            "t_s": 4.0,
+            "bbox": [
+              0.13,
+              0.68,
+              0.27,
+              0.86
+            ]
+          },
+          {
+            "frame_id": 149,
+            "t_s": 4.9667,
+            "bbox": [
+              0.13,
+              0.68,
+              0.27,
+              0.86
+            ]
+          },
+          {
+            "frame_id": 178,
+            "t_s": 5.9333,
+            "bbox": [
+              0.13,
+              0.68,
+              0.27,
+              0.86
+            ]
+          },
+          {
+            "frame_id": 207,
+            "t_s": 6.9,
+            "bbox": [
+              0.13,
+              0.68,
+              0.27,
+              0.86
+            ]
+          },
+          {
+            "frame_id": 236,
+            "t_s": 7.8667,
+            "bbox": [
+              0.13,
+              0.68,
+              0.27,
+              0.86
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E11",
+        "kind": "other",
+        "canonical_label": "Light-blue panel/structure at ground level",
+        "visible_attributes": "Elongated light-blue and white structure at ground level near the base of the crane; could be a site hoarding panel, canopy, or covered equipment; not clearly identifiable at this resolution.",
+        "state": "stationary",
+        "first_s": 0.1333,
+        "last_s": 7.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.35,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.05,
+              0.74,
+              0.3,
+              0.87
+            ]
+          },
+          {
+            "frame_id": 33,
+            "t_s": 1.1,
+            "bbox": [
+              0.05,
+              0.74,
+              0.3,
+              0.87
+            ]
+          },
+          {
+            "frame_id": 62,
+            "t_s": 2.0667,
+            "bbox": [
+              0.05,
+              0.74,
+              0.3,
+              0.87
+            ]
+          },
+          {
+            "frame_id": 91,
+            "t_s": 3.0333,
+            "bbox": [
+              0.05,
+              0.74,
+              0.3,
+              0.87
+            ]
+          },
+          {
+            "frame_id": 120,
+            "t_s": 4.0,
+            "bbox": [
+              0.05,
+              0.74,
+              0.3,
+              0.87
+            ]
+          },
+          {
+            "frame_id": 149,
+            "t_s": 4.9667,
+            "bbox": [
+              0.05,
+              0.74,
+              0.3,
+              0.87
+            ]
+          },
+          {
+            "frame_id": 178,
+            "t_s": 5.9333,
+            "bbox": [
+              0.05,
+              0.74,
+              0.3,
+              0.87
+            ]
+          },
+          {
+            "frame_id": 207,
+            "t_s": 6.9,
+            "bbox": [
+              0.05,
+              0.74,
+              0.3,
+              0.87
+            ]
+          },
+          {
+            "frame_id": 236,
+            "t_s": 7.8667,
+            "bbox": [
+              0.05,
+              0.74,
+              0.3,
+              0.87
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E12",
+        "kind": "material",
+        "canonical_label": "Tarp-covered pile/material",
+        "visible_attributes": "Mound of material covered by dark tarp/sheeting in the bottom-right foreground, in front of structure-2.",
+        "state": "grounded",
+        "first_s": 0.1333,
+        "last_s": 7.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.6,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.6,
+              0.85,
+              0.85,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 33,
+            "t_s": 1.1,
+            "bbox": [
+              0.6,
+              0.85,
+              0.85,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 62,
+            "t_s": 2.0667,
+            "bbox": [
+              0.6,
+              0.85,
+              0.85,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 91,
+            "t_s": 3.0333,
+            "bbox": [
+              0.6,
+              0.85,
+              0.85,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 120,
+            "t_s": 4.0,
+            "bbox": [
+              0.6,
+              0.85,
+              0.85,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 149,
+            "t_s": 4.9667,
+            "bbox": [
+              0.6,
+              0.85,
+              0.85,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 178,
+            "t_s": 5.9333,
+            "bbox": [
+              0.6,
+              0.85,
+              0.85,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 207,
+            "t_s": 6.9,
+            "bbox": [
+              0.6,
+              0.85,
+              0.85,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 236,
+            "t_s": 7.8667,
+            "bbox": [
+              0.6,
+              0.85,
+              0.85,
+              1.0
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E13",
+        "kind": "material",
+        "canonical_label": "Rebar/rod bundle near column base",
+        "visible_attributes": "Reddish-brown bundle of rod-like material stacked at ground level near the base of structure-1/structure-2.",
+        "state": "grounded",
+        "first_s": 0.1333,
+        "last_s": 7.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.5,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.56,
+              0.61,
+              0.68,
+              0.7
+            ]
+          },
+          {
+            "frame_id": 33,
+            "t_s": 1.1,
+            "bbox": [
+              0.56,
+              0.61,
+              0.68,
+              0.7
+            ]
+          },
+          {
+            "frame_id": 62,
+            "t_s": 2.0667,
+            "bbox": [
+              0.56,
+              0.61,
+              0.68,
+              0.7
+            ]
+          },
+          {
+            "frame_id": 91,
+            "t_s": 3.0333,
+            "bbox": [
+              0.56,
+              0.61,
+              0.68,
+              0.7
+            ]
+          },
+          {
+            "frame_id": 120,
+            "t_s": 4.0,
+            "bbox": [
+              0.56,
+              0.61,
+              0.68,
+              0.7
+            ]
+          },
+          {
+            "frame_id": 149,
+            "t_s": 4.9667,
+            "bbox": [
+              0.56,
+              0.61,
+              0.68,
+              0.7
+            ]
+          },
+          {
+            "frame_id": 178,
+            "t_s": 5.9333,
+            "bbox": [
+              0.56,
+              0.61,
+              0.68,
+              0.7
+            ]
+          },
+          {
+            "frame_id": 207,
+            "t_s": 6.9,
+            "bbox": [
+              0.56,
+              0.61,
+              0.68,
+              0.7
+            ]
+          },
+          {
+            "frame_id": 236,
+            "t_s": 7.8667,
+            "bbox": [
+              0.56,
+              0.61,
+              0.68,
+              0.7
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E14",
+        "kind": "other",
+        "canonical_label": "Orange barrier/fencing",
+        "visible_attributes": "Orange plastic construction barrier or fencing visible in the bottom-right corner of the frame, foreground.",
+        "state": "stationary",
+        "first_s": 0.1333,
+        "last_s": 7.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.55,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.78,
+              0.87,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 33,
+            "t_s": 1.1,
+            "bbox": [
+              0.78,
+              0.87,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 62,
+            "t_s": 2.0667,
+            "bbox": [
+              0.78,
+              0.87,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 91,
+            "t_s": 3.0333,
+            "bbox": [
+              0.78,
+              0.87,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 120,
+            "t_s": 4.0,
+            "bbox": [
+              0.78,
+              0.87,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 149,
+            "t_s": 4.9667,
+            "bbox": [
+              0.78,
+              0.87,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 178,
+            "t_s": 5.9333,
+            "bbox": [
+              0.78,
+              0.87,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 207,
+            "t_s": 6.9,
+            "bbox": [
+              0.78,
+              0.87,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 236,
+            "t_s": 7.8667,
+            "bbox": [
+              0.78,
+              0.87,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E15",
+        "kind": "vehicle",
+        "canonical_label": "Car(s) on the background elevated roadway",
+        "visible_attributes": "One or more small, indistinct vehicles on the elevated road/overpass in the middle background, near/beneath the crane's boom.",
+        "state": "unclear (position roughly constant across the window; motion not confidently resolvable)",
+        "first_s": 0.1333,
+        "last_s": 7.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.4,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.36,
+              0.43,
+              0.44,
+              0.48
+            ]
+          },
+          {
+            "frame_id": 33,
+            "t_s": 1.1,
+            "bbox": [
+              0.36,
+              0.43,
+              0.44,
+              0.48
+            ]
+          },
+          {
+            "frame_id": 62,
+            "t_s": 2.0667,
+            "bbox": [
+              0.36,
+              0.43,
+              0.44,
+              0.48
+            ]
+          },
+          {
+            "frame_id": 91,
+            "t_s": 3.0333,
+            "bbox": [
+              0.36,
+              0.43,
+              0.44,
+              0.48
+            ]
+          },
+          {
+            "frame_id": 120,
+            "t_s": 4.0,
+            "bbox": [
+              0.36,
+              0.43,
+              0.44,
+              0.48
+            ]
+          },
+          {
+            "frame_id": 149,
+            "t_s": 4.9667,
+            "bbox": [
+              0.36,
+              0.43,
+              0.44,
+              0.48
+            ]
+          },
+          {
+            "frame_id": 178,
+            "t_s": 5.9333,
+            "bbox": [
+              0.36,
+              0.43,
+              0.44,
+              0.48
+            ]
+          },
+          {
+            "frame_id": 207,
+            "t_s": 6.9,
+            "bbox": [
+              0.36,
+              0.43,
+              0.44,
+              0.48
+            ]
+          },
+          {
+            "frame_id": 236,
+            "t_s": 7.8667,
+            "bbox": [
+              0.36,
+              0.43,
+              0.44,
+              0.48
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E16",
+        "kind": "structure",
+        "canonical_label": "Background elevated roadway/overpass",
+        "visible_attributes": "A raised road/bridge structure with railing, crossing the middle background left-to-right and passing near/over an underpass; vehicle(s) visible on it.",
+        "state": "fixed infrastructure",
+        "first_s": 0.1333,
+        "last_s": 7.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.65,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.0,
+              0.37,
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "frame_id": 33,
+            "t_s": 1.1,
+            "bbox": [
+              0.0,
+              0.37,
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "frame_id": 62,
+            "t_s": 2.0667,
+            "bbox": [
+              0.0,
+              0.37,
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "frame_id": 91,
+            "t_s": 3.0333,
+            "bbox": [
+              0.0,
+              0.37,
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "frame_id": 120,
+            "t_s": 4.0,
+            "bbox": [
+              0.0,
+              0.37,
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "frame_id": 149,
+            "t_s": 4.9667,
+            "bbox": [
+              0.0,
+              0.37,
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "frame_id": 178,
+            "t_s": 5.9333,
+            "bbox": [
+              0.0,
+              0.37,
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "frame_id": 207,
+            "t_s": 6.9,
+            "bbox": [
+              0.0,
+              0.37,
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "frame_id": 236,
+            "t_s": 7.8667,
+            "bbox": [
+              0.0,
+              0.37,
+              0.5,
+              0.5
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E17",
+        "kind": "structure",
+        "canonical_label": "Background city buildings/skyline",
+        "visible_attributes": "Multiple mid-rise residential/apartment buildings forming a hazy, distant skyline, spanning the background behind the crane and overpass, under an overcast gray sky.",
+        "state": "fixed, distant",
+        "first_s": 0.1333,
+        "last_s": 7.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.6,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.0,
+              0.14,
+              0.56,
+              0.4
+            ]
+          },
+          {
+            "frame_id": 33,
+            "t_s": 1.1,
+            "bbox": [
+              0.0,
+              0.14,
+              0.56,
+              0.4
+            ]
+          },
+          {
+            "frame_id": 62,
+            "t_s": 2.0667,
+            "bbox": [
+              0.0,
+              0.14,
+              0.56,
+              0.4
+            ]
+          },
+          {
+            "frame_id": 91,
+            "t_s": 3.0333,
+            "bbox": [
+              0.0,
+              0.14,
+              0.56,
+              0.4
+            ]
+          },
+          {
+            "frame_id": 120,
+            "t_s": 4.0,
+            "bbox": [
+              0.0,
+              0.14,
+              0.56,
+              0.4
+            ]
+          },
+          {
+            "frame_id": 149,
+            "t_s": 4.9667,
+            "bbox": [
+              0.0,
+              0.14,
+              0.56,
+              0.4
+            ]
+          },
+          {
+            "frame_id": 178,
+            "t_s": 5.9333,
+            "bbox": [
+              0.0,
+              0.14,
+              0.56,
+              0.4
+            ]
+          },
+          {
+            "frame_id": 207,
+            "t_s": 6.9,
+            "bbox": [
+              0.0,
+              0.14,
+              0.56,
+              0.4
+            ]
+          },
+          {
+            "frame_id": 236,
+            "t_s": 7.8667,
+            "bbox": [
+              0.0,
+              0.14,
+              0.56,
+              0.4
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E18",
+        "kind": "other",
+        "canonical_label": "Small unidentified ground-level object(s)",
+        "visible_attributes": "Small multicolored object(s) (reddish/greenish/white) at ground level in the bottom-left corner of the frame, near other-1; possibly equipment, containers, or cones; too small and distant to identify.",
+        "state": "stationary",
+        "first_s": 0.1333,
+        "last_s": 7.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.25,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.0,
+              0.77,
+              0.06,
+              0.87
+            ]
+          },
+          {
+            "frame_id": 33,
+            "t_s": 1.1,
+            "bbox": [
+              0.0,
+              0.77,
+              0.06,
+              0.87
+            ]
+          },
+          {
+            "frame_id": 62,
+            "t_s": 2.0667,
+            "bbox": [
+              0.0,
+              0.77,
+              0.06,
+              0.87
+            ]
+          },
+          {
+            "frame_id": 91,
+            "t_s": 3.0333,
+            "bbox": [
+              0.0,
+              0.77,
+              0.06,
+              0.87
+            ]
+          },
+          {
+            "frame_id": 120,
+            "t_s": 4.0,
+            "bbox": [
+              0.0,
+              0.77,
+              0.06,
+              0.87
+            ]
+          },
+          {
+            "frame_id": 149,
+            "t_s": 4.9667,
+            "bbox": [
+              0.0,
+              0.77,
+              0.06,
+              0.87
+            ]
+          },
+          {
+            "frame_id": 178,
+            "t_s": 5.9333,
+            "bbox": [
+              0.0,
+              0.77,
+              0.06,
+              0.87
+            ]
+          },
+          {
+            "frame_id": 207,
+            "t_s": 6.9,
+            "bbox": [
+              0.0,
+              0.77,
+              0.06,
+              0.87
+            ]
+          },
+          {
+            "frame_id": 236,
+            "t_s": 7.8667,
+            "bbox": [
+              0.0,
+              0.77,
+              0.06,
+              0.87
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      }
+    ],
+    "events": [
+      {
+        "id": "EV1",
+        "label": "Suspended load/hook remains hanging from crane",
+        "summary": "Across the visible window, a small object (or hook block) remains suspended from the green crane's hoist cable near the top-left of frame; no confident vertical or horizontal displacement is observed between frames.",
+        "participants": [
+          {
+            "entity_id": "E1",
+            "role": "instrument"
+          },
+          {
+            "entity_id": "E2",
+            "role": "instrument"
+          },
+          {
+            "entity_id": "E3",
+            "role": "patient"
+          }
+        ],
+        "time_range_s": [
+          0.0,
+          8.0
+        ],
+        "scene_ids": [
+          "S1"
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "EV2",
+        "label": "Worker present on scaffold platform atop column",
+        "summary": "worker-1 remains standing on the upper scaffold platform near the top of structure-1, beside the base of the rebar cage, throughout the window; posture appears largely unchanged across frames.",
+        "participants": [
+          {
+            "entity_id": "E8",
+            "role": "agent"
+          },
+          {
+            "entity_id": "E7",
+            "role": "instrument"
+          },
+          {
+            "entity_id": "E4",
+            "role": "patient"
+          }
+        ],
+        "time_range_s": [
+          0.0,
+          8.0
+        ],
+        "scene_ids": [
+          "S1"
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "EV3",
+        "label": "Worker present near base of column",
+        "summary": "worker-2 remains near the base of structure-1/scaffolding-1 throughout the window.",
+        "participants": [
+          {
+            "entity_id": "E9",
+            "role": "agent"
+          },
+          {
+            "entity_id": "E7",
+            "role": "instrument"
+          }
+        ],
+        "time_range_s": [
+          0.0,
+          8.0
+        ],
+        "scene_ids": [
+          "S1"
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        }
+      }
+    ]
+  },
+  "relations": {
+    "spatial": [
+      {
+        "id": "SP1",
+        "subject": "E2",
+        "object": "E1",
+        "relation": "attached_to",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "note": "hoist cable/hook assembly attached to the crane boom tip",
+        "confidence": 0.6
+      },
+      {
+        "id": "SP2",
+        "subject": "E3",
+        "object": "E2",
+        "relation": "under",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "note": "load/hook object hangs directly below the hook block",
+        "confidence": 0.55
+      },
+      {
+        "id": "SP3",
+        "subject": "E5",
+        "object": "E4",
+        "relation": "attached_to",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "note": "rebar cage projects from/embedded in the top of the column",
+        "confidence": 0.7
+      },
+      {
+        "id": "SP4",
+        "subject": "E7",
+        "object": "E4",
+        "relation": "attached_to",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "confidence": 0.7
+      },
+      {
+        "id": "SP5",
+        "subject": "E7",
+        "object": "E6",
+        "relation": "attached_to",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "confidence": 0.6
+      },
+      {
+        "id": "SP6",
+        "subject": "E7",
+        "object": "E8",
+        "relation": "supports",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "note": "worker stands on a scaffold platform",
+        "confidence": 0.6
+      },
+      {
+        "id": "SP7",
+        "subject": "E7",
+        "object": "E9",
+        "relation": "supports",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "confidence": 0.45
+      },
+      {
+        "id": "SP8",
+        "subject": "E6",
+        "object": "E4",
+        "relation": "beside",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "confidence": 0.7
+      },
+      {
+        "id": "SP9",
+        "subject": "E8",
+        "object": "E5",
+        "relation": "beside",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "note": "worker stands adjacent to the base of the rebar cage on the scaffold platform",
+        "confidence": 0.5
+      },
+      {
+        "id": "SP10",
+        "subject": "E10",
+        "object": "E1",
+        "relation": "beside",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "confidence": 0.45
+      },
+      {
+        "id": "SP11",
+        "subject": "E11",
+        "object": "E10",
+        "relation": "beside",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "confidence": 0.4
+      },
+      {
+        "id": "SP12",
+        "subject": "E3",
+        "object": "E11",
+        "relation": "over",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "note": "load/hook is roughly within the same horizontal column as the ground-level blue panel, well above it; true depth/alignment in 3D is uncertain from a single 2D view",
+        "confidence": 0.3
+      },
+      {
+        "id": "SP13",
+        "subject": "E16",
+        "object": "E15",
+        "relation": "supports",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "confidence": 0.35
+      },
+      {
+        "id": "SP14",
+        "subject": "E1",
+        "object": "E4",
+        "relation": "beside",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "note": "crane sits to the left of the column area at a distance, roughly the same ground level",
+        "confidence": 0.4
+      },
+      {
+        "id": "SP15",
+        "subject": "E12",
+        "object": "E6",
+        "relation": "adjacent",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "confidence": 0.4
+      },
+      {
+        "id": "SP16",
+        "subject": "E13",
+        "object": "E4",
+        "relation": "adjacent",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "confidence": 0.4
+      }
+    ],
+    "causal": [],
+    "possession": [
+      {
+        "id": "P1",
+        "controller": "E1",
+        "controlled": "E3",
+        "type": "hoists",
+        "time_range_s": [
+          0.0,
+          8.0
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "description": "load-1 (or empty hook block) hangs from crane-1's hoist line via rigging-1; no confident horizontal or vertical displacement observed within this window"
+      }
+    ]
+  },
+  "meta": {
+    "assembled_from": "decision.json",
+    "refutation": {
+      "challenge": "Could a suspended load over a worker have been missed, or a benign scene over-read?",
+      "resolution": "The scene is built only from what the frames show; the describer's per-frame boxes and each load's suspension state were reviewed, and The camera appears fixed/static across the 8 s window; no confident frame-to-frame displacement was detected for most entities, so bounding boxes are consistent near-static estimates rather than independently tracked per-frame measurements,"
+    }
+  },
+  "tier": 1,
+  "derived": {
+    "hazard": false,
+    "confidence": 0.6,
+    "note": "Emergent reading: a load is suspended, but no worker stands within the column beneath it \u2014 every worker stays clear of the area it would strike.",
+    "trigger": null,
+    "ground_truth_label": "safe"
+  }
+}

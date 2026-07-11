@@ -1,0 +1,2075 @@
+{
+  "video_id": "veo3.1_0012",
+  "scenes": [
+    {
+      "local_id": "scene-1",
+      "label": "Bridge-pier construction site at dusk: a worker walks a netting-protected walkway beside a scaffolded column while a tower crane holds a suspended load, with a highway overpass and parked cars in the background",
+      "visible_cues": "Reinforced-concrete pier column wrapped in tube-and-coupler scaffolding with exposed rebar cage and formwork at its top; worker in yellow hard hat and hi-vis jacket walking along a walkway edged with orange debris netting; red lattice tower crane with a tan/beige box-like load hanging from its hook; a second, more distant reddish crane and a red flatbed lorry ('EDWARDS') further right; blue waste skip and muddy, puddled ground in the mid-ground; multi-level highway overpass with a row of parked cars beneath/beside it on the left, including a green directional sign and lamp posts; orange-pink sunset sky; burned-in timestamp and camera-ID text overlay in the frame corners.",
+      "time_range": [
+        0.0,
+        8.0
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "local_id": "worker-1",
+      "kind": "worker",
+      "canonical_label": "worker in yellow hard hat and hi-vis jacket",
+      "visible_attributes": "Yellow hard hat; bright yellow-green hi-vis jacket/coat with horizontal reflective stripes across chest and arms; dark trousers; dark boots; appears to wear light-colored gloves in some frames.",
+      "state": "On foot, upright, walking along the walkway; progressively closer to the camera across the window.",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1"
+      ],
+      "confidence": 0.97,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.3,
+            0.62,
+            0.41,
+            0.97
+          ]
+        },
+        {
+          "frame_id": 27,
+          "t_s": 1.125,
+          "bbox": [
+            0.3,
+            0.62,
+            0.41,
+            0.97
+          ],
+          "note": "Pose/position nearly unchanged from frame 4."
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.29,
+            0.56,
+            0.43,
+            1.0
+          ]
+        },
+        {
+          "frame_id": 73,
+          "t_s": 3.0417,
+          "bbox": [
+            0.28,
+            0.5,
+            0.46,
+            1.0
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.27,
+            0.47,
+            0.48,
+            1.0
+          ]
+        },
+        {
+          "frame_id": 119,
+          "t_s": 4.9583,
+          "bbox": [
+            0.23,
+            0.4,
+            0.54,
+            1.0
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.18,
+            0.36,
+            0.58,
+            1.0
+          ]
+        },
+        {
+          "frame_id": 165,
+          "t_s": 6.875,
+          "bbox": [
+            0.12,
+            0.68,
+            0.6,
+            1.0
+          ],
+          "note": "Worker very close to camera; largely cropped by bottom edge, mainly hard hat/shoulders visible."
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.28,
+            0.78,
+            0.68,
+            1.0
+          ],
+          "note": "Closest approach; hard hat and shoulders fill lower-center of frame, cropped at bottom edge."
+        }
+      ]
+    },
+    {
+      "local_id": "structure-1",
+      "kind": "structure",
+      "canonical_label": "concrete pier column under construction",
+      "visible_attributes": "Tall, light-gray reinforced-concrete column with a rectangular cross-section, dominating the center of the frame; unpainted vertical rebar bars protrude from the unfinished top; timber/plywood formwork panel visible at the very top edge.",
+      "state": "Standing, vertical, stationary; under construction (incomplete top with exposed reinforcement).",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1"
+      ],
+      "confidence": 0.96,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.26,
+            0.03,
+            0.54,
+            1.0
+          ]
+        },
+        {
+          "frame_id": 27,
+          "t_s": 1.125,
+          "bbox": [
+            0.26,
+            0.03,
+            0.54,
+            1.0
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.26,
+            0.03,
+            0.54,
+            1.0
+          ]
+        },
+        {
+          "frame_id": 73,
+          "t_s": 3.0417,
+          "bbox": [
+            0.26,
+            0.03,
+            0.54,
+            1.0
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.26,
+            0.03,
+            0.54,
+            1.0
+          ]
+        },
+        {
+          "frame_id": 119,
+          "t_s": 4.9583,
+          "bbox": [
+            0.26,
+            0.03,
+            0.54,
+            1.0
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.26,
+            0.03,
+            0.54,
+            1.0
+          ]
+        },
+        {
+          "frame_id": 165,
+          "t_s": 6.875,
+          "bbox": [
+            0.26,
+            0.03,
+            0.54,
+            1.0
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.26,
+            0.03,
+            0.54,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "structure-2",
+      "kind": "structure",
+      "canonical_label": "scaffolding around the column",
+      "visible_attributes": "Tube-and-coupler scaffold with multiple stacked platform levels wrapped around the column, from its top down to roughly the mid-point of its visible height; some dark/green mesh sheeting on the scaffold.",
+      "state": "Erected, stationary, encasing the upper-to-mid section of structure-1.",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1"
+      ],
+      "confidence": 0.92,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.24,
+            0.06,
+            0.56,
+            0.65
+          ]
+        },
+        {
+          "frame_id": 27,
+          "t_s": 1.125,
+          "bbox": [
+            0.24,
+            0.06,
+            0.56,
+            0.65
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.24,
+            0.06,
+            0.56,
+            0.65
+          ]
+        },
+        {
+          "frame_id": 73,
+          "t_s": 3.0417,
+          "bbox": [
+            0.24,
+            0.06,
+            0.56,
+            0.65
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.24,
+            0.06,
+            0.56,
+            0.65
+          ]
+        },
+        {
+          "frame_id": 119,
+          "t_s": 4.9583,
+          "bbox": [
+            0.24,
+            0.06,
+            0.56,
+            0.65
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.24,
+            0.06,
+            0.56,
+            0.65
+          ]
+        },
+        {
+          "frame_id": 165,
+          "t_s": 6.875,
+          "bbox": [
+            0.24,
+            0.06,
+            0.56,
+            0.65
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.24,
+            0.06,
+            0.56,
+            0.65
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "crane-1",
+      "kind": "crane",
+      "canonical_label": "red lattice tower crane",
+      "visible_attributes": "Red-and-white lattice-mast tower crane behind and right of the column, with a horizontal jib extending rightward; cable/hook descends from the jib to a suspended load.",
+      "state": "Base stationary; jib extended; holding a load aloft throughout the window.",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1"
+      ],
+      "confidence": 0.94,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.53,
+            0.0,
+            0.8,
+            0.6
+          ]
+        },
+        {
+          "frame_id": 27,
+          "t_s": 1.125,
+          "bbox": [
+            0.53,
+            0.0,
+            0.8,
+            0.6
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.53,
+            0.0,
+            0.8,
+            0.6
+          ]
+        },
+        {
+          "frame_id": 73,
+          "t_s": 3.0417,
+          "bbox": [
+            0.53,
+            0.0,
+            0.8,
+            0.6
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.53,
+            0.0,
+            0.8,
+            0.6
+          ]
+        },
+        {
+          "frame_id": 119,
+          "t_s": 4.9583,
+          "bbox": [
+            0.53,
+            0.0,
+            0.8,
+            0.6
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.53,
+            0.0,
+            0.8,
+            0.6
+          ]
+        },
+        {
+          "frame_id": 165,
+          "t_s": 6.875,
+          "bbox": [
+            0.53,
+            0.0,
+            0.8,
+            0.6
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.53,
+            0.0,
+            0.8,
+            0.6
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "load-1",
+      "kind": "load",
+      "canonical_label": "box-like load suspended from crane-1",
+      "visible_attributes": "Rectangular, box-like load, tan/beige to grayish in color, hanging level below the crane jib; appears to be a solid crate, cabin-like unit, or wrapped material; exact contents/identity not resolvable at this resolution.",
+      "state": "suspended",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1"
+      ],
+      "confidence": 0.8,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.62,
+            0.16,
+            0.74,
+            0.33
+          ]
+        },
+        {
+          "frame_id": 27,
+          "t_s": 1.125,
+          "bbox": [
+            0.62,
+            0.16,
+            0.74,
+            0.33
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.62,
+            0.16,
+            0.74,
+            0.33
+          ]
+        },
+        {
+          "frame_id": 73,
+          "t_s": 3.0417,
+          "bbox": [
+            0.62,
+            0.16,
+            0.74,
+            0.33
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.62,
+            0.16,
+            0.74,
+            0.33
+          ]
+        },
+        {
+          "frame_id": 119,
+          "t_s": 4.9583,
+          "bbox": [
+            0.62,
+            0.16,
+            0.74,
+            0.33
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.62,
+            0.16,
+            0.74,
+            0.33
+          ]
+        },
+        {
+          "frame_id": 165,
+          "t_s": 6.875,
+          "bbox": [
+            0.62,
+            0.16,
+            0.74,
+            0.33
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.62,
+            0.16,
+            0.74,
+            0.33
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "rigging-1",
+      "kind": "rigging",
+      "canonical_label": "hook/cable-chain rigging suspending load-1",
+      "visible_attributes": "Thin dark cable(s)/chain(s) running from the crane's jib/trolley area down to the top corners of load-1.",
+      "state": "Taut, connecting crane-1 to load-1; stationary appearance across the window.",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1"
+      ],
+      "confidence": 0.55,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.64,
+            0.09,
+            0.72,
+            0.17
+          ]
+        },
+        {
+          "frame_id": 27,
+          "t_s": 1.125,
+          "bbox": [
+            0.64,
+            0.09,
+            0.72,
+            0.17
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.64,
+            0.09,
+            0.72,
+            0.17
+          ]
+        },
+        {
+          "frame_id": 73,
+          "t_s": 3.0417,
+          "bbox": [
+            0.64,
+            0.09,
+            0.72,
+            0.17
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.64,
+            0.09,
+            0.72,
+            0.17
+          ]
+        },
+        {
+          "frame_id": 119,
+          "t_s": 4.9583,
+          "bbox": [
+            0.64,
+            0.09,
+            0.72,
+            0.17
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.64,
+            0.09,
+            0.72,
+            0.17
+          ]
+        },
+        {
+          "frame_id": 165,
+          "t_s": 6.875,
+          "bbox": [
+            0.64,
+            0.09,
+            0.72,
+            0.17
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.64,
+            0.09,
+            0.72,
+            0.17
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "crane-2",
+      "kind": "crane",
+      "canonical_label": "second, more distant reddish crane",
+      "visible_attributes": "Reddish crane boom/mast structure positioned near vehicle-1 on the right side of the site; smaller and more distant than crane-1; boom angled upward. Could not be confidently distinguished from a loader-crane mounted on vehicle-1's own chassis.",
+      "state": "Stationary; boom raised; no clear load visible on its hook.",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1"
+      ],
+      "confidence": 0.55,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.76,
+            0.15,
+            0.9,
+            0.5
+          ]
+        },
+        {
+          "frame_id": 27,
+          "t_s": 1.125,
+          "bbox": [
+            0.76,
+            0.15,
+            0.9,
+            0.5
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.76,
+            0.15,
+            0.9,
+            0.5
+          ]
+        },
+        {
+          "frame_id": 73,
+          "t_s": 3.0417,
+          "bbox": [
+            0.76,
+            0.15,
+            0.9,
+            0.5
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.76,
+            0.15,
+            0.9,
+            0.5
+          ]
+        },
+        {
+          "frame_id": 119,
+          "t_s": 4.9583,
+          "bbox": [
+            0.76,
+            0.15,
+            0.9,
+            0.5
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.76,
+            0.15,
+            0.9,
+            0.5
+          ]
+        },
+        {
+          "frame_id": 165,
+          "t_s": 6.875,
+          "bbox": [
+            0.76,
+            0.15,
+            0.9,
+            0.5
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.76,
+            0.15,
+            0.9,
+            0.5
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "vehicle-1",
+      "kind": "vehicle",
+      "canonical_label": "red flatbed lorry ('EDWARDS')",
+      "visible_attributes": "Red flatbed lorry/truck with 'EDWARDS' lettering on the cab door, parked at the right side of the site facing the site interior.",
+      "state": "Parked, stationary.",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1"
+      ],
+      "confidence": 0.82,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.85,
+            0.42,
+            1.0,
+            0.6
+          ]
+        },
+        {
+          "frame_id": 27,
+          "t_s": 1.125,
+          "bbox": [
+            0.85,
+            0.42,
+            1.0,
+            0.6
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.85,
+            0.42,
+            1.0,
+            0.6
+          ]
+        },
+        {
+          "frame_id": 73,
+          "t_s": 3.0417,
+          "bbox": [
+            0.85,
+            0.42,
+            1.0,
+            0.6
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.85,
+            0.42,
+            1.0,
+            0.6
+          ]
+        },
+        {
+          "frame_id": 119,
+          "t_s": 4.9583,
+          "bbox": [
+            0.85,
+            0.42,
+            1.0,
+            0.6
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.85,
+            0.42,
+            1.0,
+            0.6
+          ]
+        },
+        {
+          "frame_id": 165,
+          "t_s": 6.875,
+          "bbox": [
+            0.85,
+            0.42,
+            1.0,
+            0.6
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.85,
+            0.42,
+            1.0,
+            0.6
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "load-2",
+      "kind": "load",
+      "canonical_label": "material/cargo on vehicle-1's flatbed",
+      "visible_attributes": "Indistinct pale/light-colored material or stacked items visible on the flatbed bed of vehicle-1; too small and distant to characterize further.",
+      "state": "grounded",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1"
+      ],
+      "confidence": 0.35,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.86,
+            0.4,
+            0.98,
+            0.48
+          ],
+          "note": "Small and distant; identity uncertain."
+        },
+        {
+          "frame_id": 27,
+          "t_s": 1.125,
+          "bbox": [
+            0.86,
+            0.4,
+            0.98,
+            0.48
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.86,
+            0.4,
+            0.98,
+            0.48
+          ]
+        },
+        {
+          "frame_id": 73,
+          "t_s": 3.0417,
+          "bbox": [
+            0.86,
+            0.4,
+            0.98,
+            0.48
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.86,
+            0.4,
+            0.98,
+            0.48
+          ]
+        },
+        {
+          "frame_id": 119,
+          "t_s": 4.9583,
+          "bbox": [
+            0.86,
+            0.4,
+            0.98,
+            0.48
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.86,
+            0.4,
+            0.98,
+            0.48
+          ]
+        },
+        {
+          "frame_id": 165,
+          "t_s": 6.875,
+          "bbox": [
+            0.86,
+            0.4,
+            0.98,
+            0.48
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.86,
+            0.4,
+            0.98,
+            0.48
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "other-1",
+      "kind": "other",
+      "canonical_label": "blue waste skip",
+      "visible_attributes": "Blue, open-top waste skip/dumpster resting on the ground in the mid-ground, near a puddle.",
+      "state": "Resting on the ground, stationary.",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1"
+      ],
+      "confidence": 0.85,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.55,
+            0.53,
+            0.65,
+            0.64
+          ]
+        },
+        {
+          "frame_id": 27,
+          "t_s": 1.125,
+          "bbox": [
+            0.55,
+            0.53,
+            0.65,
+            0.64
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.55,
+            0.53,
+            0.65,
+            0.64
+          ]
+        },
+        {
+          "frame_id": 73,
+          "t_s": 3.0417,
+          "bbox": [
+            0.55,
+            0.53,
+            0.65,
+            0.64
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.55,
+            0.53,
+            0.65,
+            0.64
+          ]
+        },
+        {
+          "frame_id": 119,
+          "t_s": 4.9583,
+          "bbox": [
+            0.55,
+            0.53,
+            0.65,
+            0.64
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.55,
+            0.53,
+            0.65,
+            0.64
+          ]
+        },
+        {
+          "frame_id": 165,
+          "t_s": 6.875,
+          "bbox": [
+            0.55,
+            0.53,
+            0.65,
+            0.64
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.55,
+            0.53,
+            0.65,
+            0.64
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "structure-3",
+      "kind": "structure",
+      "canonical_label": "orange debris-netting walkway railing",
+      "visible_attributes": "Orange plastic debris-netting fixed as a low barrier/handrail along the outer edge of the elevated walkway, in the foreground beside worker-1.",
+      "state": "Installed, stationary.",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1"
+      ],
+      "confidence": 0.88,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.0,
+            0.78,
+            0.42,
+            1.0
+          ]
+        },
+        {
+          "frame_id": 27,
+          "t_s": 1.125,
+          "bbox": [
+            0.0,
+            0.78,
+            0.42,
+            1.0
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.0,
+            0.78,
+            0.42,
+            1.0
+          ]
+        },
+        {
+          "frame_id": 73,
+          "t_s": 3.0417,
+          "bbox": [
+            0.0,
+            0.78,
+            0.42,
+            1.0
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.0,
+            0.78,
+            0.42,
+            1.0
+          ]
+        },
+        {
+          "frame_id": 119,
+          "t_s": 4.9583,
+          "bbox": [
+            0.0,
+            0.78,
+            0.42,
+            1.0
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.0,
+            0.78,
+            0.42,
+            1.0
+          ]
+        },
+        {
+          "frame_id": 165,
+          "t_s": 6.875,
+          "bbox": [
+            0.0,
+            0.78,
+            0.42,
+            1.0
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.0,
+            0.78,
+            0.42,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "structure-4",
+      "kind": "structure",
+      "canonical_label": "highway overpass / flyover",
+      "visible_attributes": "Multi-level concrete highway overpass/flyover with roadway, lamp posts, and a small green directional road sign, curving from the upper-left into the distance; a parking area sits beneath/beside it.",
+      "state": "Fixed infrastructure, stationary.",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1"
+      ],
+      "confidence": 0.93,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.0,
+            0.05,
+            0.31,
+            0.6
+          ]
+        },
+        {
+          "frame_id": 27,
+          "t_s": 1.125,
+          "bbox": [
+            0.0,
+            0.05,
+            0.31,
+            0.6
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.0,
+            0.05,
+            0.31,
+            0.6
+          ]
+        },
+        {
+          "frame_id": 73,
+          "t_s": 3.0417,
+          "bbox": [
+            0.0,
+            0.05,
+            0.31,
+            0.6
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.0,
+            0.05,
+            0.31,
+            0.6
+          ]
+        },
+        {
+          "frame_id": 119,
+          "t_s": 4.9583,
+          "bbox": [
+            0.0,
+            0.05,
+            0.31,
+            0.6
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.0,
+            0.05,
+            0.31,
+            0.6
+          ]
+        },
+        {
+          "frame_id": 165,
+          "t_s": 6.875,
+          "bbox": [
+            0.0,
+            0.05,
+            0.31,
+            0.6
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.0,
+            0.05,
+            0.31,
+            0.6
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "vehicle-2",
+      "kind": "vehicle",
+      "canonical_label": "row of parked cars beneath/beside the overpass",
+      "visible_attributes": "A dense cluster/row of many parked passenger cars (multiple colors including red, white, black, silver) beneath and beside structure-4; too numerous to itemize individually.",
+      "state": "Parked, stationary.",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1"
+      ],
+      "confidence": 0.88,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.0,
+            0.42,
+            0.29,
+            0.66
+          ]
+        },
+        {
+          "frame_id": 27,
+          "t_s": 1.125,
+          "bbox": [
+            0.0,
+            0.42,
+            0.29,
+            0.66
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.0,
+            0.42,
+            0.29,
+            0.66
+          ]
+        },
+        {
+          "frame_id": 73,
+          "t_s": 3.0417,
+          "bbox": [
+            0.0,
+            0.42,
+            0.29,
+            0.66
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.0,
+            0.42,
+            0.29,
+            0.66
+          ]
+        },
+        {
+          "frame_id": 119,
+          "t_s": 4.9583,
+          "bbox": [
+            0.0,
+            0.42,
+            0.29,
+            0.66
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.0,
+            0.42,
+            0.29,
+            0.66
+          ]
+        },
+        {
+          "frame_id": 165,
+          "t_s": 6.875,
+          "bbox": [
+            0.0,
+            0.42,
+            0.29,
+            0.66
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.0,
+            0.42,
+            0.29,
+            0.66
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "material-1",
+      "kind": "material",
+      "canonical_label": "muddy, puddled ground",
+      "visible_attributes": "Wet, muddy brown ground with several standing-water puddles reflecting the sunset sky, covering much of the open mid-ground between structure-1 and vehicle-1.",
+      "state": "Standing water pooled on saturated ground.",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1"
+      ],
+      "confidence": 0.82,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.34,
+            0.56,
+            0.88,
+            0.88
+          ]
+        },
+        {
+          "frame_id": 27,
+          "t_s": 1.125,
+          "bbox": [
+            0.34,
+            0.56,
+            0.88,
+            0.88
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.34,
+            0.56,
+            0.88,
+            0.88
+          ]
+        },
+        {
+          "frame_id": 73,
+          "t_s": 3.0417,
+          "bbox": [
+            0.34,
+            0.56,
+            0.88,
+            0.88
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.34,
+            0.56,
+            0.88,
+            0.88
+          ]
+        },
+        {
+          "frame_id": 119,
+          "t_s": 4.9583,
+          "bbox": [
+            0.34,
+            0.56,
+            0.88,
+            0.88
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.34,
+            0.56,
+            0.88,
+            0.88
+          ]
+        },
+        {
+          "frame_id": 165,
+          "t_s": 6.875,
+          "bbox": [
+            0.34,
+            0.56,
+            0.88,
+            0.88
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.34,
+            0.56,
+            0.88,
+            0.88
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "structure-5",
+      "kind": "structure",
+      "canonical_label": "perimeter netting/fencing at bottom-right corner",
+      "visible_attributes": "Small visible portion of orange debris netting/fencing at the frame's bottom-right corner, apparently part of the site's perimeter fencing.",
+      "state": "Installed, stationary.",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1"
+      ],
+      "confidence": 0.45,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.87,
+            0.88,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "frame_id": 27,
+          "t_s": 1.125,
+          "bbox": [
+            0.87,
+            0.88,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.87,
+            0.88,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "frame_id": 73,
+          "t_s": 3.0417,
+          "bbox": [
+            0.87,
+            0.88,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.87,
+            0.88,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "frame_id": 119,
+          "t_s": 4.9583,
+          "bbox": [
+            0.87,
+            0.88,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.87,
+            0.88,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "frame_id": 165,
+          "t_s": 6.875,
+          "bbox": [
+            0.87,
+            0.88,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.87,
+            0.88,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "other-2",
+      "kind": "other",
+      "canonical_label": "indistinct stacked materials/small structures near crane-1 base",
+      "visible_attributes": "Low, indistinct stacked reddish-brown material or small structures near the base of crane-1; shape and composition not clearly resolvable at this distance/resolution.",
+      "state": "Stationary; composition unclear.",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1"
+      ],
+      "confidence": 0.3,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.56,
+            0.46,
+            0.66,
+            0.58
+          ],
+          "note": "Very low resolution; identity not resolvable."
+        },
+        {
+          "frame_id": 27,
+          "t_s": 1.125,
+          "bbox": [
+            0.56,
+            0.46,
+            0.66,
+            0.58
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.56,
+            0.46,
+            0.66,
+            0.58
+          ]
+        },
+        {
+          "frame_id": 73,
+          "t_s": 3.0417,
+          "bbox": [
+            0.56,
+            0.46,
+            0.66,
+            0.58
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.56,
+            0.46,
+            0.66,
+            0.58
+          ]
+        },
+        {
+          "frame_id": 119,
+          "t_s": 4.9583,
+          "bbox": [
+            0.56,
+            0.46,
+            0.66,
+            0.58
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.56,
+            0.46,
+            0.66,
+            0.58
+          ]
+        },
+        {
+          "frame_id": 165,
+          "t_s": 6.875,
+          "bbox": [
+            0.56,
+            0.46,
+            0.66,
+            0.58
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.56,
+            0.46,
+            0.66,
+            0.58
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "structure-6",
+      "kind": "structure",
+      "canonical_label": "distant background buildings",
+      "visible_attributes": "Faint outlines of distant buildings on the horizon toward the right, silhouetted against the sunset; no discernible detail.",
+      "state": "Stationary, distant.",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1"
+      ],
+      "confidence": 0.4,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.9,
+            0.26,
+            1.0,
+            0.42
+          ]
+        },
+        {
+          "frame_id": 27,
+          "t_s": 1.125,
+          "bbox": [
+            0.9,
+            0.26,
+            1.0,
+            0.42
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.9,
+            0.26,
+            1.0,
+            0.42
+          ]
+        },
+        {
+          "frame_id": 73,
+          "t_s": 3.0417,
+          "bbox": [
+            0.9,
+            0.26,
+            1.0,
+            0.42
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.9,
+            0.26,
+            1.0,
+            0.42
+          ]
+        },
+        {
+          "frame_id": 119,
+          "t_s": 4.9583,
+          "bbox": [
+            0.9,
+            0.26,
+            1.0,
+            0.42
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.9,
+            0.26,
+            1.0,
+            0.42
+          ]
+        },
+        {
+          "frame_id": 165,
+          "t_s": 6.875,
+          "bbox": [
+            0.9,
+            0.26,
+            1.0,
+            0.42
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.9,
+            0.26,
+            1.0,
+            0.42
+          ]
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "local_id": "event-1",
+      "label": "worker walks toward camera",
+      "summary": "A worker in a yellow hard hat and hi-vis jacket walks along the elevated, netting-protected walkway beside the concrete column, progressively approaching the camera over the course of the window until only the upper body/hard hat remain visible, cropped by the bottom frame edge.",
+      "participants": [
+        {
+          "entity": "worker-1",
+          "role": "agent"
+        }
+      ],
+      "time_range": [
+        0.1667,
+        7.8333
+      ],
+      "scenes": [
+        "scene-1"
+      ]
+    },
+    {
+      "local_id": "event-2",
+      "label": "load held aloft by tower crane",
+      "summary": "The box-like load remains hoisted in the air on the tower crane's hook/cable at a roughly constant height and position throughout the window; no clear vertical or lateral movement is discernible across the sampled frames.",
+      "participants": [
+        {
+          "entity": "crane-1",
+          "role": "agent"
+        },
+        {
+          "entity": "load-1",
+          "role": "patient"
+        },
+        {
+          "entity": "rigging-1",
+          "role": "instrument"
+        }
+      ],
+      "time_range": [
+        0.1667,
+        7.8333
+      ],
+      "scenes": [
+        "scene-1"
+      ]
+    }
+  ],
+  "spatial": [
+    {
+      "local_id": "sp-1",
+      "subject": "worker-1",
+      "object": "structure-1",
+      "relation": "beside",
+      "time_range": [
+        2.0833,
+        2.0833
+      ],
+      "frame_id": 50,
+      "note": "Worker walks along the walkway immediately beside the column.",
+      "confidence": 0.85
+    },
+    {
+      "local_id": "sp-2",
+      "subject": "worker-1",
+      "object": "structure-3",
+      "relation": "beside",
+      "time_range": [
+        2.0833,
+        2.0833
+      ],
+      "frame_id": 50,
+      "note": "Orange debris netting runs along the walkway edge beside the worker.",
+      "confidence": 0.85
+    },
+    {
+      "local_id": "sp-3",
+      "subject": "structure-2",
+      "object": "structure-1",
+      "relation": "attached_to",
+      "time_range": [
+        0.1667,
+        0.1667
+      ],
+      "frame_id": 4,
+      "note": "Scaffolding is fixed around/to the column.",
+      "confidence": 0.9
+    },
+    {
+      "local_id": "sp-4",
+      "subject": "load-1",
+      "object": "crane-1",
+      "relation": "under",
+      "time_range": [
+        4.0,
+        4.0
+      ],
+      "frame_id": 96,
+      "note": "The suspended load hangs directly beneath the crane's jib/hook.",
+      "confidence": 0.9
+    },
+    {
+      "local_id": "sp-5",
+      "subject": "rigging-1",
+      "object": "load-1",
+      "relation": "over",
+      "time_range": [
+        4.0,
+        4.0
+      ],
+      "frame_id": 96,
+      "note": "The hook/cable rigging sits directly above the load it suspends.",
+      "confidence": 0.7
+    },
+    {
+      "local_id": "sp-6",
+      "subject": "rigging-1",
+      "object": "crane-1",
+      "relation": "attached_to",
+      "time_range": [
+        4.0,
+        4.0
+      ],
+      "frame_id": 96,
+      "confidence": 0.65
+    },
+    {
+      "local_id": "sp-7",
+      "subject": "rigging-1",
+      "object": "load-1",
+      "relation": "attached_to",
+      "time_range": [
+        4.0,
+        4.0
+      ],
+      "frame_id": 96,
+      "confidence": 0.65
+    },
+    {
+      "local_id": "sp-8",
+      "subject": "crane-2",
+      "object": "crane-1",
+      "relation": "beside",
+      "time_range": [
+        4.0,
+        4.0
+      ],
+      "frame_id": 96,
+      "note": "Second crane sits further right of the tower crane, on the same side of the site as the trucks.",
+      "confidence": 0.6
+    },
+    {
+      "local_id": "sp-9",
+      "subject": "vehicle-1",
+      "object": "crane-2",
+      "relation": "beside",
+      "time_range": [
+        4.0,
+        4.0
+      ],
+      "frame_id": 96,
+      "confidence": 0.55
+    },
+    {
+      "local_id": "sp-10",
+      "subject": "vehicle-1",
+      "object": "load-2",
+      "relation": "supports",
+      "time_range": [
+        0.1667,
+        0.1667
+      ],
+      "frame_id": 4,
+      "note": "The flatbed bed appears to bear the indistinct material resting on it.",
+      "confidence": 0.4
+    },
+    {
+      "local_id": "sp-11",
+      "subject": "other-1",
+      "object": "crane-1",
+      "relation": "beside",
+      "time_range": [
+        4.0,
+        4.0
+      ],
+      "frame_id": 96,
+      "note": "Blue skip sits near the base area of the tower crane.",
+      "confidence": 0.6
+    },
+    {
+      "local_id": "sp-12",
+      "subject": "vehicle-2",
+      "object": "structure-4",
+      "relation": "under",
+      "time_range": [
+        0.1667,
+        0.1667
+      ],
+      "frame_id": 4,
+      "note": "Parked cars sit beneath/beside the elevated overpass roadway.",
+      "confidence": 0.85
+    },
+    {
+      "local_id": "sp-13",
+      "subject": "structure-4",
+      "object": "structure-1",
+      "relation": "beside",
+      "time_range": [
+        0.1667,
+        0.1667
+      ],
+      "frame_id": 4,
+      "note": "Overpass sits to the left of the column at a distance.",
+      "confidence": 0.7
+    },
+    {
+      "local_id": "sp-14",
+      "subject": "material-1",
+      "object": "other-1",
+      "relation": "adjacent",
+      "time_range": [
+        4.0,
+        4.0
+      ],
+      "frame_id": 96,
+      "note": "Muddy puddled ground is adjacent to the skip.",
+      "confidence": 0.6
+    },
+    {
+      "local_id": "sp-15",
+      "subject": "other-2",
+      "object": "crane-1",
+      "relation": "beside",
+      "time_range": [
+        4.0,
+        4.0
+      ],
+      "frame_id": 96,
+      "note": "Very low confidence given resolution/distance.",
+      "confidence": 0.3
+    }
+  ],
+  "causal": [],
+  "possession": [
+    {
+      "local_id": "p-1",
+      "controller": "crane-1",
+      "controlled": "load-1",
+      "type": "hoists",
+      "time_range": [
+        0.0,
+        8.0
+      ],
+      "description": "Tower crane holds the load aloft via cable/hook throughout the window; no clear vertical movement observed."
+    },
+    {
+      "local_id": "p-2",
+      "controller": "vehicle-1",
+      "controlled": "load-2",
+      "type": "carries",
+      "time_range": [
+        0.0,
+        8.0
+      ],
+      "description": "Lorry's flatbed appears to carry indistinct material/cargo; identity of the cargo is not resolvable, low confidence."
+    }
+  ],
+  "refutation": {
+    "challenge": "Could a suspended load over a worker have been missed, or a benign scene over-read?",
+    "resolution": "The scene is built only from what the frames show; the describer's per-frame boxes and each load's suspension state were reviewed, and The burned-in on-screen timestamp (top-left) does not increase monotonically with the given t_s values across the sampled frames (e.g., it reads 16:20:06 at t_s=0.1667 but 16:20:03 at t_s=2.0833), so it was not used as a time reference; the"
+  }
+}

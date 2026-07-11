@@ -1,0 +1,2671 @@
+{
+  "schema_version": "3.0",
+  "video_id": "sora-2-pro_0001",
+  "generator": "sora-2-pro",
+  "label": "unsafe",
+  "duration_s": 8.0,
+  "native_fps": 30.0,
+  "n_agents": 1,
+  "nodes": {
+    "scenes": [
+      {
+        "id": "S1",
+        "label": "Elevated rooftop CCTV view of a road-side construction site with an idle crawler crane and excavator beside a multi-lane road",
+        "visible_cues": "Fixed downward-angled camera view; a bright green crawler crane (boom raised, no visible load) and a teal excavator sit on bare ground beside a paved multi-lane road; two workers stand near the crane track; a background elevated viaduct with vine planting and a light-colored multi-story building are visible; a large tree occupies the left foreground; passenger vehicles pass intermittently on the road; green-and-white site hoarding runs along the bottom edge of frame; a rebar stack sits in the bottom-right corner.",
+        "time_range_s": [
+          0,
+          8.0
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      }
+    ],
+    "entities": [
+      {
+        "id": "E1",
+        "kind": "crane",
+        "canonical_label": "green crawler-mounted mobile crane",
+        "visible_attributes": "Bright green and black crawler-mounted mobile crane with a lattice boom; tracked undercarriage; boom extends diagonally from the machine body (lower-left) to a tip (upper-right) that reaches toward the road/viaduct area; cab visible at the base of the boom.",
+        "state": "Stationary on its crawler tracks in all 9 frames; boom held at a constant raised angle throughout; a hook/cable is visible at the boom tip with no load attached in any frame.",
+        "first_s": 0.1333,
+        "last_s": 7.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.95,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.27,
+              0.26,
+              0.68,
+              0.68
+            ]
+          },
+          {
+            "frame_id": 33,
+            "t_s": 1.1,
+            "bbox": [
+              0.27,
+              0.26,
+              0.68,
+              0.68
+            ]
+          },
+          {
+            "frame_id": 62,
+            "t_s": 2.0667,
+            "bbox": [
+              0.27,
+              0.26,
+              0.68,
+              0.68
+            ]
+          },
+          {
+            "frame_id": 91,
+            "t_s": 3.0333,
+            "bbox": [
+              0.27,
+              0.26,
+              0.68,
+              0.68
+            ]
+          },
+          {
+            "frame_id": 120,
+            "t_s": 4.0,
+            "bbox": [
+              0.27,
+              0.26,
+              0.68,
+              0.68
+            ]
+          },
+          {
+            "frame_id": 149,
+            "t_s": 4.9667,
+            "bbox": [
+              0.27,
+              0.26,
+              0.68,
+              0.68
+            ]
+          },
+          {
+            "frame_id": 178,
+            "t_s": 5.9333,
+            "bbox": [
+              0.27,
+              0.26,
+              0.68,
+              0.68
+            ]
+          },
+          {
+            "frame_id": 207,
+            "t_s": 6.9,
+            "bbox": [
+              0.27,
+              0.26,
+              0.68,
+              0.68
+            ]
+          },
+          {
+            "frame_id": 236,
+            "t_s": 7.8667,
+            "bbox": [
+              0.27,
+              0.26,
+              0.68,
+              0.68
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E2",
+        "kind": "machinery",
+        "canonical_label": "teal tracked excavator",
+        "visible_attributes": "Teal/turquoise tracked excavator with an articulated arm and bucket; arm raised and angled toward the upper right; positioned beside the crane.",
+        "state": "Stationary on its crawler tracks; arm and bucket held in a visually constant raised position across all 9 frames.",
+        "first_s": 0.1333,
+        "last_s": 7.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.93,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.58,
+              0.4,
+              0.93,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 33,
+            "t_s": 1.1,
+            "bbox": [
+              0.58,
+              0.4,
+              0.93,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 62,
+            "t_s": 2.0667,
+            "bbox": [
+              0.58,
+              0.4,
+              0.93,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 91,
+            "t_s": 3.0333,
+            "bbox": [
+              0.58,
+              0.4,
+              0.93,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 120,
+            "t_s": 4.0,
+            "bbox": [
+              0.58,
+              0.4,
+              0.93,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 149,
+            "t_s": 4.9667,
+            "bbox": [
+              0.58,
+              0.4,
+              0.93,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 178,
+            "t_s": 5.9333,
+            "bbox": [
+              0.58,
+              0.4,
+              0.93,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 207,
+            "t_s": 6.9,
+            "bbox": [
+              0.58,
+              0.4,
+              0.93,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 236,
+            "t_s": 7.8667,
+            "bbox": [
+              0.58,
+              0.4,
+              0.93,
+              0.72
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E3",
+        "kind": "worker",
+        "canonical_label": "worker standing near crane track",
+        "visible_attributes": "Person wearing what appears to be high-visibility clothing and a light-colored hard hat, standing upright near the crane's left track, beside worker-2.",
+        "state": "Standing; upright posture; visible in all 9 frames with no clear change in position.",
+        "first_s": 0.1333,
+        "last_s": 7.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.75,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.283,
+              0.635,
+              0.313,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 33,
+            "t_s": 1.1,
+            "bbox": [
+              0.283,
+              0.635,
+              0.313,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 62,
+            "t_s": 2.0667,
+            "bbox": [
+              0.283,
+              0.635,
+              0.313,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 91,
+            "t_s": 3.0333,
+            "bbox": [
+              0.283,
+              0.635,
+              0.313,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 120,
+            "t_s": 4.0,
+            "bbox": [
+              0.283,
+              0.635,
+              0.313,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 149,
+            "t_s": 4.9667,
+            "bbox": [
+              0.283,
+              0.635,
+              0.313,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 178,
+            "t_s": 5.9333,
+            "bbox": [
+              0.283,
+              0.635,
+              0.313,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 207,
+            "t_s": 6.9,
+            "bbox": [
+              0.283,
+              0.635,
+              0.313,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 236,
+            "t_s": 7.8667,
+            "bbox": [
+              0.283,
+              0.635,
+              0.313,
+              0.72
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E4",
+        "kind": "worker",
+        "canonical_label": "worker standing near crane track",
+        "visible_attributes": "Person wearing what appears to be high-visibility clothing, standing upright near the crane's left track, beside worker-1.",
+        "state": "Standing; upright posture; visible in all 9 frames with no clear change in position.",
+        "first_s": 0.1333,
+        "last_s": 7.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.72,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.313,
+              0.635,
+              0.345,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 33,
+            "t_s": 1.1,
+            "bbox": [
+              0.313,
+              0.635,
+              0.345,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 62,
+            "t_s": 2.0667,
+            "bbox": [
+              0.313,
+              0.635,
+              0.345,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 91,
+            "t_s": 3.0333,
+            "bbox": [
+              0.313,
+              0.635,
+              0.345,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 120,
+            "t_s": 4.0,
+            "bbox": [
+              0.313,
+              0.635,
+              0.345,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 149,
+            "t_s": 4.9667,
+            "bbox": [
+              0.313,
+              0.635,
+              0.345,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 178,
+            "t_s": 5.9333,
+            "bbox": [
+              0.313,
+              0.635,
+              0.345,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 207,
+            "t_s": 6.9,
+            "bbox": [
+              0.313,
+              0.635,
+              0.345,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 236,
+            "t_s": 7.8667,
+            "bbox": [
+              0.313,
+              0.635,
+              0.345,
+              0.72
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E5",
+        "kind": "worker",
+        "canonical_label": "worker near rebar stack",
+        "visible_attributes": "Small distant figure, apparently in high-visibility clothing, near the reinforcement-bar stack at the bottom-right of the site.",
+        "state": "Standing/present near the rebar stack; only clearly distinguishable in the later frames of this window.",
+        "first_s": 6.9,
+        "last_s": 7.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.45,
+        "regions": [
+          {
+            "frame_id": 207,
+            "t_s": 6.9,
+            "bbox": [
+              0.795,
+              0.87,
+              0.835,
+              0.955
+            ],
+            "note": "small and distant; identification as a person is not fully certain"
+          },
+          {
+            "frame_id": 236,
+            "t_s": 7.8667,
+            "bbox": [
+              0.805,
+              0.865,
+              0.845,
+              0.95
+            ],
+            "note": "small and distant; identification as a person is not fully certain"
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E6",
+        "kind": "rigging",
+        "canonical_label": "hook block / cable at crane boom tip",
+        "visible_attributes": "Small dark hook block and wire rope/cable hanging from the tip of the crane's boom.",
+        "state": "Hangs from the boom tip; no load attached in any of the 9 frames.",
+        "first_s": 0.1333,
+        "last_s": 7.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.4,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.605,
+              0.3,
+              0.64,
+              0.365
+            ],
+            "note": "small, at limit of legibility"
+          },
+          {
+            "frame_id": 33,
+            "t_s": 1.1,
+            "bbox": [
+              0.605,
+              0.3,
+              0.64,
+              0.365
+            ],
+            "note": "small, at limit of legibility"
+          },
+          {
+            "frame_id": 62,
+            "t_s": 2.0667,
+            "bbox": [
+              0.605,
+              0.3,
+              0.64,
+              0.365
+            ],
+            "note": "small, at limit of legibility"
+          },
+          {
+            "frame_id": 91,
+            "t_s": 3.0333,
+            "bbox": [
+              0.605,
+              0.3,
+              0.64,
+              0.365
+            ],
+            "note": "small, at limit of legibility"
+          },
+          {
+            "frame_id": 120,
+            "t_s": 4.0,
+            "bbox": [
+              0.605,
+              0.3,
+              0.64,
+              0.365
+            ],
+            "note": "small, at limit of legibility"
+          },
+          {
+            "frame_id": 149,
+            "t_s": 4.9667,
+            "bbox": [
+              0.605,
+              0.3,
+              0.64,
+              0.365
+            ],
+            "note": "small, at limit of legibility"
+          },
+          {
+            "frame_id": 178,
+            "t_s": 5.9333,
+            "bbox": [
+              0.605,
+              0.3,
+              0.64,
+              0.365
+            ],
+            "note": "small, at limit of legibility"
+          },
+          {
+            "frame_id": 207,
+            "t_s": 6.9,
+            "bbox": [
+              0.605,
+              0.3,
+              0.64,
+              0.365
+            ],
+            "note": "small, at limit of legibility"
+          },
+          {
+            "frame_id": 236,
+            "t_s": 7.8667,
+            "bbox": [
+              0.605,
+              0.3,
+              0.64,
+              0.365
+            ],
+            "note": "small, at limit of legibility"
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E7",
+        "kind": "rigging",
+        "canonical_label": "red-and-white checkered marker at boom tip",
+        "visible_attributes": "Small red-and-white checkered flag or board positioned at/near the very tip of the crane's boom.",
+        "state": "Fixed at the boom-tip position across all 9 frames; its exact attachment could not be fully confirmed (see notes).",
+        "first_s": 0.1333,
+        "last_s": 7.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.45,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.615,
+              0.265,
+              0.665,
+              0.335
+            ]
+          },
+          {
+            "frame_id": 33,
+            "t_s": 1.1,
+            "bbox": [
+              0.615,
+              0.265,
+              0.665,
+              0.335
+            ]
+          },
+          {
+            "frame_id": 62,
+            "t_s": 2.0667,
+            "bbox": [
+              0.615,
+              0.265,
+              0.665,
+              0.335
+            ]
+          },
+          {
+            "frame_id": 91,
+            "t_s": 3.0333,
+            "bbox": [
+              0.615,
+              0.265,
+              0.665,
+              0.335
+            ]
+          },
+          {
+            "frame_id": 120,
+            "t_s": 4.0,
+            "bbox": [
+              0.615,
+              0.265,
+              0.665,
+              0.335
+            ]
+          },
+          {
+            "frame_id": 149,
+            "t_s": 4.9667,
+            "bbox": [
+              0.615,
+              0.265,
+              0.665,
+              0.335
+            ]
+          },
+          {
+            "frame_id": 178,
+            "t_s": 5.9333,
+            "bbox": [
+              0.615,
+              0.265,
+              0.665,
+              0.335
+            ]
+          },
+          {
+            "frame_id": 207,
+            "t_s": 6.9,
+            "bbox": [
+              0.615,
+              0.265,
+              0.665,
+              0.335
+            ]
+          },
+          {
+            "frame_id": 236,
+            "t_s": 7.8667,
+            "bbox": [
+              0.615,
+              0.265,
+              0.665,
+              0.335
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E8",
+        "kind": "load",
+        "canonical_label": "dark round object near excavator",
+        "visible_attributes": "Dark-colored round/cylindrical object resting at ground level directly in front of the excavator's tracks; exact identity (pipe segment, casing, drum, or pit) is unclear at this resolution.",
+        "state": "grounded",
+        "first_s": 0.1333,
+        "last_s": 7.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.4,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.67,
+              0.62,
+              0.8,
+              0.75
+            ],
+            "note": "identity uncertain"
+          },
+          {
+            "frame_id": 33,
+            "t_s": 1.1,
+            "bbox": [
+              0.67,
+              0.62,
+              0.8,
+              0.75
+            ],
+            "note": "identity uncertain"
+          },
+          {
+            "frame_id": 62,
+            "t_s": 2.0667,
+            "bbox": [
+              0.67,
+              0.62,
+              0.8,
+              0.75
+            ],
+            "note": "identity uncertain"
+          },
+          {
+            "frame_id": 91,
+            "t_s": 3.0333,
+            "bbox": [
+              0.67,
+              0.62,
+              0.8,
+              0.75
+            ],
+            "note": "identity uncertain"
+          },
+          {
+            "frame_id": 120,
+            "t_s": 4.0,
+            "bbox": [
+              0.67,
+              0.62,
+              0.8,
+              0.75
+            ],
+            "note": "identity uncertain"
+          },
+          {
+            "frame_id": 149,
+            "t_s": 4.9667,
+            "bbox": [
+              0.67,
+              0.62,
+              0.8,
+              0.75
+            ],
+            "note": "identity uncertain"
+          },
+          {
+            "frame_id": 178,
+            "t_s": 5.9333,
+            "bbox": [
+              0.67,
+              0.62,
+              0.8,
+              0.75
+            ],
+            "note": "identity uncertain"
+          },
+          {
+            "frame_id": 207,
+            "t_s": 6.9,
+            "bbox": [
+              0.67,
+              0.62,
+              0.8,
+              0.75
+            ],
+            "note": "identity uncertain"
+          },
+          {
+            "frame_id": 236,
+            "t_s": 7.8667,
+            "bbox": [
+              0.67,
+              0.62,
+              0.8,
+              0.75
+            ],
+            "note": "identity uncertain"
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E9",
+        "kind": "structure",
+        "canonical_label": "vertical post near excavator",
+        "visible_attributes": "Tall, narrow, pale/beige-colored vertical post or casing standing upright near the excavator and the road edge.",
+        "state": "Fixed upright position throughout all 9 frames.",
+        "first_s": 0.1333,
+        "last_s": 7.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.4,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.795,
+              0.44,
+              0.835,
+              0.72
+            ],
+            "note": "identity uncertain (post/casing vs. lamppost)"
+          },
+          {
+            "frame_id": 33,
+            "t_s": 1.1,
+            "bbox": [
+              0.795,
+              0.44,
+              0.835,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 62,
+            "t_s": 2.0667,
+            "bbox": [
+              0.795,
+              0.44,
+              0.835,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 91,
+            "t_s": 3.0333,
+            "bbox": [
+              0.795,
+              0.44,
+              0.835,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 120,
+            "t_s": 4.0,
+            "bbox": [
+              0.795,
+              0.44,
+              0.835,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 149,
+            "t_s": 4.9667,
+            "bbox": [
+              0.795,
+              0.44,
+              0.835,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 178,
+            "t_s": 5.9333,
+            "bbox": [
+              0.795,
+              0.44,
+              0.835,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 207,
+            "t_s": 6.9,
+            "bbox": [
+              0.795,
+              0.44,
+              0.835,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 236,
+            "t_s": 7.8667,
+            "bbox": [
+              0.795,
+              0.44,
+              0.835,
+              0.72
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E10",
+        "kind": "material",
+        "canonical_label": "orange-and-white drum/barrel",
+        "visible_attributes": "Small orange-and-white striped cylindrical barrel/drum resting on the ground between the crane and excavator.",
+        "state": "Resting on the ground; stationary throughout.",
+        "first_s": 0.1333,
+        "last_s": 7.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.55,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.495,
+              0.59,
+              0.56,
+              0.68
+            ]
+          },
+          {
+            "frame_id": 33,
+            "t_s": 1.1,
+            "bbox": [
+              0.495,
+              0.59,
+              0.56,
+              0.68
+            ]
+          },
+          {
+            "frame_id": 62,
+            "t_s": 2.0667,
+            "bbox": [
+              0.495,
+              0.59,
+              0.56,
+              0.68
+            ]
+          },
+          {
+            "frame_id": 91,
+            "t_s": 3.0333,
+            "bbox": [
+              0.495,
+              0.59,
+              0.56,
+              0.68
+            ]
+          },
+          {
+            "frame_id": 120,
+            "t_s": 4.0,
+            "bbox": [
+              0.495,
+              0.59,
+              0.56,
+              0.68
+            ]
+          },
+          {
+            "frame_id": 149,
+            "t_s": 4.9667,
+            "bbox": [
+              0.495,
+              0.59,
+              0.56,
+              0.68
+            ]
+          },
+          {
+            "frame_id": 178,
+            "t_s": 5.9333,
+            "bbox": [
+              0.495,
+              0.59,
+              0.56,
+              0.68
+            ]
+          },
+          {
+            "frame_id": 207,
+            "t_s": 6.9,
+            "bbox": [
+              0.495,
+              0.59,
+              0.56,
+              0.68
+            ]
+          },
+          {
+            "frame_id": 236,
+            "t_s": 7.8667,
+            "bbox": [
+              0.495,
+              0.59,
+              0.56,
+              0.68
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E11",
+        "kind": "structure",
+        "canonical_label": "orange-and-white striped temporary barrier",
+        "visible_attributes": "Low orange-and-white striped temporary barrier/barricade sections along the boundary between the road and the construction site, near the crane's base.",
+        "state": "Resting on the ground; stationary throughout.",
+        "first_s": 0.1333,
+        "last_s": 7.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.55,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.3,
+              0.56,
+              0.62,
+              0.66
+            ]
+          },
+          {
+            "frame_id": 33,
+            "t_s": 1.1,
+            "bbox": [
+              0.3,
+              0.56,
+              0.62,
+              0.66
+            ]
+          },
+          {
+            "frame_id": 62,
+            "t_s": 2.0667,
+            "bbox": [
+              0.3,
+              0.56,
+              0.62,
+              0.66
+            ]
+          },
+          {
+            "frame_id": 91,
+            "t_s": 3.0333,
+            "bbox": [
+              0.3,
+              0.56,
+              0.62,
+              0.66
+            ]
+          },
+          {
+            "frame_id": 120,
+            "t_s": 4.0,
+            "bbox": [
+              0.3,
+              0.56,
+              0.62,
+              0.66
+            ]
+          },
+          {
+            "frame_id": 149,
+            "t_s": 4.9667,
+            "bbox": [
+              0.3,
+              0.56,
+              0.62,
+              0.66
+            ]
+          },
+          {
+            "frame_id": 178,
+            "t_s": 5.9333,
+            "bbox": [
+              0.3,
+              0.56,
+              0.62,
+              0.66
+            ]
+          },
+          {
+            "frame_id": 207,
+            "t_s": 6.9,
+            "bbox": [
+              0.3,
+              0.56,
+              0.62,
+              0.66
+            ]
+          },
+          {
+            "frame_id": 236,
+            "t_s": 7.8667,
+            "bbox": [
+              0.3,
+              0.56,
+              0.62,
+              0.66
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E12",
+        "kind": "material",
+        "canonical_label": "reinforcement bar (rebar) stack",
+        "visible_attributes": "Grid/stack of rust-orange colored reinforcement bars resting on the ground in the bottom-right corner of the site.",
+        "state": "Stacked on the ground; stationary throughout.",
+        "first_s": 0.1333,
+        "last_s": 7.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.6,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.85,
+              0.8,
+              1.0,
+              0.94
+            ]
+          },
+          {
+            "frame_id": 33,
+            "t_s": 1.1,
+            "bbox": [
+              0.85,
+              0.8,
+              1.0,
+              0.94
+            ]
+          },
+          {
+            "frame_id": 62,
+            "t_s": 2.0667,
+            "bbox": [
+              0.85,
+              0.8,
+              1.0,
+              0.94
+            ]
+          },
+          {
+            "frame_id": 91,
+            "t_s": 3.0333,
+            "bbox": [
+              0.85,
+              0.8,
+              1.0,
+              0.94
+            ]
+          },
+          {
+            "frame_id": 120,
+            "t_s": 4.0,
+            "bbox": [
+              0.85,
+              0.8,
+              1.0,
+              0.94
+            ]
+          },
+          {
+            "frame_id": 149,
+            "t_s": 4.9667,
+            "bbox": [
+              0.85,
+              0.8,
+              1.0,
+              0.94
+            ]
+          },
+          {
+            "frame_id": 178,
+            "t_s": 5.9333,
+            "bbox": [
+              0.85,
+              0.8,
+              1.0,
+              0.94
+            ]
+          },
+          {
+            "frame_id": 207,
+            "t_s": 6.9,
+            "bbox": [
+              0.85,
+              0.8,
+              1.0,
+              0.94
+            ]
+          },
+          {
+            "frame_id": 236,
+            "t_s": 7.8667,
+            "bbox": [
+              0.85,
+              0.8,
+              1.0,
+              0.94
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E13",
+        "kind": "structure",
+        "canonical_label": "green-and-white perimeter hoarding",
+        "visible_attributes": "Green-and-white corrugated hoarding/fence panels running along the bottom edge of every frame, separating the camera's rooftop vantage from the ground-level area below.",
+        "state": "Fixed vertical panels; stationary throughout.",
+        "first_s": 0.1333,
+        "last_s": 7.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.65,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.0,
+              0.86,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 33,
+            "t_s": 1.1,
+            "bbox": [
+              0.0,
+              0.86,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 62,
+            "t_s": 2.0667,
+            "bbox": [
+              0.0,
+              0.86,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 91,
+            "t_s": 3.0333,
+            "bbox": [
+              0.0,
+              0.86,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 120,
+            "t_s": 4.0,
+            "bbox": [
+              0.0,
+              0.86,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 149,
+            "t_s": 4.9667,
+            "bbox": [
+              0.0,
+              0.86,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 178,
+            "t_s": 5.9333,
+            "bbox": [
+              0.0,
+              0.86,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 207,
+            "t_s": 6.9,
+            "bbox": [
+              0.0,
+              0.86,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 236,
+            "t_s": 7.8667,
+            "bbox": [
+              0.0,
+              0.86,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E14",
+        "kind": "other",
+        "canonical_label": "large tree, left foreground",
+        "visible_attributes": "Large tree with dense green foliage and a visible trunk, positioned in the left-center foreground; branches partially occlude the view of the crane and background across all frames.",
+        "state": "Rooted in place; no significant change across frames beyond normal foliage appearance.",
+        "first_s": 0.1333,
+        "last_s": 7.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.9,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.0,
+              0.0,
+              0.34,
+              0.9
+            ]
+          },
+          {
+            "frame_id": 33,
+            "t_s": 1.1,
+            "bbox": [
+              0.0,
+              0.0,
+              0.34,
+              0.9
+            ]
+          },
+          {
+            "frame_id": 62,
+            "t_s": 2.0667,
+            "bbox": [
+              0.0,
+              0.0,
+              0.34,
+              0.9
+            ]
+          },
+          {
+            "frame_id": 91,
+            "t_s": 3.0333,
+            "bbox": [
+              0.0,
+              0.0,
+              0.34,
+              0.9
+            ]
+          },
+          {
+            "frame_id": 120,
+            "t_s": 4.0,
+            "bbox": [
+              0.0,
+              0.0,
+              0.34,
+              0.9
+            ]
+          },
+          {
+            "frame_id": 149,
+            "t_s": 4.9667,
+            "bbox": [
+              0.0,
+              0.0,
+              0.34,
+              0.9
+            ]
+          },
+          {
+            "frame_id": 178,
+            "t_s": 5.9333,
+            "bbox": [
+              0.0,
+              0.0,
+              0.34,
+              0.9
+            ]
+          },
+          {
+            "frame_id": 207,
+            "t_s": 6.9,
+            "bbox": [
+              0.0,
+              0.0,
+              0.34,
+              0.9
+            ]
+          },
+          {
+            "frame_id": 236,
+            "t_s": 7.8667,
+            "bbox": [
+              0.0,
+              0.0,
+              0.34,
+              0.9
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E15",
+        "kind": "structure",
+        "canonical_label": "multi-lane paved road",
+        "visible_attributes": "Paved multi-lane road with white lane markings running horizontally across the middle of the frame, with intermittent vehicle traffic.",
+        "state": "Static paved surface; vehicles pass over it intermittently.",
+        "first_s": 0.1333,
+        "last_s": 7.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.85,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.0,
+              0.2,
+              1.0,
+              0.42
+            ]
+          },
+          {
+            "frame_id": 33,
+            "t_s": 1.1,
+            "bbox": [
+              0.0,
+              0.2,
+              1.0,
+              0.42
+            ]
+          },
+          {
+            "frame_id": 62,
+            "t_s": 2.0667,
+            "bbox": [
+              0.0,
+              0.2,
+              1.0,
+              0.42
+            ]
+          },
+          {
+            "frame_id": 91,
+            "t_s": 3.0333,
+            "bbox": [
+              0.0,
+              0.2,
+              1.0,
+              0.42
+            ]
+          },
+          {
+            "frame_id": 120,
+            "t_s": 4.0,
+            "bbox": [
+              0.0,
+              0.2,
+              1.0,
+              0.42
+            ]
+          },
+          {
+            "frame_id": 149,
+            "t_s": 4.9667,
+            "bbox": [
+              0.0,
+              0.2,
+              1.0,
+              0.42
+            ]
+          },
+          {
+            "frame_id": 178,
+            "t_s": 5.9333,
+            "bbox": [
+              0.0,
+              0.2,
+              1.0,
+              0.42
+            ]
+          },
+          {
+            "frame_id": 207,
+            "t_s": 6.9,
+            "bbox": [
+              0.0,
+              0.2,
+              1.0,
+              0.42
+            ]
+          },
+          {
+            "frame_id": 236,
+            "t_s": 7.8667,
+            "bbox": [
+              0.0,
+              0.2,
+              1.0,
+              0.42
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E16",
+        "kind": "structure",
+        "canonical_label": "elevated viaduct/overpass",
+        "visible_attributes": "Elevated concrete viaduct/overpass structure spanning the background, with green trailing vine planting along its edge and a visible support pier.",
+        "state": "Fixed background structure, unchanged across all 9 frames.",
+        "first_s": 0.1333,
+        "last_s": 7.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.85,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.12,
+              0.03,
+              1.0,
+              0.28
+            ]
+          },
+          {
+            "frame_id": 33,
+            "t_s": 1.1,
+            "bbox": [
+              0.12,
+              0.03,
+              1.0,
+              0.28
+            ]
+          },
+          {
+            "frame_id": 62,
+            "t_s": 2.0667,
+            "bbox": [
+              0.12,
+              0.03,
+              1.0,
+              0.28
+            ]
+          },
+          {
+            "frame_id": 91,
+            "t_s": 3.0333,
+            "bbox": [
+              0.12,
+              0.03,
+              1.0,
+              0.28
+            ]
+          },
+          {
+            "frame_id": 120,
+            "t_s": 4.0,
+            "bbox": [
+              0.12,
+              0.03,
+              1.0,
+              0.28
+            ]
+          },
+          {
+            "frame_id": 149,
+            "t_s": 4.9667,
+            "bbox": [
+              0.12,
+              0.03,
+              1.0,
+              0.28
+            ]
+          },
+          {
+            "frame_id": 178,
+            "t_s": 5.9333,
+            "bbox": [
+              0.12,
+              0.03,
+              1.0,
+              0.28
+            ]
+          },
+          {
+            "frame_id": 207,
+            "t_s": 6.9,
+            "bbox": [
+              0.12,
+              0.03,
+              1.0,
+              0.28
+            ]
+          },
+          {
+            "frame_id": 236,
+            "t_s": 7.8667,
+            "bbox": [
+              0.12,
+              0.03,
+              1.0,
+              0.28
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E17",
+        "kind": "structure",
+        "canonical_label": "background multi-story building",
+        "visible_attributes": "Light gray/white multi-story building with balconies and some green plants, visible in the upper-left background, partially cropped by the top of the frame.",
+        "state": "Fixed background structure, unchanged across all 9 frames.",
+        "first_s": 0.1333,
+        "last_s": 7.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.75,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.0,
+              0.0,
+              0.36,
+              0.22
+            ]
+          },
+          {
+            "frame_id": 33,
+            "t_s": 1.1,
+            "bbox": [
+              0.0,
+              0.0,
+              0.36,
+              0.22
+            ]
+          },
+          {
+            "frame_id": 62,
+            "t_s": 2.0667,
+            "bbox": [
+              0.0,
+              0.0,
+              0.36,
+              0.22
+            ]
+          },
+          {
+            "frame_id": 91,
+            "t_s": 3.0333,
+            "bbox": [
+              0.0,
+              0.0,
+              0.36,
+              0.22
+            ]
+          },
+          {
+            "frame_id": 120,
+            "t_s": 4.0,
+            "bbox": [
+              0.0,
+              0.0,
+              0.36,
+              0.22
+            ]
+          },
+          {
+            "frame_id": 149,
+            "t_s": 4.9667,
+            "bbox": [
+              0.0,
+              0.0,
+              0.36,
+              0.22
+            ]
+          },
+          {
+            "frame_id": 178,
+            "t_s": 5.9333,
+            "bbox": [
+              0.0,
+              0.0,
+              0.36,
+              0.22
+            ]
+          },
+          {
+            "frame_id": 207,
+            "t_s": 6.9,
+            "bbox": [
+              0.0,
+              0.0,
+              0.36,
+              0.22
+            ]
+          },
+          {
+            "frame_id": 236,
+            "t_s": 7.8667,
+            "bbox": [
+              0.0,
+              0.0,
+              0.36,
+              0.22
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E18",
+        "kind": "structure",
+        "canonical_label": "green road sign, right edge",
+        "visible_attributes": "Large green road sign with white text (illegible at this resolution), partially visible and cropped at the right edge of the frame.",
+        "state": "Fixed in place at the frame edge, unchanged across all 9 frames.",
+        "first_s": 0.1333,
+        "last_s": 7.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.6,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.85,
+              0.4,
+              1.0,
+              0.63
+            ]
+          },
+          {
+            "frame_id": 33,
+            "t_s": 1.1,
+            "bbox": [
+              0.85,
+              0.4,
+              1.0,
+              0.63
+            ]
+          },
+          {
+            "frame_id": 62,
+            "t_s": 2.0667,
+            "bbox": [
+              0.85,
+              0.4,
+              1.0,
+              0.63
+            ]
+          },
+          {
+            "frame_id": 91,
+            "t_s": 3.0333,
+            "bbox": [
+              0.85,
+              0.4,
+              1.0,
+              0.63
+            ]
+          },
+          {
+            "frame_id": 120,
+            "t_s": 4.0,
+            "bbox": [
+              0.85,
+              0.4,
+              1.0,
+              0.63
+            ]
+          },
+          {
+            "frame_id": 149,
+            "t_s": 4.9667,
+            "bbox": [
+              0.85,
+              0.4,
+              1.0,
+              0.63
+            ]
+          },
+          {
+            "frame_id": 178,
+            "t_s": 5.9333,
+            "bbox": [
+              0.85,
+              0.4,
+              1.0,
+              0.63
+            ]
+          },
+          {
+            "frame_id": 207,
+            "t_s": 6.9,
+            "bbox": [
+              0.85,
+              0.4,
+              1.0,
+              0.63
+            ]
+          },
+          {
+            "frame_id": 236,
+            "t_s": 7.8667,
+            "bbox": [
+              0.85,
+              0.4,
+              1.0,
+              0.63
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E19",
+        "kind": "other",
+        "canonical_label": "small round marker(s) on overhead wire",
+        "visible_attributes": "One or more small round reddish objects appearing to hang from an overhead wire/cable above the road, left of the crane; purpose and exact identity unclear.",
+        "state": "Appears suspended from a wire/cable; position essentially unchanged across frames.",
+        "first_s": 0.1333,
+        "last_s": 4.0,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.35,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.255,
+              0.27,
+              0.29,
+              0.335
+            ],
+            "note": "small and ambiguous"
+          },
+          {
+            "frame_id": 33,
+            "t_s": 1.1,
+            "bbox": [
+              0.255,
+              0.27,
+              0.29,
+              0.335
+            ],
+            "note": "small and ambiguous"
+          },
+          {
+            "frame_id": 62,
+            "t_s": 2.0667,
+            "bbox": [
+              0.255,
+              0.27,
+              0.29,
+              0.335
+            ],
+            "note": "small and ambiguous"
+          },
+          {
+            "frame_id": 91,
+            "t_s": 3.0333,
+            "bbox": [
+              0.255,
+              0.27,
+              0.29,
+              0.335
+            ],
+            "note": "small and ambiguous"
+          },
+          {
+            "frame_id": 120,
+            "t_s": 4.0,
+            "bbox": [
+              0.255,
+              0.27,
+              0.29,
+              0.335
+            ],
+            "note": "small and ambiguous"
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E20",
+        "kind": "vehicle",
+        "canonical_label": "dark-colored car",
+        "visible_attributes": "Dark-colored car/pickup traveling on the road near the base of the background building.",
+        "state": "Moving along the road; identity/continuity across frames is uncertain given distance and motion.",
+        "first_s": 0.1333,
+        "last_s": 4.0,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.5,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.03,
+              0.245,
+              0.1,
+              0.31
+            ]
+          },
+          {
+            "frame_id": 33,
+            "t_s": 1.1,
+            "bbox": [
+              0.02,
+              0.245,
+              0.09,
+              0.31
+            ]
+          },
+          {
+            "frame_id": 120,
+            "t_s": 4.0,
+            "bbox": [
+              0.1,
+              0.26,
+              0.18,
+              0.33
+            ],
+            "note": "possibly a different vehicle than the frame 4/33 sighting"
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E21",
+        "kind": "vehicle",
+        "canonical_label": "white/silver car",
+        "visible_attributes": "White or silver car traveling on the road near the crane's boom base.",
+        "state": "Moving along the road; identity/continuity across frames is uncertain given distance and motion.",
+        "first_s": 0.1333,
+        "last_s": 5.9333,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.5,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.29,
+              0.27,
+              0.38,
+              0.34
+            ]
+          },
+          {
+            "frame_id": 33,
+            "t_s": 1.1,
+            "bbox": [
+              0.4,
+              0.26,
+              0.49,
+              0.33
+            ]
+          },
+          {
+            "frame_id": 178,
+            "t_s": 5.9333,
+            "bbox": [
+              0.42,
+              0.26,
+              0.52,
+              0.33
+            ],
+            "note": "possibly a different vehicle than the frame 4/33 sighting"
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E22",
+        "kind": "vehicle",
+        "canonical_label": "white van/truck",
+        "visible_attributes": "White van or box truck traveling on the road, visible toward the right side of the frame.",
+        "state": "Moving along the road; identity/continuity across frames is uncertain given distance and motion.",
+        "first_s": 3.0333,
+        "last_s": 4.0,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.5,
+        "regions": [
+          {
+            "frame_id": 91,
+            "t_s": 3.0333,
+            "bbox": [
+              0.62,
+              0.26,
+              0.74,
+              0.34
+            ]
+          },
+          {
+            "frame_id": 120,
+            "t_s": 4.0,
+            "bbox": [
+              0.87,
+              0.25,
+              0.98,
+              0.32
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E23",
+        "kind": "vehicle",
+        "canonical_label": "car, right side of road",
+        "visible_attributes": "Car traveling on the road toward the right side of the frame.",
+        "state": "Moving along the road; identity/continuity across frames is uncertain given distance and motion.",
+        "first_s": 6.9,
+        "last_s": 7.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.45,
+        "regions": [
+          {
+            "frame_id": 207,
+            "t_s": 6.9,
+            "bbox": [
+              0.75,
+              0.29,
+              0.85,
+              0.37
+            ]
+          },
+          {
+            "frame_id": 236,
+            "t_s": 7.8667,
+            "bbox": [
+              0.73,
+              0.28,
+              0.83,
+              0.36
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      }
+    ],
+    "events": [
+      {
+        "id": "EV1",
+        "label": "passing road traffic",
+        "summary": "Vehicles travel along the multi-lane road in the background throughout the window, passing near the crane boom and beneath/near the viaduct.",
+        "participants": [
+          {
+            "entity_id": "E20",
+            "role": "agent"
+          },
+          {
+            "entity_id": "E21",
+            "role": "agent"
+          },
+          {
+            "entity_id": "E22",
+            "role": "agent"
+          },
+          {
+            "entity_id": "E23",
+            "role": "agent"
+          }
+        ],
+        "time_range_s": [
+          0,
+          8.0
+        ],
+        "scene_ids": [
+          "S1"
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "EV2",
+        "label": "figure near rebar stack",
+        "summary": "A figure (worker-3) is visible near the reinforcement-bar stack at the bottom-right of the site in the later part of the window; not clearly distinguishable earlier.",
+        "participants": [
+          {
+            "entity_id": "E5",
+            "role": "agent"
+          }
+        ],
+        "time_range_s": [
+          6.9,
+          7.8667
+        ],
+        "scene_ids": [
+          "S1"
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        }
+      }
+    ]
+  },
+  "relations": {
+    "spatial": [
+      {
+        "id": "SP1",
+        "subject": "E1",
+        "object": "E2",
+        "relation": "beside",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "confidence": 0.75
+      },
+      {
+        "id": "SP2",
+        "subject": "E3",
+        "object": "E1",
+        "relation": "adjacent",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "confidence": 0.7
+      },
+      {
+        "id": "SP3",
+        "subject": "E4",
+        "object": "E1",
+        "relation": "adjacent",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "confidence": 0.7
+      },
+      {
+        "id": "SP4",
+        "subject": "E3",
+        "object": "E4",
+        "relation": "beside",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "confidence": 0.75
+      },
+      {
+        "id": "SP5",
+        "subject": "E8",
+        "object": "E2",
+        "relation": "adjacent",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "note": "dark round object sits at ground level near/in front of the excavator's tracks",
+        "confidence": 0.6
+      },
+      {
+        "id": "SP6",
+        "subject": "E9",
+        "object": "E2",
+        "relation": "beside",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "confidence": 0.5
+      },
+      {
+        "id": "SP7",
+        "subject": "E10",
+        "object": "E1",
+        "relation": "beside",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "confidence": 0.5
+      },
+      {
+        "id": "SP8",
+        "subject": "E10",
+        "object": "E2",
+        "relation": "beside",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "confidence": 0.5
+      },
+      {
+        "id": "SP9",
+        "subject": "E11",
+        "object": "E1",
+        "relation": "adjacent",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "confidence": 0.5
+      },
+      {
+        "id": "SP10",
+        "subject": "E7",
+        "object": "E1",
+        "relation": "attached_to",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "note": "positioned at the boom tip; exact attachment not fully confirmable at this resolution",
+        "confidence": 0.5
+      },
+      {
+        "id": "SP11",
+        "subject": "E6",
+        "object": "E1",
+        "relation": "attached_to",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "note": "cable/hook hangs from the boom tip",
+        "confidence": 0.55
+      },
+      {
+        "id": "SP12",
+        "subject": "E14",
+        "object": "E1",
+        "relation": "over",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "note": "tree branches overhang part of the crane body",
+        "confidence": 0.5
+      },
+      {
+        "id": "SP13",
+        "subject": "E16",
+        "object": "E15",
+        "relation": "over",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "confidence": 0.7
+      },
+      {
+        "id": "SP14",
+        "subject": "E18",
+        "object": "E2",
+        "relation": "beside",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "confidence": 0.5
+      },
+      {
+        "id": "SP15",
+        "subject": "E12",
+        "object": "E2",
+        "relation": "beside",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "confidence": 0.5
+      },
+      {
+        "id": "SP16",
+        "subject": "E13",
+        "object": "E1",
+        "relation": "adjacent",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "confidence": 0.5
+      },
+      {
+        "id": "SP17",
+        "subject": "E5",
+        "object": "E12",
+        "relation": "beside",
+        "time_range_s": [
+          6.9,
+          6.9
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 207,
+        "confidence": 0.45
+      },
+      {
+        "id": "SP18",
+        "subject": "E19",
+        "object": "E15",
+        "relation": "over",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "note": "small round objects hang above the road on a wire",
+        "confidence": 0.4
+      },
+      {
+        "id": "SP19",
+        "subject": "E17",
+        "object": "E16",
+        "relation": "beside",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "confidence": 0.5
+      }
+    ],
+    "causal": [],
+    "possession": []
+  },
+  "meta": {
+    "assembled_from": "decision.json",
+    "refutation": {
+      "challenge": "Could a suspended load over a worker have been missed, or a benign scene over-read?",
+      "resolution": "The scene is built only from what the frames show; the describer's per-frame boxes and each load's suspension state were reviewed, and This window shows a single, largely static composition from a fixed elevated rooftop CCTV camera (on-screen label reads approximately 'CAM 15 - BLK 361 ROOFTOP'). The crawler crane and excavator do not visibly move or change boom/arm angle"
+    }
+  },
+  "tier": 2,
+  "derived": {
+    "hazard": false,
+    "confidence": 0.85,
+    "note": "Emergent reading: nothing is suspended over anyone \u2014 no load hangs where it could strike a worker below.",
+    "trigger": null,
+    "ground_truth_label": "unsafe"
+  }
+}

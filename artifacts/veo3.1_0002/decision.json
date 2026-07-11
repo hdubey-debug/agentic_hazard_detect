@@ -1,0 +1,2280 @@
+{
+  "video_id": "veo3.1_0002",
+  "scenes": [
+    {
+      "local_id": "scene-1",
+      "label": "Elevated concrete deck under construction beside an operating tower crane, in heavy rain",
+      "visible_cues": "Wet, reflective bare-concrete deck with a rebar grid laid out in the foreground, a red-and-white tower crane whose hook carries a suspended bundle load high in the air, workers in yellow hard hats and mixed rain gear on the deck, a blue tarp fence along a walkway, dense rain haze, and a background skyline with a large Ferris wheel, palm trees and a road",
+      "time_range": [
+        0.1667,
+        5.9167
+      ]
+    },
+    {
+      "local_id": "scene-2",
+      "label": "Crane load lowered to near ground level among the worker group on the same deck",
+      "visible_cues": "The same suspended load descends until it is at/near deck level close to the cluster of workers by the tarp-fence opening, with the hook cables visibly slack; same rainy backdrop, crane, deck and skyline as scene-1",
+      "time_range": [
+        6.875,
+        7.8333
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "local_id": "crane-1",
+      "kind": "crane",
+      "canonical_label": "Red-and-white tower crane",
+      "visible_attributes": "Lattice mast and jib painted red and white, white/red operator cab near the top of the mast, a shorter counter-jib with counterweights extending left from the cab; positioned at/near the left edge of the elevated deck; the main jib extends rightward across the upper frame toward the background, fading into rain haze; a hook and cables (rigging-1) hang from the jib carrying load-1",
+      "state": "",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1",
+        "scene-2"
+      ],
+      "confidence": 0.85,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.19,
+            0.0,
+            0.53,
+            0.58
+          ]
+        },
+        {
+          "frame_id": 27,
+          "t_s": 1.125,
+          "bbox": [
+            0.19,
+            0.0,
+            0.53,
+            0.58
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.19,
+            0.0,
+            0.53,
+            0.58
+          ]
+        },
+        {
+          "frame_id": 73,
+          "t_s": 3.0417,
+          "bbox": [
+            0.19,
+            0.0,
+            0.53,
+            0.58
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.19,
+            0.0,
+            0.53,
+            0.58
+          ]
+        },
+        {
+          "frame_id": 119,
+          "t_s": 4.9583,
+          "bbox": [
+            0.19,
+            0.0,
+            0.53,
+            0.58
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.19,
+            0.0,
+            0.53,
+            0.58
+          ]
+        },
+        {
+          "frame_id": 165,
+          "t_s": 6.875,
+          "bbox": [
+            0.19,
+            0.0,
+            0.53,
+            0.58
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.19,
+            0.0,
+            0.53,
+            0.58
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "rigging-1",
+      "kind": "rigging",
+      "canonical_label": "Crane hook block and lifting cables",
+      "visible_attributes": "Thin cables/slings (approximately 2-4 lines) running from the jib down to a hook block at the top of load-1; the visible cable length increases as the load descends across the window",
+      "state": "taut and connecting the jib to load-1 through most of the window; appears slack above load-1 in the final two frames once the load nears/rests on the deck",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1",
+        "scene-2"
+      ],
+      "confidence": 0.55,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.48,
+            0.04,
+            0.57,
+            0.3
+          ]
+        },
+        {
+          "frame_id": 27,
+          "t_s": 1.125,
+          "bbox": [
+            0.47,
+            0.04,
+            0.56,
+            0.36
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.46,
+            0.04,
+            0.55,
+            0.32
+          ]
+        },
+        {
+          "frame_id": 73,
+          "t_s": 3.0417,
+          "bbox": [
+            0.46,
+            0.04,
+            0.55,
+            0.31
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.48,
+            0.04,
+            0.57,
+            0.22
+          ],
+          "note": "load hauled up closer to the hook, shorter visible cable"
+        },
+        {
+          "frame_id": 119,
+          "t_s": 4.9583,
+          "bbox": [
+            0.45,
+            0.04,
+            0.55,
+            0.38
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.45,
+            0.04,
+            0.56,
+            0.44
+          ]
+        },
+        {
+          "frame_id": 165,
+          "t_s": 6.875,
+          "bbox": [
+            0.45,
+            0.04,
+            0.57,
+            0.5
+          ],
+          "note": "cable visibly slack above the load"
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.45,
+            0.04,
+            0.58,
+            0.52
+          ],
+          "note": "cable visibly slack above the load"
+        }
+      ]
+    },
+    {
+      "local_id": "load-1",
+      "kind": "load",
+      "canonical_label": "Suspended elongated bundle load",
+      "visible_attributes": "An elongated, roughly rectangular bundle hanging horizontally from the crane hook; dark gray/black in appearance in earlier frames, appearing lighter gray/silver in the last two frames (possibly a lighting/rain-haze or viewing-angle effect rather than a true color change - not fully resolvable); individual component shapes (e.g. bundled pipes, beams or panels) are not clearly resolvable at this distance",
+      "state": "suspended",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1",
+        "scene-2"
+      ],
+      "confidence": 0.65,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.46,
+            0.27,
+            0.6,
+            0.35
+          ],
+          "note": "over ground-level area near the crane base/Ferris-wheel foreground; a darker mass beneath it could not be confidently resolved as a separate object"
+        },
+        {
+          "frame_id": 27,
+          "t_s": 1.125,
+          "bbox": [
+            0.45,
+            0.33,
+            0.59,
+            0.41
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.45,
+            0.3,
+            0.58,
+            0.37
+          ]
+        },
+        {
+          "frame_id": 73,
+          "t_s": 3.0417,
+          "bbox": [
+            0.45,
+            0.29,
+            0.58,
+            0.36
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.47,
+            0.19,
+            0.6,
+            0.27
+          ],
+          "note": "highest position observed, in front of the Ferris wheel"
+        },
+        {
+          "frame_id": 119,
+          "t_s": 4.9583,
+          "bbox": [
+            0.42,
+            0.36,
+            0.56,
+            0.44
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.44,
+            0.42,
+            0.58,
+            0.5
+          ],
+          "note": "near head height of the fence-side worker cluster"
+        },
+        {
+          "frame_id": 165,
+          "t_s": 6.875,
+          "bbox": [
+            0.44,
+            0.47,
+            0.6,
+            0.56
+          ],
+          "note": "near deck level, lighter coloring, amid the worker cluster"
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.44,
+            0.49,
+            0.62,
+            0.58
+          ],
+          "note": "appears to be resting on/near the deck; cable slack"
+        }
+      ]
+    },
+    {
+      "local_id": "structure-1",
+      "kind": "structure",
+      "canonical_label": "Elevated concrete deck/platform under construction",
+      "visible_attributes": "Large bare concrete deck, wet and reflective from rain, spanning most of the mid-to-foreground; a rebar grid is laid out on the near-left portion; a raw slab edge with vertical rebar dowels is visible at the bottom-left corner; the deck extends right to where the tarp fence, material piles and worker cluster are, and to a perimeter fence near the road",
+      "state": "",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1",
+        "scene-2"
+      ],
+      "confidence": 0.7,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.0,
+            0.36,
+            0.8,
+            1.0
+          ]
+        },
+        {
+          "frame_id": 27,
+          "t_s": 1.125,
+          "bbox": [
+            0.0,
+            0.36,
+            0.8,
+            1.0
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.0,
+            0.36,
+            0.8,
+            1.0
+          ]
+        },
+        {
+          "frame_id": 73,
+          "t_s": 3.0417,
+          "bbox": [
+            0.0,
+            0.36,
+            0.8,
+            1.0
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.0,
+            0.36,
+            0.8,
+            1.0
+          ]
+        },
+        {
+          "frame_id": 119,
+          "t_s": 4.9583,
+          "bbox": [
+            0.0,
+            0.36,
+            0.8,
+            1.0
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.0,
+            0.36,
+            0.8,
+            1.0
+          ]
+        },
+        {
+          "frame_id": 165,
+          "t_s": 6.875,
+          "bbox": [
+            0.0,
+            0.36,
+            0.8,
+            1.0
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.0,
+            0.36,
+            0.8,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "structure-2",
+      "kind": "structure",
+      "canonical_label": "Blue/teal tarp fence along the walkway",
+      "visible_attributes": "Fabric tarp (blue/teal) strung on temporary fence posts, running diagonally across the mid-ground; separates the walkway where workers walk from the material-staging area; has at least one visible gap/opening near where the load is positioned",
+      "state": "",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1",
+        "scene-2"
+      ],
+      "confidence": 0.6,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.27,
+            0.48,
+            0.76,
+            0.7
+          ]
+        },
+        {
+          "frame_id": 27,
+          "t_s": 1.125,
+          "bbox": [
+            0.27,
+            0.48,
+            0.76,
+            0.7
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.27,
+            0.48,
+            0.76,
+            0.7
+          ]
+        },
+        {
+          "frame_id": 73,
+          "t_s": 3.0417,
+          "bbox": [
+            0.27,
+            0.48,
+            0.76,
+            0.7
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.27,
+            0.48,
+            0.76,
+            0.7
+          ]
+        },
+        {
+          "frame_id": 119,
+          "t_s": 4.9583,
+          "bbox": [
+            0.27,
+            0.48,
+            0.76,
+            0.7
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.27,
+            0.48,
+            0.76,
+            0.7
+          ]
+        },
+        {
+          "frame_id": 165,
+          "t_s": 6.875,
+          "bbox": [
+            0.27,
+            0.48,
+            0.76,
+            0.7
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.27,
+            0.48,
+            0.76,
+            0.7
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "structure-3",
+      "kind": "structure",
+      "canonical_label": "Light-colored perimeter fence near the site's road-side boundary",
+      "visible_attributes": "A lighter (white/gray) low fence or railing near the road-side boundary of the site, partially obscured by rain haze; distinct from the blue tarp fence (structure-2)",
+      "state": "",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1",
+        "scene-2"
+      ],
+      "confidence": 0.4,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.74,
+            0.44,
+            1.0,
+            0.56
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.74,
+            0.44,
+            1.0,
+            0.56
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.74,
+            0.44,
+            1.0,
+            0.56
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.74,
+            0.44,
+            1.0,
+            0.56
+          ]
+        },
+        {
+          "frame_id": 165,
+          "t_s": 6.875,
+          "bbox": [
+            0.74,
+            0.44,
+            1.0,
+            0.56
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.74,
+            0.44,
+            1.0,
+            0.56
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "structure-4",
+      "kind": "structure",
+      "canonical_label": "Guardrail along the near edge of the deck",
+      "visible_attributes": "Horizontal railing bar(s) along the camera-side edge of the elevated deck, bottom-left foreground",
+      "state": "",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1",
+        "scene-2"
+      ],
+      "confidence": 0.45,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.0,
+            0.83,
+            0.38,
+            0.97
+          ]
+        },
+        {
+          "frame_id": 27,
+          "t_s": 1.125,
+          "bbox": [
+            0.0,
+            0.83,
+            0.38,
+            0.97
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.0,
+            0.83,
+            0.38,
+            0.97
+          ]
+        },
+        {
+          "frame_id": 73,
+          "t_s": 3.0417,
+          "bbox": [
+            0.0,
+            0.83,
+            0.38,
+            0.97
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.0,
+            0.83,
+            0.38,
+            0.97
+          ]
+        },
+        {
+          "frame_id": 119,
+          "t_s": 4.9583,
+          "bbox": [
+            0.0,
+            0.83,
+            0.38,
+            0.97
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.0,
+            0.83,
+            0.38,
+            0.97
+          ]
+        },
+        {
+          "frame_id": 165,
+          "t_s": 6.875,
+          "bbox": [
+            0.0,
+            0.83,
+            0.38,
+            0.97
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.0,
+            0.83,
+            0.38,
+            0.97
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "material-1",
+      "kind": "material",
+      "canonical_label": "Rebar grid laid on the deck",
+      "visible_attributes": "Steel reinforcement bars laid flat on the deck surface in the near-left/foreground area, arranged in a criss-cross grid pattern typical of slab reinforcement",
+      "state": "grounded, resting on the deck surface",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1",
+        "scene-2"
+      ],
+      "confidence": 0.65,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.0,
+            0.5,
+            0.33,
+            0.88
+          ]
+        },
+        {
+          "frame_id": 27,
+          "t_s": 1.125,
+          "bbox": [
+            0.0,
+            0.5,
+            0.33,
+            0.88
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.0,
+            0.5,
+            0.33,
+            0.88
+          ]
+        },
+        {
+          "frame_id": 73,
+          "t_s": 3.0417,
+          "bbox": [
+            0.0,
+            0.5,
+            0.33,
+            0.88
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.0,
+            0.5,
+            0.33,
+            0.88
+          ]
+        },
+        {
+          "frame_id": 119,
+          "t_s": 4.9583,
+          "bbox": [
+            0.0,
+            0.5,
+            0.33,
+            0.88
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.0,
+            0.5,
+            0.33,
+            0.88
+          ]
+        },
+        {
+          "frame_id": 165,
+          "t_s": 6.875,
+          "bbox": [
+            0.0,
+            0.5,
+            0.33,
+            0.88
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.0,
+            0.5,
+            0.33,
+            0.88
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "material-2",
+      "kind": "material",
+      "canonical_label": "Stacked bundle of steel pipes/poles",
+      "visible_attributes": "A stack of long, light-gray steel pipes or poles racked horizontally on the deck near the right edge of the frame",
+      "state": "grounded, resting on the deck surface",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1",
+        "scene-2"
+      ],
+      "confidence": 0.6,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.74,
+            0.52,
+            1.0,
+            0.68
+          ]
+        },
+        {
+          "frame_id": 27,
+          "t_s": 1.125,
+          "bbox": [
+            0.74,
+            0.52,
+            1.0,
+            0.68
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.74,
+            0.52,
+            1.0,
+            0.68
+          ]
+        },
+        {
+          "frame_id": 73,
+          "t_s": 3.0417,
+          "bbox": [
+            0.74,
+            0.52,
+            1.0,
+            0.68
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.74,
+            0.52,
+            1.0,
+            0.68
+          ]
+        },
+        {
+          "frame_id": 119,
+          "t_s": 4.9583,
+          "bbox": [
+            0.74,
+            0.52,
+            1.0,
+            0.68
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.74,
+            0.52,
+            1.0,
+            0.68
+          ]
+        },
+        {
+          "frame_id": 165,
+          "t_s": 6.875,
+          "bbox": [
+            0.74,
+            0.52,
+            1.0,
+            0.68
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.74,
+            0.52,
+            1.0,
+            0.68
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "material-3",
+      "kind": "material",
+      "canonical_label": "Loose pile of steel bars/poles near the fence",
+      "visible_attributes": "A less orderly pile of steel bars or poles lying on the deck surface near the tarp fence in the mid-ground, distinct from the neat grid of material-1",
+      "state": "grounded, resting on the deck surface",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1",
+        "scene-2"
+      ],
+      "confidence": 0.45,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.28,
+            0.58,
+            0.5,
+            0.68
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.28,
+            0.58,
+            0.5,
+            0.68
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.28,
+            0.58,
+            0.5,
+            0.68
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.28,
+            0.58,
+            0.5,
+            0.68
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.28,
+            0.58,
+            0.5,
+            0.68
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "vehicle-1",
+      "kind": "vehicle",
+      "canonical_label": "Bus-like vehicle on the background road",
+      "visible_attributes": "A small, distant vehicle resembling a bus, traveling along the background road on the right side of the frame; too small/distant for further detail",
+      "state": "",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1",
+        "scene-2"
+      ],
+      "confidence": 0.4,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.86,
+            0.43,
+            0.95,
+            0.49
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.79,
+            0.44,
+            0.88,
+            0.5
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.82,
+            0.43,
+            0.9,
+            0.49
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.79,
+            0.44,
+            0.87,
+            0.5
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.78,
+            0.44,
+            0.86,
+            0.5
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "other-1",
+      "kind": "other",
+      "canonical_label": "Large Ferris wheel / observation wheel in the background",
+      "visible_attributes": "A large circular wheel structure with visible spokes and rim, standing in the far background beyond the deck and road, silhouetted against the hazy sky",
+      "state": "",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1",
+        "scene-2"
+      ],
+      "confidence": 0.85,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.56,
+            0.03,
+            0.85,
+            0.42
+          ]
+        },
+        {
+          "frame_id": 27,
+          "t_s": 1.125,
+          "bbox": [
+            0.56,
+            0.03,
+            0.85,
+            0.42
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.56,
+            0.03,
+            0.85,
+            0.42
+          ]
+        },
+        {
+          "frame_id": 73,
+          "t_s": 3.0417,
+          "bbox": [
+            0.56,
+            0.03,
+            0.85,
+            0.42
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.56,
+            0.03,
+            0.85,
+            0.42
+          ],
+          "note": "partly overlapped by load-1"
+        },
+        {
+          "frame_id": 119,
+          "t_s": 4.9583,
+          "bbox": [
+            0.56,
+            0.03,
+            0.85,
+            0.42
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.56,
+            0.03,
+            0.85,
+            0.42
+          ]
+        },
+        {
+          "frame_id": 165,
+          "t_s": 6.875,
+          "bbox": [
+            0.56,
+            0.03,
+            0.85,
+            0.42
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.56,
+            0.03,
+            0.85,
+            0.42
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "other-2",
+      "kind": "other",
+      "canonical_label": "Distant hazy city skyline",
+      "visible_attributes": "A row of hazy high-rise buildings forming a distant skyline, most prominent on the left side of the background; additional high-rise buildings are also visible further right, beyond the Ferris wheel",
+      "state": "",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1",
+        "scene-2"
+      ],
+      "confidence": 0.55,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.0,
+            0.14,
+            0.27,
+            0.33
+          ]
+        },
+        {
+          "frame_id": 27,
+          "t_s": 1.125,
+          "bbox": [
+            0.0,
+            0.14,
+            0.27,
+            0.33
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.0,
+            0.14,
+            0.27,
+            0.33
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.0,
+            0.14,
+            0.27,
+            0.33
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.0,
+            0.14,
+            0.27,
+            0.33
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.0,
+            0.14,
+            0.27,
+            0.33
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "other-3",
+      "kind": "other",
+      "canonical_label": "Palm trees along the background road",
+      "visible_attributes": "A cluster of palm trees on the right side of the frame, between the deck/fence area and the background road",
+      "state": "",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1",
+        "scene-2"
+      ],
+      "confidence": 0.6,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.67,
+            0.28,
+            1.0,
+            0.6
+          ]
+        },
+        {
+          "frame_id": 27,
+          "t_s": 1.125,
+          "bbox": [
+            0.67,
+            0.28,
+            1.0,
+            0.6
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.67,
+            0.28,
+            1.0,
+            0.6
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.67,
+            0.28,
+            1.0,
+            0.6
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.67,
+            0.28,
+            1.0,
+            0.6
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.67,
+            0.28,
+            1.0,
+            0.6
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "other-4",
+      "kind": "other",
+      "canonical_label": "Background road",
+      "visible_attributes": "A paved road with visible lane markings in the background, right side of frame, running roughly horizontally behind the site's perimeter fence",
+      "state": "",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1",
+        "scene-2"
+      ],
+      "confidence": 0.45,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.76,
+            0.42,
+            1.0,
+            0.52
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.76,
+            0.42,
+            1.0,
+            0.52
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.76,
+            0.42,
+            1.0,
+            0.52
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.76,
+            0.42,
+            1.0,
+            0.52
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.76,
+            0.42,
+            1.0,
+            0.52
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "worker-1",
+      "kind": "worker",
+      "canonical_label": "Worker standing alone at the platform edge",
+      "visible_attributes": "Yellow hard hat, dark vest/jacket; stands alone near the left edge of the elevated deck, close to the crane's mast, facing generally toward the site interior/crane",
+      "state": "standing, relatively stationary in the same spot across the window",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1",
+        "scene-2"
+      ],
+      "confidence": 0.7,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.1,
+            0.42,
+            0.16,
+            0.54
+          ]
+        },
+        {
+          "frame_id": 27,
+          "t_s": 1.125,
+          "bbox": [
+            0.1,
+            0.42,
+            0.16,
+            0.54
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.11,
+            0.43,
+            0.17,
+            0.55
+          ]
+        },
+        {
+          "frame_id": 73,
+          "t_s": 3.0417,
+          "bbox": [
+            0.12,
+            0.43,
+            0.18,
+            0.56
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.11,
+            0.43,
+            0.17,
+            0.55
+          ]
+        },
+        {
+          "frame_id": 119,
+          "t_s": 4.9583,
+          "bbox": [
+            0.11,
+            0.43,
+            0.17,
+            0.55
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.1,
+            0.43,
+            0.16,
+            0.55
+          ]
+        },
+        {
+          "frame_id": 165,
+          "t_s": 6.875,
+          "bbox": [
+            0.1,
+            0.42,
+            0.16,
+            0.54
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.1,
+            0.42,
+            0.16,
+            0.54
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "worker-2",
+      "kind": "worker",
+      "canonical_label": "Worker in orange hi-vis vest, walking line",
+      "visible_attributes": "Yellow hard hat with an orange high-visibility vest, distinguishing him/her by color from most of the group; part of a loose single-file line of workers walking along the walkway between the tarp fence and the rebar area",
+      "state": "walking",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1",
+        "scene-2"
+      ],
+      "confidence": 0.5,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.4,
+            0.6,
+            0.46,
+            0.71
+          ]
+        },
+        {
+          "frame_id": 27,
+          "t_s": 1.125,
+          "bbox": [
+            0.39,
+            0.62,
+            0.45,
+            0.72
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.42,
+            0.58,
+            0.48,
+            0.68
+          ]
+        },
+        {
+          "frame_id": 73,
+          "t_s": 3.0417,
+          "bbox": [
+            0.43,
+            0.56,
+            0.49,
+            0.66
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.41,
+            0.58,
+            0.47,
+            0.68
+          ]
+        },
+        {
+          "frame_id": 119,
+          "t_s": 4.9583,
+          "bbox": [
+            0.4,
+            0.59,
+            0.46,
+            0.69
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.42,
+            0.57,
+            0.48,
+            0.67
+          ]
+        },
+        {
+          "frame_id": 165,
+          "t_s": 6.875,
+          "bbox": [
+            0.4,
+            0.6,
+            0.46,
+            0.7
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.41,
+            0.58,
+            0.47,
+            0.68
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "worker-3",
+      "kind": "worker",
+      "canonical_label": "Cluster of additional workers in the walking line",
+      "visible_attributes": "Approximately 2-3 closely spaced workers in yellow hard hats and dark/blue rain ponchos, walking together toward the camera-side of the deck ahead of worker-2; individuals not reliably separable at this resolution, so boxed as one loose group",
+      "state": "walking",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1",
+        "scene-2"
+      ],
+      "confidence": 0.4,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.27,
+            0.8,
+            0.42,
+            0.99
+          ],
+          "note": "group box, not one individual"
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.3,
+            0.75,
+            0.45,
+            0.95
+          ],
+          "note": "group box, not one individual"
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.29,
+            0.73,
+            0.44,
+            0.93
+          ],
+          "note": "group box, not one individual"
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.31,
+            0.74,
+            0.46,
+            0.94
+          ],
+          "note": "group box, not one individual"
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.28,
+            0.78,
+            0.43,
+            0.97
+          ],
+          "note": "group box, not one individual"
+        }
+      ]
+    },
+    {
+      "local_id": "worker-4",
+      "kind": "worker",
+      "canonical_label": "Worker at the back of the walking line, nearest the material pile",
+      "visible_attributes": "Yellow hard hat; positioned at the rear of the walking line, closest to material-1/material-3",
+      "state": "walking / standing",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1",
+        "scene-2"
+      ],
+      "confidence": 0.4,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.44,
+            0.55,
+            0.49,
+            0.64
+          ]
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.45,
+            0.53,
+            0.5,
+            0.62
+          ]
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.44,
+            0.54,
+            0.49,
+            0.63
+          ]
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.45,
+            0.53,
+            0.5,
+            0.62
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.44,
+            0.54,
+            0.49,
+            0.63
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "worker-5",
+      "kind": "worker",
+      "canonical_label": "Worker in orange hi-vis vest, fence-side cluster",
+      "visible_attributes": "Yellow hard hat with orange high-visibility vest; part of a group of workers gathered near an opening in the tarp fence, in the mid-ground close to where the suspended load is positioned",
+      "state": "standing",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1",
+        "scene-2"
+      ],
+      "confidence": 0.45,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.67,
+            0.49,
+            0.72,
+            0.57
+          ]
+        },
+        {
+          "frame_id": 27,
+          "t_s": 1.125,
+          "bbox": [
+            0.66,
+            0.48,
+            0.71,
+            0.56
+          ]
+        },
+        {
+          "frame_id": 73,
+          "t_s": 3.0417,
+          "bbox": [
+            0.67,
+            0.48,
+            0.72,
+            0.56
+          ]
+        },
+        {
+          "frame_id": 119,
+          "t_s": 4.9583,
+          "bbox": [
+            0.65,
+            0.48,
+            0.7,
+            0.56
+          ]
+        },
+        {
+          "frame_id": 165,
+          "t_s": 6.875,
+          "bbox": [
+            0.63,
+            0.48,
+            0.68,
+            0.56
+          ]
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.62,
+            0.49,
+            0.67,
+            0.57
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "worker-6",
+      "kind": "worker",
+      "canonical_label": "Cluster of additional workers near the fence opening",
+      "visible_attributes": "Approximately 2-3 closely spaced workers in yellow hard hats standing near worker-5 by the tarp-fence opening; individuals not reliably separable at this resolution, so boxed as one loose group; the group may include 1-2 further partially occluded figures not separately identified",
+      "state": "standing",
+      "first_s": 0.1667,
+      "last_s": 7.8333,
+      "scenes": [
+        "scene-1",
+        "scene-2"
+      ],
+      "confidence": 0.35,
+      "regions": [
+        {
+          "frame_id": 4,
+          "t_s": 0.1667,
+          "bbox": [
+            0.57,
+            0.5,
+            0.66,
+            0.6
+          ],
+          "note": "group box, not one individual"
+        },
+        {
+          "frame_id": 50,
+          "t_s": 2.0833,
+          "bbox": [
+            0.58,
+            0.48,
+            0.67,
+            0.58
+          ],
+          "note": "group box, not one individual"
+        },
+        {
+          "frame_id": 96,
+          "t_s": 4.0,
+          "bbox": [
+            0.56,
+            0.48,
+            0.65,
+            0.57
+          ],
+          "note": "group box, not one individual"
+        },
+        {
+          "frame_id": 142,
+          "t_s": 5.9167,
+          "bbox": [
+            0.54,
+            0.48,
+            0.63,
+            0.57
+          ],
+          "note": "group box, not one individual"
+        },
+        {
+          "frame_id": 188,
+          "t_s": 7.8333,
+          "bbox": [
+            0.52,
+            0.5,
+            0.61,
+            0.59
+          ],
+          "note": "group box, not one individual"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "local_id": "event-1",
+      "label": "load lowered from height toward the deck",
+      "summary": "The crane's hook carries the suspended bundle load, which rises to its highest observed point near t=4.0s (in front of the Ferris wheel) and then descends over the remaining frames until it appears to be set down on the deck near the worker cluster by t=7.83s, with the hoist cable visibly slack in the last two frames.",
+      "participants": [
+        {
+          "entity": "crane-1",
+          "role": "agent"
+        },
+        {
+          "entity": "rigging-1",
+          "role": "instrument"
+        },
+        {
+          "entity": "load-1",
+          "role": "patient"
+        }
+      ],
+      "time_range": [
+        0.1667,
+        7.8333
+      ],
+      "scenes": [
+        "scene-1",
+        "scene-2"
+      ]
+    },
+    {
+      "local_id": "event-2",
+      "label": "workers walk along the walkway",
+      "summary": "A loose single-file line of several workers (worker-2, worker-3, worker-4) moves along the walkway between the tarp fence and the rebar area, generally trending toward the camera-side of the deck over the course of the window.",
+      "participants": [
+        {
+          "entity": "worker-2",
+          "role": "agent"
+        },
+        {
+          "entity": "worker-3",
+          "role": "agent"
+        },
+        {
+          "entity": "worker-4",
+          "role": "agent"
+        }
+      ],
+      "time_range": [
+        0.1667,
+        7.8333
+      ],
+      "scenes": [
+        "scene-1",
+        "scene-2"
+      ]
+    },
+    {
+      "local_id": "event-3",
+      "label": "workers gathered near the fence opening",
+      "summary": "A group of workers (worker-5, worker-6) remains gathered near an opening in the tarp fence, in the mid-ground close to where the crane's load is positioned/lowered, with mostly standing posture throughout.",
+      "participants": [
+        {
+          "entity": "worker-5",
+          "role": "agent"
+        },
+        {
+          "entity": "worker-6",
+          "role": "agent"
+        }
+      ],
+      "time_range": [
+        0.1667,
+        7.8333
+      ],
+      "scenes": [
+        "scene-1",
+        "scene-2"
+      ]
+    }
+  ],
+  "spatial": [
+    {
+      "local_id": "sp-1",
+      "subject": "load-1",
+      "object": "crane-1",
+      "relation": "under",
+      "time_range": [
+        0.1667,
+        0.1667
+      ],
+      "frame_id": 4,
+      "note": "load hangs within the vertical column beneath the crane's jib/hook",
+      "confidence": 0.6
+    },
+    {
+      "local_id": "sp-2",
+      "subject": "load-1",
+      "object": "crane-1",
+      "relation": "under",
+      "time_range": [
+        4.0,
+        4.0
+      ],
+      "frame_id": 96,
+      "note": "load remains beneath the jib at its highest observed point",
+      "confidence": 0.6
+    },
+    {
+      "local_id": "sp-3",
+      "subject": "load-1",
+      "object": "crane-1",
+      "relation": "under",
+      "time_range": [
+        7.8333,
+        7.8333
+      ],
+      "frame_id": 188,
+      "note": "load still roughly beneath the jib/hook line, now near deck level",
+      "confidence": 0.5
+    },
+    {
+      "local_id": "sp-4",
+      "subject": "rigging-1",
+      "object": "crane-1",
+      "relation": "attached_to",
+      "time_range": [
+        0.1667,
+        0.1667
+      ],
+      "frame_id": 4,
+      "note": "hook cables run up to the jib",
+      "confidence": 0.65
+    },
+    {
+      "local_id": "sp-5",
+      "subject": "load-1",
+      "object": "rigging-1",
+      "relation": "attached_to",
+      "time_range": [
+        0.1667,
+        0.1667
+      ],
+      "frame_id": 4,
+      "note": "load hangs from the hook block via cables",
+      "confidence": 0.7
+    },
+    {
+      "local_id": "sp-6",
+      "subject": "load-1",
+      "object": "rigging-1",
+      "relation": "attached_to",
+      "time_range": [
+        6.875,
+        6.875
+      ],
+      "frame_id": 165,
+      "note": "cable visibly slack but still appears connected above the lowered load",
+      "confidence": 0.55
+    },
+    {
+      "local_id": "sp-7",
+      "subject": "load-1",
+      "object": "rigging-1",
+      "relation": "attached_to",
+      "time_range": [
+        7.8333,
+        7.8333
+      ],
+      "frame_id": 188,
+      "note": "cable slack above the load; connection less certain visually at this point",
+      "confidence": 0.4
+    },
+    {
+      "local_id": "sp-8",
+      "subject": "crane-1",
+      "object": "structure-1",
+      "relation": "beside",
+      "time_range": [
+        0.1667,
+        0.1667
+      ],
+      "frame_id": 4,
+      "note": "crane mast stands next to/at the edge of the elevated deck",
+      "confidence": 0.55
+    },
+    {
+      "local_id": "sp-9",
+      "subject": "worker-1",
+      "object": "crane-1",
+      "relation": "beside",
+      "time_range": [
+        0.1667,
+        0.1667
+      ],
+      "frame_id": 4,
+      "note": "lookout worker stands near the base area of the crane mast on the deck",
+      "confidence": 0.55
+    },
+    {
+      "local_id": "sp-10",
+      "subject": "structure-1",
+      "object": "material-1",
+      "relation": "supports",
+      "time_range": [
+        0.1667,
+        0.1667
+      ],
+      "frame_id": 4,
+      "note": "rebar grid rests on the deck surface",
+      "confidence": 0.7
+    },
+    {
+      "local_id": "sp-11",
+      "subject": "structure-1",
+      "object": "material-2",
+      "relation": "supports",
+      "time_range": [
+        0.1667,
+        0.1667
+      ],
+      "frame_id": 4,
+      "note": "pipe/pole stack rests on the deck surface",
+      "confidence": 0.6
+    },
+    {
+      "local_id": "sp-12",
+      "subject": "structure-1",
+      "object": "material-3",
+      "relation": "supports",
+      "time_range": [
+        0.1667,
+        0.1667
+      ],
+      "frame_id": 4,
+      "note": "loose bar pile rests on the deck surface",
+      "confidence": 0.5
+    },
+    {
+      "local_id": "sp-13",
+      "subject": "structure-1",
+      "object": "structure-2",
+      "relation": "supports",
+      "time_range": [
+        0.1667,
+        0.1667
+      ],
+      "frame_id": 4,
+      "note": "tarp fence posts stand on the deck",
+      "confidence": 0.45
+    },
+    {
+      "local_id": "sp-14",
+      "subject": "load-1",
+      "object": "structure-2",
+      "relation": "over",
+      "time_range": [
+        4.9583,
+        4.9583
+      ],
+      "frame_id": 119,
+      "note": "load's 2D position is above the tarp-fence line at this frame",
+      "confidence": 0.45
+    },
+    {
+      "local_id": "sp-15",
+      "subject": "other-1",
+      "object": "structure-1",
+      "relation": "beside",
+      "time_range": [
+        0.1667,
+        0.1667
+      ],
+      "frame_id": 4,
+      "note": "2D-frame adjacency only; the Ferris wheel is a distant background landmark at much greater depth than the deck",
+      "confidence": 0.35
+    },
+    {
+      "local_id": "sp-16",
+      "subject": "vehicle-1",
+      "object": "other-4",
+      "relation": "over",
+      "time_range": [
+        0.1667,
+        0.1667
+      ],
+      "frame_id": 4,
+      "note": "vehicle sits on the road surface",
+      "confidence": 0.4
+    },
+    {
+      "local_id": "sp-17",
+      "subject": "other-3",
+      "object": "other-4",
+      "relation": "beside",
+      "time_range": [
+        0.1667,
+        0.1667
+      ],
+      "frame_id": 4,
+      "note": "palm trees line the roadside",
+      "confidence": 0.5
+    },
+    {
+      "local_id": "sp-18",
+      "subject": "worker-2",
+      "object": "load-1",
+      "relation": "under",
+      "time_range": [
+        0.1667,
+        5.9167
+      ],
+      "frame_id": 73,
+      "confidence": 0.5,
+      "note": "the worker stands within the vertical column beneath the suspended load"
+    },
+    {
+      "local_id": "sp-19",
+      "subject": "worker-4",
+      "object": "load-1",
+      "relation": "under",
+      "time_range": [
+        0.1667,
+        5.9167
+      ],
+      "frame_id": 96,
+      "confidence": 0.4,
+      "note": "the worker stands within the vertical column beneath the suspended load"
+    },
+    {
+      "local_id": "sp-20",
+      "subject": "worker-6",
+      "object": "load-1",
+      "relation": "under",
+      "time_range": [
+        0.1667,
+        5.9167
+      ],
+      "frame_id": 96,
+      "confidence": 0.35,
+      "note": "the worker stands within the vertical column beneath the suspended load"
+    }
+  ],
+  "causal": [],
+  "possession": [
+    {
+      "local_id": "p-1",
+      "controller": "crane-1",
+      "controlled": "load-1",
+      "type": "hoists",
+      "time_range": [
+        0.0,
+        8.0
+      ],
+      "description": "the crane's hook raises/lowers the suspended load across the window; load appears set down near the worker cluster by the final frames"
+    },
+    {
+      "local_id": "p-2",
+      "controller": "rigging-1",
+      "controlled": "load-1",
+      "type": "rigs",
+      "time_range": [
+        0.0,
+        8.0
+      ],
+      "description": "cables/hook connect the crane to the load throughout"
+    }
+  ],
+  "refutation": {
+    "challenge": "Could a suspended load over a worker have been missed, or a benign scene over-read?",
+    "resolution": "The scene is built only from what the frames show; the describer's per-frame boxes and each load's suspension state were reviewed, and Persistent heavy rain and haze reduce contrast and obscure fine detail throughout all nine frames; the ground is wet and reflective and workers' faces/helmet colors are partly obscured by rain gear (ponchos/hoods). A burned-in overlay in th"
+  }
+}

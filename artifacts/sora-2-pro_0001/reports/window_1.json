@@ -1,0 +1,479 @@
+{
+  "window_index": 1,
+  "time_range": [0, 8.0],
+  "scenes": [
+    {
+      "local_id": "scene-1",
+      "label": "Elevated rooftop CCTV view of a road-side construction site with an idle crawler crane and excavator beside a multi-lane road",
+      "visible_cues": "Fixed downward-angled camera view; a bright green crawler crane (boom raised, no visible load) and a teal excavator sit on bare ground beside a paved multi-lane road; two workers stand near the crane track; a background elevated viaduct with vine planting and a light-colored multi-story building are visible; a large tree occupies the left foreground; passenger vehicles pass intermittently on the road; green-and-white site hoarding runs along the bottom edge of frame; a rebar stack sits in the bottom-right corner.",
+      "time_range": [0, 8.0]
+    }
+  ],
+  "entities": [
+    {
+      "local_id": "crane-1",
+      "kind": "crane",
+      "canonical_label": "green crawler-mounted mobile crane",
+      "visible_attributes": "Bright green and black crawler-mounted mobile crane with a lattice boom; tracked undercarriage; boom extends diagonally from the machine body (lower-left) to a tip (upper-right) that reaches toward the road/viaduct area; cab visible at the base of the boom.",
+      "state": "Stationary on its crawler tracks in all 9 frames; boom held at a constant raised angle throughout; a hook/cable is visible at the boom tip with no load attached in any frame.",
+      "confidence": 0.95,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.27, 0.26, 0.68, 0.68]},
+        {"frame_id": 33, "t_s": 1.1, "bbox": [0.27, 0.26, 0.68, 0.68]},
+        {"frame_id": 62, "t_s": 2.0667, "bbox": [0.27, 0.26, 0.68, 0.68]},
+        {"frame_id": 91, "t_s": 3.0333, "bbox": [0.27, 0.26, 0.68, 0.68]},
+        {"frame_id": 120, "t_s": 4.0, "bbox": [0.27, 0.26, 0.68, 0.68]},
+        {"frame_id": 149, "t_s": 4.9667, "bbox": [0.27, 0.26, 0.68, 0.68]},
+        {"frame_id": 178, "t_s": 5.9333, "bbox": [0.27, 0.26, 0.68, 0.68]},
+        {"frame_id": 207, "t_s": 6.9, "bbox": [0.27, 0.26, 0.68, 0.68]},
+        {"frame_id": 236, "t_s": 7.8667, "bbox": [0.27, 0.26, 0.68, 0.68]}
+      ]
+    },
+    {
+      "local_id": "excavator-1",
+      "kind": "machinery",
+      "canonical_label": "teal tracked excavator",
+      "visible_attributes": "Teal/turquoise tracked excavator with an articulated arm and bucket; arm raised and angled toward the upper right; positioned beside the crane.",
+      "state": "Stationary on its crawler tracks; arm and bucket held in a visually constant raised position across all 9 frames.",
+      "confidence": 0.93,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.58, 0.40, 0.93, 0.72]},
+        {"frame_id": 33, "t_s": 1.1, "bbox": [0.58, 0.40, 0.93, 0.72]},
+        {"frame_id": 62, "t_s": 2.0667, "bbox": [0.58, 0.40, 0.93, 0.72]},
+        {"frame_id": 91, "t_s": 3.0333, "bbox": [0.58, 0.40, 0.93, 0.72]},
+        {"frame_id": 120, "t_s": 4.0, "bbox": [0.58, 0.40, 0.93, 0.72]},
+        {"frame_id": 149, "t_s": 4.9667, "bbox": [0.58, 0.40, 0.93, 0.72]},
+        {"frame_id": 178, "t_s": 5.9333, "bbox": [0.58, 0.40, 0.93, 0.72]},
+        {"frame_id": 207, "t_s": 6.9, "bbox": [0.58, 0.40, 0.93, 0.72]},
+        {"frame_id": 236, "t_s": 7.8667, "bbox": [0.58, 0.40, 0.93, 0.72]}
+      ]
+    },
+    {
+      "local_id": "worker-1",
+      "kind": "worker",
+      "canonical_label": "worker standing near crane track",
+      "visible_attributes": "Person wearing what appears to be high-visibility clothing and a light-colored hard hat, standing upright near the crane's left track, beside worker-2.",
+      "state": "Standing; upright posture; visible in all 9 frames with no clear change in position.",
+      "confidence": 0.75,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.283, 0.635, 0.313, 0.72]},
+        {"frame_id": 33, "t_s": 1.1, "bbox": [0.283, 0.635, 0.313, 0.72]},
+        {"frame_id": 62, "t_s": 2.0667, "bbox": [0.283, 0.635, 0.313, 0.72]},
+        {"frame_id": 91, "t_s": 3.0333, "bbox": [0.283, 0.635, 0.313, 0.72]},
+        {"frame_id": 120, "t_s": 4.0, "bbox": [0.283, 0.635, 0.313, 0.72]},
+        {"frame_id": 149, "t_s": 4.9667, "bbox": [0.283, 0.635, 0.313, 0.72]},
+        {"frame_id": 178, "t_s": 5.9333, "bbox": [0.283, 0.635, 0.313, 0.72]},
+        {"frame_id": 207, "t_s": 6.9, "bbox": [0.283, 0.635, 0.313, 0.72]},
+        {"frame_id": 236, "t_s": 7.8667, "bbox": [0.283, 0.635, 0.313, 0.72]}
+      ]
+    },
+    {
+      "local_id": "worker-2",
+      "kind": "worker",
+      "canonical_label": "worker standing near crane track",
+      "visible_attributes": "Person wearing what appears to be high-visibility clothing, standing upright near the crane's left track, beside worker-1.",
+      "state": "Standing; upright posture; visible in all 9 frames with no clear change in position.",
+      "confidence": 0.72,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.313, 0.635, 0.345, 0.72]},
+        {"frame_id": 33, "t_s": 1.1, "bbox": [0.313, 0.635, 0.345, 0.72]},
+        {"frame_id": 62, "t_s": 2.0667, "bbox": [0.313, 0.635, 0.345, 0.72]},
+        {"frame_id": 91, "t_s": 3.0333, "bbox": [0.313, 0.635, 0.345, 0.72]},
+        {"frame_id": 120, "t_s": 4.0, "bbox": [0.313, 0.635, 0.345, 0.72]},
+        {"frame_id": 149, "t_s": 4.9667, "bbox": [0.313, 0.635, 0.345, 0.72]},
+        {"frame_id": 178, "t_s": 5.9333, "bbox": [0.313, 0.635, 0.345, 0.72]},
+        {"frame_id": 207, "t_s": 6.9, "bbox": [0.313, 0.635, 0.345, 0.72]},
+        {"frame_id": 236, "t_s": 7.8667, "bbox": [0.313, 0.635, 0.345, 0.72]}
+      ]
+    },
+    {
+      "local_id": "worker-3",
+      "kind": "worker",
+      "canonical_label": "worker near rebar stack",
+      "visible_attributes": "Small distant figure, apparently in high-visibility clothing, near the reinforcement-bar stack at the bottom-right of the site.",
+      "state": "Standing/present near the rebar stack; only clearly distinguishable in the later frames of this window.",
+      "confidence": 0.45,
+      "regions": [
+        {"frame_id": 207, "t_s": 6.9, "bbox": [0.795, 0.87, 0.835, 0.955], "note": "small and distant; identification as a person is not fully certain"},
+        {"frame_id": 236, "t_s": 7.8667, "bbox": [0.805, 0.865, 0.845, 0.95], "note": "small and distant; identification as a person is not fully certain"}
+      ]
+    },
+    {
+      "local_id": "hook-1",
+      "kind": "rigging",
+      "canonical_label": "hook block / cable at crane boom tip",
+      "visible_attributes": "Small dark hook block and wire rope/cable hanging from the tip of the crane's boom.",
+      "state": "Hangs from the boom tip; no load attached in any of the 9 frames.",
+      "confidence": 0.4,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.605, 0.30, 0.64, 0.365], "note": "small, at limit of legibility"},
+        {"frame_id": 33, "t_s": 1.1, "bbox": [0.605, 0.30, 0.64, 0.365], "note": "small, at limit of legibility"},
+        {"frame_id": 62, "t_s": 2.0667, "bbox": [0.605, 0.30, 0.64, 0.365], "note": "small, at limit of legibility"},
+        {"frame_id": 91, "t_s": 3.0333, "bbox": [0.605, 0.30, 0.64, 0.365], "note": "small, at limit of legibility"},
+        {"frame_id": 120, "t_s": 4.0, "bbox": [0.605, 0.30, 0.64, 0.365], "note": "small, at limit of legibility"},
+        {"frame_id": 149, "t_s": 4.9667, "bbox": [0.605, 0.30, 0.64, 0.365], "note": "small, at limit of legibility"},
+        {"frame_id": 178, "t_s": 5.9333, "bbox": [0.605, 0.30, 0.64, 0.365], "note": "small, at limit of legibility"},
+        {"frame_id": 207, "t_s": 6.9, "bbox": [0.605, 0.30, 0.64, 0.365], "note": "small, at limit of legibility"},
+        {"frame_id": 236, "t_s": 7.8667, "bbox": [0.605, 0.30, 0.64, 0.365], "note": "small, at limit of legibility"}
+      ]
+    },
+    {
+      "local_id": "checkered-flag-1",
+      "kind": "rigging",
+      "canonical_label": "red-and-white checkered marker at boom tip",
+      "visible_attributes": "Small red-and-white checkered flag or board positioned at/near the very tip of the crane's boom.",
+      "state": "Fixed at the boom-tip position across all 9 frames; its exact attachment could not be fully confirmed (see notes).",
+      "confidence": 0.45,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.615, 0.265, 0.665, 0.335]},
+        {"frame_id": 33, "t_s": 1.1, "bbox": [0.615, 0.265, 0.665, 0.335]},
+        {"frame_id": 62, "t_s": 2.0667, "bbox": [0.615, 0.265, 0.665, 0.335]},
+        {"frame_id": 91, "t_s": 3.0333, "bbox": [0.615, 0.265, 0.665, 0.335]},
+        {"frame_id": 120, "t_s": 4.0, "bbox": [0.615, 0.265, 0.665, 0.335]},
+        {"frame_id": 149, "t_s": 4.9667, "bbox": [0.615, 0.265, 0.665, 0.335]},
+        {"frame_id": 178, "t_s": 5.9333, "bbox": [0.615, 0.265, 0.665, 0.335]},
+        {"frame_id": 207, "t_s": 6.9, "bbox": [0.615, 0.265, 0.665, 0.335]},
+        {"frame_id": 236, "t_s": 7.8667, "bbox": [0.615, 0.265, 0.665, 0.335]}
+      ]
+    },
+    {
+      "local_id": "load-1",
+      "kind": "load",
+      "canonical_label": "dark round object near excavator",
+      "visible_attributes": "Dark-colored round/cylindrical object resting at ground level directly in front of the excavator's tracks; exact identity (pipe segment, casing, drum, or pit) is unclear at this resolution.",
+      "state": "grounded",
+      "confidence": 0.4,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.67, 0.62, 0.80, 0.75], "note": "identity uncertain"},
+        {"frame_id": 33, "t_s": 1.1, "bbox": [0.67, 0.62, 0.80, 0.75], "note": "identity uncertain"},
+        {"frame_id": 62, "t_s": 2.0667, "bbox": [0.67, 0.62, 0.80, 0.75], "note": "identity uncertain"},
+        {"frame_id": 91, "t_s": 3.0333, "bbox": [0.67, 0.62, 0.80, 0.75], "note": "identity uncertain"},
+        {"frame_id": 120, "t_s": 4.0, "bbox": [0.67, 0.62, 0.80, 0.75], "note": "identity uncertain"},
+        {"frame_id": 149, "t_s": 4.9667, "bbox": [0.67, 0.62, 0.80, 0.75], "note": "identity uncertain"},
+        {"frame_id": 178, "t_s": 5.9333, "bbox": [0.67, 0.62, 0.80, 0.75], "note": "identity uncertain"},
+        {"frame_id": 207, "t_s": 6.9, "bbox": [0.67, 0.62, 0.80, 0.75], "note": "identity uncertain"},
+        {"frame_id": 236, "t_s": 7.8667, "bbox": [0.67, 0.62, 0.80, 0.75], "note": "identity uncertain"}
+      ]
+    },
+    {
+      "local_id": "post-1",
+      "kind": "structure",
+      "canonical_label": "vertical post near excavator",
+      "visible_attributes": "Tall, narrow, pale/beige-colored vertical post or casing standing upright near the excavator and the road edge.",
+      "state": "Fixed upright position throughout all 9 frames.",
+      "confidence": 0.4,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.795, 0.44, 0.835, 0.72], "note": "identity uncertain (post/casing vs. lamppost)"},
+        {"frame_id": 33, "t_s": 1.1, "bbox": [0.795, 0.44, 0.835, 0.72]},
+        {"frame_id": 62, "t_s": 2.0667, "bbox": [0.795, 0.44, 0.835, 0.72]},
+        {"frame_id": 91, "t_s": 3.0333, "bbox": [0.795, 0.44, 0.835, 0.72]},
+        {"frame_id": 120, "t_s": 4.0, "bbox": [0.795, 0.44, 0.835, 0.72]},
+        {"frame_id": 149, "t_s": 4.9667, "bbox": [0.795, 0.44, 0.835, 0.72]},
+        {"frame_id": 178, "t_s": 5.9333, "bbox": [0.795, 0.44, 0.835, 0.72]},
+        {"frame_id": 207, "t_s": 6.9, "bbox": [0.795, 0.44, 0.835, 0.72]},
+        {"frame_id": 236, "t_s": 7.8667, "bbox": [0.795, 0.44, 0.835, 0.72]}
+      ]
+    },
+    {
+      "local_id": "drum-1",
+      "kind": "material",
+      "canonical_label": "orange-and-white drum/barrel",
+      "visible_attributes": "Small orange-and-white striped cylindrical barrel/drum resting on the ground between the crane and excavator.",
+      "state": "Resting on the ground; stationary throughout.",
+      "confidence": 0.55,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.495, 0.59, 0.56, 0.68]},
+        {"frame_id": 33, "t_s": 1.1, "bbox": [0.495, 0.59, 0.56, 0.68]},
+        {"frame_id": 62, "t_s": 2.0667, "bbox": [0.495, 0.59, 0.56, 0.68]},
+        {"frame_id": 91, "t_s": 3.0333, "bbox": [0.495, 0.59, 0.56, 0.68]},
+        {"frame_id": 120, "t_s": 4.0, "bbox": [0.495, 0.59, 0.56, 0.68]},
+        {"frame_id": 149, "t_s": 4.9667, "bbox": [0.495, 0.59, 0.56, 0.68]},
+        {"frame_id": 178, "t_s": 5.9333, "bbox": [0.495, 0.59, 0.56, 0.68]},
+        {"frame_id": 207, "t_s": 6.9, "bbox": [0.495, 0.59, 0.56, 0.68]},
+        {"frame_id": 236, "t_s": 7.8667, "bbox": [0.495, 0.59, 0.56, 0.68]}
+      ]
+    },
+    {
+      "local_id": "barrier-1",
+      "kind": "structure",
+      "canonical_label": "orange-and-white striped temporary barrier",
+      "visible_attributes": "Low orange-and-white striped temporary barrier/barricade sections along the boundary between the road and the construction site, near the crane's base.",
+      "state": "Resting on the ground; stationary throughout.",
+      "confidence": 0.55,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.30, 0.56, 0.62, 0.66]},
+        {"frame_id": 33, "t_s": 1.1, "bbox": [0.30, 0.56, 0.62, 0.66]},
+        {"frame_id": 62, "t_s": 2.0667, "bbox": [0.30, 0.56, 0.62, 0.66]},
+        {"frame_id": 91, "t_s": 3.0333, "bbox": [0.30, 0.56, 0.62, 0.66]},
+        {"frame_id": 120, "t_s": 4.0, "bbox": [0.30, 0.56, 0.62, 0.66]},
+        {"frame_id": 149, "t_s": 4.9667, "bbox": [0.30, 0.56, 0.62, 0.66]},
+        {"frame_id": 178, "t_s": 5.9333, "bbox": [0.30, 0.56, 0.62, 0.66]},
+        {"frame_id": 207, "t_s": 6.9, "bbox": [0.30, 0.56, 0.62, 0.66]},
+        {"frame_id": 236, "t_s": 7.8667, "bbox": [0.30, 0.56, 0.62, 0.66]}
+      ]
+    },
+    {
+      "local_id": "rebar-1",
+      "kind": "material",
+      "canonical_label": "reinforcement bar (rebar) stack",
+      "visible_attributes": "Grid/stack of rust-orange colored reinforcement bars resting on the ground in the bottom-right corner of the site.",
+      "state": "Stacked on the ground; stationary throughout.",
+      "confidence": 0.6,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.85, 0.80, 1.0, 0.94]},
+        {"frame_id": 33, "t_s": 1.1, "bbox": [0.85, 0.80, 1.0, 0.94]},
+        {"frame_id": 62, "t_s": 2.0667, "bbox": [0.85, 0.80, 1.0, 0.94]},
+        {"frame_id": 91, "t_s": 3.0333, "bbox": [0.85, 0.80, 1.0, 0.94]},
+        {"frame_id": 120, "t_s": 4.0, "bbox": [0.85, 0.80, 1.0, 0.94]},
+        {"frame_id": 149, "t_s": 4.9667, "bbox": [0.85, 0.80, 1.0, 0.94]},
+        {"frame_id": 178, "t_s": 5.9333, "bbox": [0.85, 0.80, 1.0, 0.94]},
+        {"frame_id": 207, "t_s": 6.9, "bbox": [0.85, 0.80, 1.0, 0.94]},
+        {"frame_id": 236, "t_s": 7.8667, "bbox": [0.85, 0.80, 1.0, 0.94]}
+      ]
+    },
+    {
+      "local_id": "hoarding-1",
+      "kind": "structure",
+      "canonical_label": "green-and-white perimeter hoarding",
+      "visible_attributes": "Green-and-white corrugated hoarding/fence panels running along the bottom edge of every frame, separating the camera's rooftop vantage from the ground-level area below.",
+      "state": "Fixed vertical panels; stationary throughout.",
+      "confidence": 0.65,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.0, 0.86, 1.0, 1.0]},
+        {"frame_id": 33, "t_s": 1.1, "bbox": [0.0, 0.86, 1.0, 1.0]},
+        {"frame_id": 62, "t_s": 2.0667, "bbox": [0.0, 0.86, 1.0, 1.0]},
+        {"frame_id": 91, "t_s": 3.0333, "bbox": [0.0, 0.86, 1.0, 1.0]},
+        {"frame_id": 120, "t_s": 4.0, "bbox": [0.0, 0.86, 1.0, 1.0]},
+        {"frame_id": 149, "t_s": 4.9667, "bbox": [0.0, 0.86, 1.0, 1.0]},
+        {"frame_id": 178, "t_s": 5.9333, "bbox": [0.0, 0.86, 1.0, 1.0]},
+        {"frame_id": 207, "t_s": 6.9, "bbox": [0.0, 0.86, 1.0, 1.0]},
+        {"frame_id": 236, "t_s": 7.8667, "bbox": [0.0, 0.86, 1.0, 1.0]}
+      ]
+    },
+    {
+      "local_id": "tree-1",
+      "kind": "other",
+      "canonical_label": "large tree, left foreground",
+      "visible_attributes": "Large tree with dense green foliage and a visible trunk, positioned in the left-center foreground; branches partially occlude the view of the crane and background across all frames.",
+      "state": "Rooted in place; no significant change across frames beyond normal foliage appearance.",
+      "confidence": 0.9,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.0, 0.0, 0.34, 0.90]},
+        {"frame_id": 33, "t_s": 1.1, "bbox": [0.0, 0.0, 0.34, 0.90]},
+        {"frame_id": 62, "t_s": 2.0667, "bbox": [0.0, 0.0, 0.34, 0.90]},
+        {"frame_id": 91, "t_s": 3.0333, "bbox": [0.0, 0.0, 0.34, 0.90]},
+        {"frame_id": 120, "t_s": 4.0, "bbox": [0.0, 0.0, 0.34, 0.90]},
+        {"frame_id": 149, "t_s": 4.9667, "bbox": [0.0, 0.0, 0.34, 0.90]},
+        {"frame_id": 178, "t_s": 5.9333, "bbox": [0.0, 0.0, 0.34, 0.90]},
+        {"frame_id": 207, "t_s": 6.9, "bbox": [0.0, 0.0, 0.34, 0.90]},
+        {"frame_id": 236, "t_s": 7.8667, "bbox": [0.0, 0.0, 0.34, 0.90]}
+      ]
+    },
+    {
+      "local_id": "road-1",
+      "kind": "structure",
+      "canonical_label": "multi-lane paved road",
+      "visible_attributes": "Paved multi-lane road with white lane markings running horizontally across the middle of the frame, with intermittent vehicle traffic.",
+      "state": "Static paved surface; vehicles pass over it intermittently.",
+      "confidence": 0.85,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.0, 0.20, 1.0, 0.42]},
+        {"frame_id": 33, "t_s": 1.1, "bbox": [0.0, 0.20, 1.0, 0.42]},
+        {"frame_id": 62, "t_s": 2.0667, "bbox": [0.0, 0.20, 1.0, 0.42]},
+        {"frame_id": 91, "t_s": 3.0333, "bbox": [0.0, 0.20, 1.0, 0.42]},
+        {"frame_id": 120, "t_s": 4.0, "bbox": [0.0, 0.20, 1.0, 0.42]},
+        {"frame_id": 149, "t_s": 4.9667, "bbox": [0.0, 0.20, 1.0, 0.42]},
+        {"frame_id": 178, "t_s": 5.9333, "bbox": [0.0, 0.20, 1.0, 0.42]},
+        {"frame_id": 207, "t_s": 6.9, "bbox": [0.0, 0.20, 1.0, 0.42]},
+        {"frame_id": 236, "t_s": 7.8667, "bbox": [0.0, 0.20, 1.0, 0.42]}
+      ]
+    },
+    {
+      "local_id": "viaduct-1",
+      "kind": "structure",
+      "canonical_label": "elevated viaduct/overpass",
+      "visible_attributes": "Elevated concrete viaduct/overpass structure spanning the background, with green trailing vine planting along its edge and a visible support pier.",
+      "state": "Fixed background structure, unchanged across all 9 frames.",
+      "confidence": 0.85,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.12, 0.03, 1.0, 0.28]},
+        {"frame_id": 33, "t_s": 1.1, "bbox": [0.12, 0.03, 1.0, 0.28]},
+        {"frame_id": 62, "t_s": 2.0667, "bbox": [0.12, 0.03, 1.0, 0.28]},
+        {"frame_id": 91, "t_s": 3.0333, "bbox": [0.12, 0.03, 1.0, 0.28]},
+        {"frame_id": 120, "t_s": 4.0, "bbox": [0.12, 0.03, 1.0, 0.28]},
+        {"frame_id": 149, "t_s": 4.9667, "bbox": [0.12, 0.03, 1.0, 0.28]},
+        {"frame_id": 178, "t_s": 5.9333, "bbox": [0.12, 0.03, 1.0, 0.28]},
+        {"frame_id": 207, "t_s": 6.9, "bbox": [0.12, 0.03, 1.0, 0.28]},
+        {"frame_id": 236, "t_s": 7.8667, "bbox": [0.12, 0.03, 1.0, 0.28]}
+      ]
+    },
+    {
+      "local_id": "building-1",
+      "kind": "structure",
+      "canonical_label": "background multi-story building",
+      "visible_attributes": "Light gray/white multi-story building with balconies and some green plants, visible in the upper-left background, partially cropped by the top of the frame.",
+      "state": "Fixed background structure, unchanged across all 9 frames.",
+      "confidence": 0.75,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.0, 0.0, 0.36, 0.22]},
+        {"frame_id": 33, "t_s": 1.1, "bbox": [0.0, 0.0, 0.36, 0.22]},
+        {"frame_id": 62, "t_s": 2.0667, "bbox": [0.0, 0.0, 0.36, 0.22]},
+        {"frame_id": 91, "t_s": 3.0333, "bbox": [0.0, 0.0, 0.36, 0.22]},
+        {"frame_id": 120, "t_s": 4.0, "bbox": [0.0, 0.0, 0.36, 0.22]},
+        {"frame_id": 149, "t_s": 4.9667, "bbox": [0.0, 0.0, 0.36, 0.22]},
+        {"frame_id": 178, "t_s": 5.9333, "bbox": [0.0, 0.0, 0.36, 0.22]},
+        {"frame_id": 207, "t_s": 6.9, "bbox": [0.0, 0.0, 0.36, 0.22]},
+        {"frame_id": 236, "t_s": 7.8667, "bbox": [0.0, 0.0, 0.36, 0.22]}
+      ]
+    },
+    {
+      "local_id": "road-sign-1",
+      "kind": "structure",
+      "canonical_label": "green road sign, right edge",
+      "visible_attributes": "Large green road sign with white text (illegible at this resolution), partially visible and cropped at the right edge of the frame.",
+      "state": "Fixed in place at the frame edge, unchanged across all 9 frames.",
+      "confidence": 0.6,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.85, 0.40, 1.0, 0.63]},
+        {"frame_id": 33, "t_s": 1.1, "bbox": [0.85, 0.40, 1.0, 0.63]},
+        {"frame_id": 62, "t_s": 2.0667, "bbox": [0.85, 0.40, 1.0, 0.63]},
+        {"frame_id": 91, "t_s": 3.0333, "bbox": [0.85, 0.40, 1.0, 0.63]},
+        {"frame_id": 120, "t_s": 4.0, "bbox": [0.85, 0.40, 1.0, 0.63]},
+        {"frame_id": 149, "t_s": 4.9667, "bbox": [0.85, 0.40, 1.0, 0.63]},
+        {"frame_id": 178, "t_s": 5.9333, "bbox": [0.85, 0.40, 1.0, 0.63]},
+        {"frame_id": 207, "t_s": 6.9, "bbox": [0.85, 0.40, 1.0, 0.63]},
+        {"frame_id": 236, "t_s": 7.8667, "bbox": [0.85, 0.40, 1.0, 0.63]}
+      ]
+    },
+    {
+      "local_id": "hanging-marker-1",
+      "kind": "other",
+      "canonical_label": "small round marker(s) on overhead wire",
+      "visible_attributes": "One or more small round reddish objects appearing to hang from an overhead wire/cable above the road, left of the crane; purpose and exact identity unclear.",
+      "state": "Appears suspended from a wire/cable; position essentially unchanged across frames.",
+      "confidence": 0.35,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.255, 0.27, 0.29, 0.335], "note": "small and ambiguous"},
+        {"frame_id": 33, "t_s": 1.1, "bbox": [0.255, 0.27, 0.29, 0.335], "note": "small and ambiguous"},
+        {"frame_id": 62, "t_s": 2.0667, "bbox": [0.255, 0.27, 0.29, 0.335], "note": "small and ambiguous"},
+        {"frame_id": 91, "t_s": 3.0333, "bbox": [0.255, 0.27, 0.29, 0.335], "note": "small and ambiguous"},
+        {"frame_id": 120, "t_s": 4.0, "bbox": [0.255, 0.27, 0.29, 0.335], "note": "small and ambiguous"}
+      ]
+    },
+    {
+      "local_id": "overlay-1",
+      "kind": "other",
+      "canonical_label": "on-screen CCTV text overlay",
+      "visible_attributes": "On-screen CCTV text overlay: a camera label reading approximately 'CAM 15 - BLK 361 ROOFTOP' at the top-left and a date/time readout (approximately '09-12-2025 FRI 17:56:3X') at the top-right of every frame.",
+      "state": "Present continuously in every frame; the seconds digit of the timestamp appears to change frame to frame but exact digits are not fully legible.",
+      "confidence": 0.8,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.0, 0.0, 1.0, 0.065], "note": "text small; exact digits not fully legible"},
+        {"frame_id": 33, "t_s": 1.1, "bbox": [0.0, 0.0, 1.0, 0.065], "note": "text small; exact digits not fully legible"},
+        {"frame_id": 62, "t_s": 2.0667, "bbox": [0.0, 0.0, 1.0, 0.065], "note": "text small; exact digits not fully legible"},
+        {"frame_id": 91, "t_s": 3.0333, "bbox": [0.0, 0.0, 1.0, 0.065], "note": "text small; exact digits not fully legible"},
+        {"frame_id": 120, "t_s": 4.0, "bbox": [0.0, 0.0, 1.0, 0.065], "note": "text small; exact digits not fully legible"},
+        {"frame_id": 149, "t_s": 4.9667, "bbox": [0.0, 0.0, 1.0, 0.065], "note": "text small; exact digits not fully legible"},
+        {"frame_id": 178, "t_s": 5.9333, "bbox": [0.0, 0.0, 1.0, 0.065], "note": "text small; exact digits not fully legible"},
+        {"frame_id": 207, "t_s": 6.9, "bbox": [0.0, 0.0, 1.0, 0.065], "note": "text small; exact digits not fully legible"},
+        {"frame_id": 236, "t_s": 7.8667, "bbox": [0.0, 0.0, 1.0, 0.065], "note": "text small; exact digits not fully legible"}
+      ]
+    },
+    {
+      "local_id": "vehicle-1",
+      "kind": "vehicle",
+      "canonical_label": "dark-colored car",
+      "visible_attributes": "Dark-colored car/pickup traveling on the road near the base of the background building.",
+      "state": "Moving along the road; identity/continuity across frames is uncertain given distance and motion.",
+      "confidence": 0.5,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.03, 0.245, 0.10, 0.31]},
+        {"frame_id": 33, "t_s": 1.1, "bbox": [0.02, 0.245, 0.09, 0.31]},
+        {"frame_id": 120, "t_s": 4.0, "bbox": [0.10, 0.26, 0.18, 0.33], "note": "possibly a different vehicle than the frame 4/33 sighting"}
+      ]
+    },
+    {
+      "local_id": "vehicle-2",
+      "kind": "vehicle",
+      "canonical_label": "white/silver car",
+      "visible_attributes": "White or silver car traveling on the road near the crane's boom base.",
+      "state": "Moving along the road; identity/continuity across frames is uncertain given distance and motion.",
+      "confidence": 0.5,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.29, 0.27, 0.38, 0.34]},
+        {"frame_id": 33, "t_s": 1.1, "bbox": [0.40, 0.26, 0.49, 0.33]},
+        {"frame_id": 178, "t_s": 5.9333, "bbox": [0.42, 0.26, 0.52, 0.33], "note": "possibly a different vehicle than the frame 4/33 sighting"}
+      ]
+    },
+    {
+      "local_id": "vehicle-3",
+      "kind": "vehicle",
+      "canonical_label": "white van/truck",
+      "visible_attributes": "White van or box truck traveling on the road, visible toward the right side of the frame.",
+      "state": "Moving along the road; identity/continuity across frames is uncertain given distance and motion.",
+      "confidence": 0.5,
+      "regions": [
+        {"frame_id": 91, "t_s": 3.0333, "bbox": [0.62, 0.26, 0.74, 0.34]},
+        {"frame_id": 120, "t_s": 4.0, "bbox": [0.87, 0.25, 0.98, 0.32]}
+      ]
+    },
+    {
+      "local_id": "vehicle-4",
+      "kind": "vehicle",
+      "canonical_label": "car, right side of road",
+      "visible_attributes": "Car traveling on the road toward the right side of the frame.",
+      "state": "Moving along the road; identity/continuity across frames is uncertain given distance and motion.",
+      "confidence": 0.45,
+      "regions": [
+        {"frame_id": 207, "t_s": 6.9, "bbox": [0.75, 0.29, 0.85, 0.37]},
+        {"frame_id": 236, "t_s": 7.8667, "bbox": [0.73, 0.28, 0.83, 0.36]}
+      ]
+    }
+  ],
+  "spatial_relations": [
+    {"subject": "crane-1", "object": "excavator-1", "relation": "beside", "frame_id": 4, "confidence": 0.75},
+    {"subject": "worker-1", "object": "crane-1", "relation": "adjacent", "frame_id": 4, "confidence": 0.7},
+    {"subject": "worker-2", "object": "crane-1", "relation": "adjacent", "frame_id": 4, "confidence": 0.7},
+    {"subject": "worker-1", "object": "worker-2", "relation": "beside", "frame_id": 4, "confidence": 0.75},
+    {"subject": "load-1", "object": "excavator-1", "relation": "adjacent", "frame_id": 4, "note": "dark round object sits at ground level near/in front of the excavator's tracks", "confidence": 0.6},
+    {"subject": "post-1", "object": "excavator-1", "relation": "beside", "frame_id": 4, "confidence": 0.5},
+    {"subject": "drum-1", "object": "crane-1", "relation": "beside", "frame_id": 4, "confidence": 0.5},
+    {"subject": "drum-1", "object": "excavator-1", "relation": "beside", "frame_id": 4, "confidence": 0.5},
+    {"subject": "barrier-1", "object": "crane-1", "relation": "adjacent", "frame_id": 4, "confidence": 0.5},
+    {"subject": "checkered-flag-1", "object": "crane-1", "relation": "attached_to", "frame_id": 4, "note": "positioned at the boom tip; exact attachment not fully confirmable at this resolution", "confidence": 0.5},
+    {"subject": "hook-1", "object": "crane-1", "relation": "attached_to", "frame_id": 4, "note": "cable/hook hangs from the boom tip", "confidence": 0.55},
+    {"subject": "tree-1", "object": "crane-1", "relation": "over", "frame_id": 4, "note": "tree branches overhang part of the crane body", "confidence": 0.5},
+    {"subject": "viaduct-1", "object": "road-1", "relation": "over", "frame_id": 4, "confidence": 0.7},
+    {"subject": "road-sign-1", "object": "excavator-1", "relation": "beside", "frame_id": 4, "confidence": 0.5},
+    {"subject": "rebar-1", "object": "excavator-1", "relation": "beside", "frame_id": 4, "confidence": 0.5},
+    {"subject": "hoarding-1", "object": "crane-1", "relation": "adjacent", "frame_id": 4, "confidence": 0.5},
+    {"subject": "worker-3", "object": "rebar-1", "relation": "beside", "frame_id": 207, "confidence": 0.45},
+    {"subject": "hanging-marker-1", "object": "road-1", "relation": "over", "frame_id": 4, "note": "small round objects hang above the road on a wire", "confidence": 0.4},
+    {"subject": "building-1", "object": "viaduct-1", "relation": "beside", "frame_id": 4, "confidence": 0.5}
+  ],
+  "events": [
+    {
+      "local_id": "event-1",
+      "label": "passing road traffic",
+      "summary": "Vehicles travel along the multi-lane road in the background throughout the window, passing near the crane boom and beneath/near the viaduct.",
+      "participants": [
+        {"entity": "vehicle-1", "role": "agent"},
+        {"entity": "vehicle-2", "role": "agent"},
+        {"entity": "vehicle-3", "role": "agent"},
+        {"entity": "vehicle-4", "role": "agent"}
+      ],
+      "time_range": [0, 8.0]
+    },
+    {
+      "local_id": "event-2",
+      "label": "figure near rebar stack",
+      "summary": "A figure (worker-3) is visible near the reinforcement-bar stack at the bottom-right of the site in the later part of the window; not clearly distinguishable earlier.",
+      "participants": [
+        {"entity": "worker-3", "role": "agent"}
+      ],
+      "time_range": [6.9, 7.8667]
+    }
+  ],
+  "confidence": 0.62,
+  "notes": "This window shows a single, largely static composition from a fixed elevated rooftop CCTV camera (on-screen label reads approximately 'CAM 15 - BLK 361 ROOFTOP'). The crawler crane and excavator do not visibly move or change boom/arm angle across the 8 seconds, and no suspended load is visible on the crane hook at any point; the boom tip shows only a small hook/cable and a red-and-white checkered flag-like marker, whose exact attachment (crane boom tip vs. a coincidentally aligned fixed object) could not be fully confirmed from a static camera with a static boom. The dark round object in front of the excavator (load-1) could not be confidently identified (possibly a pipe segment, casing, drum, or pit) and is reported with lowered confidence. The tall pale vertical post near the excavator (post-1) is similarly unconfirmed (possibly a pile casing or lamppost). Small reddish round shapes apparently hanging from a wire above the road (hanging-marker-1) are ambiguous in purpose and identity and become harder to distinguish in later frames, so they are only boxed through frame 120. A possible third worker near the rebar stack (worker-3) is only clearly distinguishable in the later frames (t=6.9-7.87s) at very small scale; it may simply have been present but unresolvable earlier due to distance/resolution rather than truly absent. Passing road vehicles are small, distant, and in motion; exact vehicle identity/continuity across frames is uncertain, so each notable sighting is grouped heuristically rather than assumed to be the same physical car reappearing. On-screen timestamp digits are small and not fully legible; the exact seconds value is uncertain. Foliage from the large foreground tree partially occludes the crane body and the two workers standing near it in all frames. Overall image resolution and the downward oblique viewing angle limit fine detail on small/distant objects, which is reflected in the confidence values above."
+}

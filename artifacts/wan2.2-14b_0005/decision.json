@@ -1,0 +1,1680 @@
+{
+  "video_id": "wan2.2-14b_0005",
+  "scenes": [
+    {
+      "local_id": "scene-1",
+      "label": "Workers walking through a nighttime precast-concrete storage yard",
+      "visible_cues": "Two hi-vis-vested, hard-hatted workers walk across an open paved lot; a tall stack of pale, scalloped-profile precast concrete units lines the left side of the frame; a teal/blue-green fence-and-tarp barrier runs across the mid-ground; two parked white-cab trucks and a distant worker are visible in the background; a traffic cone sits near the fence and a red light glows at bottom-right. No suspended object is visible yet.",
+      "time_range": [
+        0.125,
+        2.5625
+      ]
+    },
+    {
+      "local_id": "scene-2",
+      "label": "A dark suspended load descends toward the fence line while the workers stand nearby",
+      "visible_cues": "A large, dark, curved/elongated object swings into frame from the upper-left, hanging in the air with no ground contact. From about mid-window a thin cable is visible running from the top edge of the frame down to the object. The object descends and drifts toward a lower, more central position above the fence line. The two foreground workers stop walking and stand together near the fence for the remainder of the window. Additional small figures become visible near the background trucks.",
+      "time_range": [
+        2.5625,
+        9.9375
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "local_id": "worker-1",
+      "kind": "worker",
+      "canonical_label": "worker in light-colored hard hat",
+      "visible_attributes": "light/white hard hat, yellow-green hi-vis vest over dark long-sleeve top, dark trousers, dark footwear; walks slightly ahead/left of worker-2",
+      "state": "walking (frames at t=0.125-5.0s), then stopped and standing near the fence (t=6.25-9.9375s)",
+      "first_s": 0.125,
+      "last_s": 9.9375,
+      "scenes": [
+        "scene-1",
+        "scene-2"
+      ],
+      "confidence": 0.9,
+      "regions": [
+        {
+          "frame_id": 2,
+          "t_s": 0.125,
+          "bbox": [
+            0.55,
+            0.66,
+            0.63,
+            0.98
+          ]
+        },
+        {
+          "frame_id": 22,
+          "t_s": 1.375,
+          "bbox": [
+            0.52,
+            0.64,
+            0.59,
+            0.96
+          ]
+        },
+        {
+          "frame_id": 41,
+          "t_s": 2.5625,
+          "bbox": [
+            0.46,
+            0.64,
+            0.53,
+            0.96
+          ]
+        },
+        {
+          "frame_id": 61,
+          "t_s": 3.8125,
+          "bbox": [
+            0.41,
+            0.64,
+            0.48,
+            0.96
+          ]
+        },
+        {
+          "frame_id": 80,
+          "t_s": 5.0,
+          "bbox": [
+            0.37,
+            0.65,
+            0.44,
+            0.97
+          ]
+        },
+        {
+          "frame_id": 100,
+          "t_s": 6.25,
+          "bbox": [
+            0.34,
+            0.66,
+            0.41,
+            0.98
+          ]
+        },
+        {
+          "frame_id": 120,
+          "t_s": 7.5,
+          "bbox": [
+            0.32,
+            0.66,
+            0.39,
+            0.98
+          ]
+        },
+        {
+          "frame_id": 139,
+          "t_s": 8.6875,
+          "bbox": [
+            0.3,
+            0.66,
+            0.37,
+            0.98
+          ]
+        },
+        {
+          "frame_id": 159,
+          "t_s": 9.9375,
+          "bbox": [
+            0.29,
+            0.66,
+            0.36,
+            0.98
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "worker-2",
+      "kind": "worker",
+      "canonical_label": "worker in orange hard hat",
+      "visible_attributes": "orange hard hat, yellow-green hi-vis vest over dark long-sleeve top, dark trousers, dark footwear; walks slightly behind/right of worker-1",
+      "state": "walking (t=0.125-5.0s), then stopped and standing near the fence beside worker-1 (t=6.25-9.9375s)",
+      "first_s": 0.125,
+      "last_s": 9.9375,
+      "scenes": [
+        "scene-1",
+        "scene-2"
+      ],
+      "confidence": 0.9,
+      "regions": [
+        {
+          "frame_id": 2,
+          "t_s": 0.125,
+          "bbox": [
+            0.64,
+            0.64,
+            0.72,
+            0.96
+          ]
+        },
+        {
+          "frame_id": 22,
+          "t_s": 1.375,
+          "bbox": [
+            0.6,
+            0.63,
+            0.68,
+            0.96
+          ]
+        },
+        {
+          "frame_id": 41,
+          "t_s": 2.5625,
+          "bbox": [
+            0.55,
+            0.63,
+            0.63,
+            0.96
+          ]
+        },
+        {
+          "frame_id": 61,
+          "t_s": 3.8125,
+          "bbox": [
+            0.5,
+            0.63,
+            0.58,
+            0.96
+          ]
+        },
+        {
+          "frame_id": 80,
+          "t_s": 5.0,
+          "bbox": [
+            0.46,
+            0.64,
+            0.54,
+            0.96
+          ]
+        },
+        {
+          "frame_id": 100,
+          "t_s": 6.25,
+          "bbox": [
+            0.43,
+            0.65,
+            0.5,
+            0.97
+          ]
+        },
+        {
+          "frame_id": 120,
+          "t_s": 7.5,
+          "bbox": [
+            0.4,
+            0.65,
+            0.48,
+            0.97
+          ]
+        },
+        {
+          "frame_id": 139,
+          "t_s": 8.6875,
+          "bbox": [
+            0.38,
+            0.65,
+            0.45,
+            0.97
+          ]
+        },
+        {
+          "frame_id": 159,
+          "t_s": 9.9375,
+          "bbox": [
+            0.37,
+            0.65,
+            0.44,
+            0.97
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "worker-3",
+      "kind": "worker",
+      "canonical_label": "distant worker near right background truck",
+      "visible_attributes": "small, distant figure standing near vehicle-2; a reflective/vest-like garment is discernible but color and other attire details are not resolvable at this distance",
+      "state": "standing, largely stationary, near the right truck throughout",
+      "first_s": 0.125,
+      "last_s": 9.9375,
+      "scenes": [
+        "scene-1",
+        "scene-2"
+      ],
+      "confidence": 0.5,
+      "regions": [
+        {
+          "frame_id": 2,
+          "t_s": 0.125,
+          "bbox": [
+            0.85,
+            0.18,
+            0.895,
+            0.29
+          ]
+        },
+        {
+          "frame_id": 22,
+          "t_s": 1.375,
+          "bbox": [
+            0.85,
+            0.18,
+            0.895,
+            0.29
+          ]
+        },
+        {
+          "frame_id": 41,
+          "t_s": 2.5625,
+          "bbox": [
+            0.85,
+            0.18,
+            0.895,
+            0.29
+          ]
+        },
+        {
+          "frame_id": 61,
+          "t_s": 3.8125,
+          "bbox": [
+            0.85,
+            0.18,
+            0.895,
+            0.29
+          ]
+        },
+        {
+          "frame_id": 80,
+          "t_s": 5.0,
+          "bbox": [
+            0.85,
+            0.18,
+            0.895,
+            0.29
+          ]
+        },
+        {
+          "frame_id": 100,
+          "t_s": 6.25,
+          "bbox": [
+            0.845,
+            0.185,
+            0.888,
+            0.29
+          ]
+        },
+        {
+          "frame_id": 120,
+          "t_s": 7.5,
+          "bbox": [
+            0.85,
+            0.125,
+            0.888,
+            0.28
+          ],
+          "note": "appears higher/smaller in frame; may reflect imprecise manual localization of a very small figure rather than true motion"
+        },
+        {
+          "frame_id": 139,
+          "t_s": 8.6875,
+          "bbox": [
+            0.85,
+            0.125,
+            0.888,
+            0.28
+          ]
+        },
+        {
+          "frame_id": 159,
+          "t_s": 9.9375,
+          "bbox": [
+            0.85,
+            0.125,
+            0.888,
+            0.28
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "worker-4",
+      "kind": "worker",
+      "canonical_label": "distant worker near left background truck",
+      "visible_attributes": "small, distant figure appearing near the front of vehicle-1; attire details not resolvable",
+      "state": "standing near the left truck; only becomes visible/distinguishable from about t=6.25s onward",
+      "first_s": 6.25,
+      "last_s": 9.9375,
+      "scenes": [
+        "scene-2"
+      ],
+      "confidence": 0.4,
+      "regions": [
+        {
+          "frame_id": 100,
+          "t_s": 6.25,
+          "bbox": [
+            0.598,
+            0.18,
+            0.633,
+            0.283
+          ],
+          "note": "first frame this figure is distinctly resolvable"
+        },
+        {
+          "frame_id": 120,
+          "t_s": 7.5,
+          "bbox": [
+            0.516,
+            0.153,
+            0.55,
+            0.278
+          ]
+        },
+        {
+          "frame_id": 139,
+          "t_s": 8.6875,
+          "bbox": [
+            0.516,
+            0.139,
+            0.55,
+            0.278
+          ]
+        },
+        {
+          "frame_id": 159,
+          "t_s": 9.9375,
+          "bbox": [
+            0.516,
+            0.139,
+            0.55,
+            0.278
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "worker-5",
+      "kind": "worker",
+      "canonical_label": "additional distant worker between the two background trucks",
+      "visible_attributes": "small, distant figure; attire details not resolvable; position is between vehicle-1 and vehicle-2",
+      "state": "standing; only becomes distinguishable from worker-3/worker-4 from about t=8.7s onward",
+      "first_s": 8.6875,
+      "last_s": 9.9375,
+      "scenes": [
+        "scene-2"
+      ],
+      "confidence": 0.35,
+      "regions": [
+        {
+          "frame_id": 139,
+          "t_s": 8.6875,
+          "bbox": [
+            0.734,
+            0.125,
+            0.781,
+            0.278
+          ],
+          "note": "count of distinct background figures near the trucks is uncertain given similarity and distance to worker-3"
+        },
+        {
+          "frame_id": 159,
+          "t_s": 9.9375,
+          "bbox": [
+            0.734,
+            0.125,
+            0.781,
+            0.278
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "load-1",
+      "kind": "load",
+      "canonical_label": "dark suspended object",
+      "visible_attributes": "large, dark gray/black, elongated and curved (boat-hull-like) shape with a lighter horizontal band/section across its middle; exact material and identity not clearly resolvable (possibly a large precast element, a covered/wrapped object, or a lifting/spreader beam)",
+      "state": "suspended",
+      "first_s": 2.5625,
+      "last_s": 9.9375,
+      "scenes": [
+        "scene-1",
+        "scene-2"
+      ],
+      "confidence": 0.62,
+      "regions": [
+        {
+          "frame_id": 41,
+          "t_s": 2.5625,
+          "bbox": [
+            0.0,
+            0.17,
+            0.34,
+            0.42
+          ],
+          "note": "first frame visible; enters at the upper-left, partially cropped by the left frame edge"
+        },
+        {
+          "frame_id": 61,
+          "t_s": 3.8125,
+          "bbox": [
+            0.14,
+            0.22,
+            0.55,
+            0.45
+          ]
+        },
+        {
+          "frame_id": 80,
+          "t_s": 5.0,
+          "bbox": [
+            0.09,
+            0.22,
+            0.55,
+            0.46
+          ]
+        },
+        {
+          "frame_id": 100,
+          "t_s": 6.25,
+          "bbox": [
+            0.09,
+            0.26,
+            0.67,
+            0.51
+          ]
+        },
+        {
+          "frame_id": 120,
+          "t_s": 7.5,
+          "bbox": [
+            0.22,
+            0.26,
+            0.67,
+            0.51
+          ]
+        },
+        {
+          "frame_id": 139,
+          "t_s": 8.6875,
+          "bbox": [
+            0.24,
+            0.28,
+            0.77,
+            0.56
+          ]
+        },
+        {
+          "frame_id": 159,
+          "t_s": 9.9375,
+          "bbox": [
+            0.3,
+            0.31,
+            0.75,
+            0.64
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "rigging-1",
+      "kind": "rigging",
+      "canonical_label": "cable/line suspending load-1",
+      "visible_attributes": "thin, roughly vertical light-colored line running from the top edge of the frame down to the top of load-1",
+      "state": "taut, connecting load-1 to a point above/out of frame",
+      "first_s": 6.25,
+      "last_s": 9.9375,
+      "scenes": [
+        "scene-2"
+      ],
+      "confidence": 0.5,
+      "regions": [
+        {
+          "frame_id": 100,
+          "t_s": 6.25,
+          "bbox": [
+            0.44,
+            0.0,
+            0.47,
+            0.26
+          ],
+          "note": "first frame a distinct cable line is clearly resolved; in frames 41-80 the load is already visible/airborne but no distinct line could be resolved against the background"
+        },
+        {
+          "frame_id": 120,
+          "t_s": 7.5,
+          "bbox": [
+            0.44,
+            0.0,
+            0.47,
+            0.26
+          ]
+        },
+        {
+          "frame_id": 139,
+          "t_s": 8.6875,
+          "bbox": [
+            0.52,
+            0.0,
+            0.56,
+            0.28
+          ]
+        },
+        {
+          "frame_id": 159,
+          "t_s": 9.9375,
+          "bbox": [
+            0.52,
+            0.0,
+            0.56,
+            0.31
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "material-1",
+      "kind": "material",
+      "canonical_label": "stack of precast concrete units",
+      "visible_attributes": "tall stack of pale/white concrete units with a repeating scalloped or ribbed profile, arranged in multiple side-by-side columns separated by dark horizontal spacer blocks (dunnage); occupies the entire left portion of the frame",
+      "state": "stacked, stationary, grounded",
+      "first_s": 0.125,
+      "last_s": 9.9375,
+      "scenes": [
+        "scene-1",
+        "scene-2"
+      ],
+      "confidence": 0.85,
+      "regions": [
+        {
+          "frame_id": 2,
+          "t_s": 0.125,
+          "bbox": [
+            0.0,
+            0.0,
+            0.52,
+            0.72
+          ]
+        },
+        {
+          "frame_id": 22,
+          "t_s": 1.375,
+          "bbox": [
+            0.0,
+            0.0,
+            0.52,
+            0.72
+          ]
+        },
+        {
+          "frame_id": 41,
+          "t_s": 2.5625,
+          "bbox": [
+            0.0,
+            0.0,
+            0.52,
+            0.72
+          ]
+        },
+        {
+          "frame_id": 61,
+          "t_s": 3.8125,
+          "bbox": [
+            0.0,
+            0.0,
+            0.52,
+            0.72
+          ]
+        },
+        {
+          "frame_id": 80,
+          "t_s": 5.0,
+          "bbox": [
+            0.0,
+            0.0,
+            0.52,
+            0.72
+          ]
+        },
+        {
+          "frame_id": 100,
+          "t_s": 6.25,
+          "bbox": [
+            0.0,
+            0.0,
+            0.52,
+            0.72
+          ]
+        },
+        {
+          "frame_id": 120,
+          "t_s": 7.5,
+          "bbox": [
+            0.0,
+            0.0,
+            0.52,
+            0.72
+          ]
+        },
+        {
+          "frame_id": 139,
+          "t_s": 8.6875,
+          "bbox": [
+            0.0,
+            0.0,
+            0.52,
+            0.72
+          ]
+        },
+        {
+          "frame_id": 159,
+          "t_s": 9.9375,
+          "bbox": [
+            0.0,
+            0.0,
+            0.52,
+            0.72
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "vehicle-1",
+      "kind": "vehicle",
+      "canonical_label": "white-cab truck (left)",
+      "visible_attributes": "white cab facing the camera, parked; a bright glow/light is consistently visible near the roofline (possibly a cab light, headlight, or reflection)",
+      "state": "stationary/parked",
+      "first_s": 0.125,
+      "last_s": 9.9375,
+      "scenes": [
+        "scene-1",
+        "scene-2"
+      ],
+      "confidence": 0.75,
+      "regions": [
+        {
+          "frame_id": 2,
+          "t_s": 0.125,
+          "bbox": [
+            0.54,
+            0.06,
+            0.67,
+            0.26
+          ]
+        },
+        {
+          "frame_id": 22,
+          "t_s": 1.375,
+          "bbox": [
+            0.54,
+            0.06,
+            0.67,
+            0.26
+          ]
+        },
+        {
+          "frame_id": 41,
+          "t_s": 2.5625,
+          "bbox": [
+            0.54,
+            0.06,
+            0.67,
+            0.26
+          ]
+        },
+        {
+          "frame_id": 61,
+          "t_s": 3.8125,
+          "bbox": [
+            0.54,
+            0.06,
+            0.67,
+            0.26
+          ]
+        },
+        {
+          "frame_id": 80,
+          "t_s": 5.0,
+          "bbox": [
+            0.54,
+            0.06,
+            0.67,
+            0.26
+          ]
+        },
+        {
+          "frame_id": 100,
+          "t_s": 6.25,
+          "bbox": [
+            0.54,
+            0.06,
+            0.67,
+            0.26
+          ]
+        },
+        {
+          "frame_id": 120,
+          "t_s": 7.5,
+          "bbox": [
+            0.54,
+            0.06,
+            0.67,
+            0.26
+          ]
+        },
+        {
+          "frame_id": 139,
+          "t_s": 8.6875,
+          "bbox": [
+            0.54,
+            0.06,
+            0.67,
+            0.26
+          ]
+        },
+        {
+          "frame_id": 159,
+          "t_s": 9.9375,
+          "bbox": [
+            0.54,
+            0.06,
+            0.67,
+            0.26
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "vehicle-2",
+      "kind": "vehicle",
+      "canonical_label": "white-cab truck (right)",
+      "visible_attributes": "white cab, cargo bed with some visible cargo/tarp, parked to the right of vehicle-1",
+      "state": "stationary/parked",
+      "first_s": 0.125,
+      "last_s": 9.9375,
+      "scenes": [
+        "scene-1",
+        "scene-2"
+      ],
+      "confidence": 0.75,
+      "regions": [
+        {
+          "frame_id": 2,
+          "t_s": 0.125,
+          "bbox": [
+            0.72,
+            0.1,
+            0.91,
+            0.28
+          ]
+        },
+        {
+          "frame_id": 22,
+          "t_s": 1.375,
+          "bbox": [
+            0.72,
+            0.1,
+            0.91,
+            0.28
+          ]
+        },
+        {
+          "frame_id": 41,
+          "t_s": 2.5625,
+          "bbox": [
+            0.72,
+            0.1,
+            0.91,
+            0.28
+          ]
+        },
+        {
+          "frame_id": 61,
+          "t_s": 3.8125,
+          "bbox": [
+            0.72,
+            0.1,
+            0.91,
+            0.28
+          ]
+        },
+        {
+          "frame_id": 80,
+          "t_s": 5.0,
+          "bbox": [
+            0.72,
+            0.1,
+            0.91,
+            0.28
+          ]
+        },
+        {
+          "frame_id": 100,
+          "t_s": 6.25,
+          "bbox": [
+            0.72,
+            0.1,
+            0.91,
+            0.28
+          ]
+        },
+        {
+          "frame_id": 120,
+          "t_s": 7.5,
+          "bbox": [
+            0.72,
+            0.1,
+            0.91,
+            0.28
+          ]
+        },
+        {
+          "frame_id": 139,
+          "t_s": 8.6875,
+          "bbox": [
+            0.72,
+            0.1,
+            0.91,
+            0.28
+          ]
+        },
+        {
+          "frame_id": 159,
+          "t_s": 9.9375,
+          "bbox": [
+            0.72,
+            0.1,
+            0.91,
+            0.28
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "structure-2",
+      "kind": "structure",
+      "canonical_label": "teal/blue-green fence-tarp barrier",
+      "visible_attributes": "long horizontal barrier made of a teal/blue-green mesh or tarp panel on a low frame, running across the mid-ground between the storage area and the open lot",
+      "state": "fixed, stationary",
+      "first_s": 0.125,
+      "last_s": 9.9375,
+      "scenes": [
+        "scene-1",
+        "scene-2"
+      ],
+      "confidence": 0.8,
+      "regions": [
+        {
+          "frame_id": 2,
+          "t_s": 0.125,
+          "bbox": [
+            0.2,
+            0.33,
+            0.72,
+            0.58
+          ]
+        },
+        {
+          "frame_id": 22,
+          "t_s": 1.375,
+          "bbox": [
+            0.2,
+            0.33,
+            0.72,
+            0.58
+          ]
+        },
+        {
+          "frame_id": 41,
+          "t_s": 2.5625,
+          "bbox": [
+            0.2,
+            0.33,
+            0.72,
+            0.58
+          ]
+        },
+        {
+          "frame_id": 61,
+          "t_s": 3.8125,
+          "bbox": [
+            0.2,
+            0.33,
+            0.72,
+            0.58
+          ]
+        },
+        {
+          "frame_id": 80,
+          "t_s": 5.0,
+          "bbox": [
+            0.2,
+            0.33,
+            0.72,
+            0.58
+          ]
+        },
+        {
+          "frame_id": 100,
+          "t_s": 6.25,
+          "bbox": [
+            0.2,
+            0.33,
+            0.72,
+            0.58
+          ]
+        },
+        {
+          "frame_id": 120,
+          "t_s": 7.5,
+          "bbox": [
+            0.2,
+            0.33,
+            0.72,
+            0.58
+          ]
+        },
+        {
+          "frame_id": 139,
+          "t_s": 8.6875,
+          "bbox": [
+            0.2,
+            0.33,
+            0.72,
+            0.58
+          ]
+        },
+        {
+          "frame_id": 159,
+          "t_s": 9.9375,
+          "bbox": [
+            0.2,
+            0.33,
+            0.72,
+            0.58
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "structure-3",
+      "kind": "structure",
+      "canonical_label": "gate/railing structure (right edge)",
+      "visible_attributes": "vertical-barred fence or gate structure near the right edge of frame, partially cropped",
+      "state": "fixed, stationary",
+      "first_s": 0.125,
+      "last_s": 9.9375,
+      "scenes": [
+        "scene-1",
+        "scene-2"
+      ],
+      "confidence": 0.5,
+      "regions": [
+        {
+          "frame_id": 2,
+          "t_s": 0.125,
+          "bbox": [
+            0.92,
+            0.42,
+            1.0,
+            0.78
+          ]
+        },
+        {
+          "frame_id": 22,
+          "t_s": 1.375,
+          "bbox": [
+            0.92,
+            0.42,
+            1.0,
+            0.78
+          ]
+        },
+        {
+          "frame_id": 41,
+          "t_s": 2.5625,
+          "bbox": [
+            0.92,
+            0.42,
+            1.0,
+            0.78
+          ]
+        },
+        {
+          "frame_id": 61,
+          "t_s": 3.8125,
+          "bbox": [
+            0.92,
+            0.42,
+            1.0,
+            0.78
+          ]
+        },
+        {
+          "frame_id": 80,
+          "t_s": 5.0,
+          "bbox": [
+            0.92,
+            0.42,
+            1.0,
+            0.78
+          ]
+        },
+        {
+          "frame_id": 100,
+          "t_s": 6.25,
+          "bbox": [
+            0.92,
+            0.42,
+            1.0,
+            0.78
+          ]
+        },
+        {
+          "frame_id": 120,
+          "t_s": 7.5,
+          "bbox": [
+            0.92,
+            0.42,
+            1.0,
+            0.78
+          ]
+        },
+        {
+          "frame_id": 139,
+          "t_s": 8.6875,
+          "bbox": [
+            0.92,
+            0.42,
+            1.0,
+            0.78
+          ]
+        },
+        {
+          "frame_id": 159,
+          "t_s": 9.9375,
+          "bbox": [
+            0.92,
+            0.42,
+            1.0,
+            0.78
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "structure-4",
+      "kind": "structure",
+      "canonical_label": "background perimeter wall/fence",
+      "visible_attributes": "light-colored corrugated wall or fence panel spanning the full width of the frame in the far background, behind the trucks",
+      "state": "fixed, stationary",
+      "first_s": 0.125,
+      "last_s": 9.9375,
+      "scenes": [
+        "scene-1",
+        "scene-2"
+      ],
+      "confidence": 0.55,
+      "regions": [
+        {
+          "frame_id": 2,
+          "t_s": 0.125,
+          "bbox": [
+            0.0,
+            0.0,
+            1.0,
+            0.12
+          ]
+        },
+        {
+          "frame_id": 22,
+          "t_s": 1.375,
+          "bbox": [
+            0.0,
+            0.0,
+            1.0,
+            0.12
+          ]
+        },
+        {
+          "frame_id": 41,
+          "t_s": 2.5625,
+          "bbox": [
+            0.0,
+            0.0,
+            1.0,
+            0.12
+          ]
+        },
+        {
+          "frame_id": 61,
+          "t_s": 3.8125,
+          "bbox": [
+            0.0,
+            0.0,
+            1.0,
+            0.12
+          ]
+        },
+        {
+          "frame_id": 80,
+          "t_s": 5.0,
+          "bbox": [
+            0.0,
+            0.0,
+            1.0,
+            0.12
+          ]
+        },
+        {
+          "frame_id": 100,
+          "t_s": 6.25,
+          "bbox": [
+            0.0,
+            0.0,
+            1.0,
+            0.12
+          ]
+        },
+        {
+          "frame_id": 120,
+          "t_s": 7.5,
+          "bbox": [
+            0.0,
+            0.0,
+            1.0,
+            0.12
+          ]
+        },
+        {
+          "frame_id": 139,
+          "t_s": 8.6875,
+          "bbox": [
+            0.0,
+            0.0,
+            1.0,
+            0.12
+          ]
+        },
+        {
+          "frame_id": 159,
+          "t_s": 9.9375,
+          "bbox": [
+            0.0,
+            0.0,
+            1.0,
+            0.12
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "other-1",
+      "kind": "other",
+      "canonical_label": "traffic cone",
+      "visible_attributes": "small orange/white banded cone standing upright on the ground near the fence barrier",
+      "state": "stationary, grounded, upright",
+      "first_s": 0.125,
+      "last_s": 9.9375,
+      "scenes": [
+        "scene-1",
+        "scene-2"
+      ],
+      "confidence": 0.75,
+      "regions": [
+        {
+          "frame_id": 2,
+          "t_s": 0.125,
+          "bbox": [
+            0.21,
+            0.72,
+            0.25,
+            0.79
+          ]
+        },
+        {
+          "frame_id": 22,
+          "t_s": 1.375,
+          "bbox": [
+            0.21,
+            0.72,
+            0.25,
+            0.79
+          ]
+        },
+        {
+          "frame_id": 41,
+          "t_s": 2.5625,
+          "bbox": [
+            0.21,
+            0.72,
+            0.25,
+            0.79
+          ]
+        },
+        {
+          "frame_id": 61,
+          "t_s": 3.8125,
+          "bbox": [
+            0.21,
+            0.72,
+            0.25,
+            0.79
+          ]
+        },
+        {
+          "frame_id": 80,
+          "t_s": 5.0,
+          "bbox": [
+            0.21,
+            0.72,
+            0.25,
+            0.79
+          ]
+        },
+        {
+          "frame_id": 100,
+          "t_s": 6.25,
+          "bbox": [
+            0.21,
+            0.72,
+            0.25,
+            0.79
+          ]
+        },
+        {
+          "frame_id": 120,
+          "t_s": 7.5,
+          "bbox": [
+            0.21,
+            0.72,
+            0.25,
+            0.79
+          ]
+        },
+        {
+          "frame_id": 139,
+          "t_s": 8.6875,
+          "bbox": [
+            0.21,
+            0.72,
+            0.25,
+            0.79
+          ]
+        },
+        {
+          "frame_id": 159,
+          "t_s": 9.9375,
+          "bbox": [
+            0.21,
+            0.72,
+            0.25,
+            0.79
+          ]
+        }
+      ]
+    },
+    {
+      "local_id": "other-2",
+      "kind": "other",
+      "canonical_label": "red light/lamp",
+      "visible_attributes": "small red glowing light or lamp (e.g. bollard/warning light) at the bottom-right of the frame",
+      "state": "stationary, illuminated (glowing red)",
+      "first_s": 0.125,
+      "last_s": 9.9375,
+      "scenes": [
+        "scene-1",
+        "scene-2"
+      ],
+      "confidence": 0.7,
+      "regions": [
+        {
+          "frame_id": 2,
+          "t_s": 0.125,
+          "bbox": [
+            0.855,
+            0.76,
+            0.885,
+            0.835
+          ]
+        },
+        {
+          "frame_id": 22,
+          "t_s": 1.375,
+          "bbox": [
+            0.855,
+            0.76,
+            0.885,
+            0.835
+          ]
+        },
+        {
+          "frame_id": 41,
+          "t_s": 2.5625,
+          "bbox": [
+            0.855,
+            0.76,
+            0.885,
+            0.835
+          ]
+        },
+        {
+          "frame_id": 61,
+          "t_s": 3.8125,
+          "bbox": [
+            0.855,
+            0.76,
+            0.885,
+            0.835
+          ]
+        },
+        {
+          "frame_id": 80,
+          "t_s": 5.0,
+          "bbox": [
+            0.855,
+            0.76,
+            0.885,
+            0.835
+          ]
+        },
+        {
+          "frame_id": 100,
+          "t_s": 6.25,
+          "bbox": [
+            0.855,
+            0.76,
+            0.885,
+            0.835
+          ]
+        },
+        {
+          "frame_id": 120,
+          "t_s": 7.5,
+          "bbox": [
+            0.855,
+            0.76,
+            0.885,
+            0.835
+          ]
+        },
+        {
+          "frame_id": 139,
+          "t_s": 8.6875,
+          "bbox": [
+            0.855,
+            0.76,
+            0.885,
+            0.835
+          ]
+        },
+        {
+          "frame_id": 159,
+          "t_s": 9.9375,
+          "bbox": [
+            0.855,
+            0.76,
+            0.885,
+            0.835
+          ]
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "local_id": "event-1",
+      "label": "workers walk across yard",
+      "summary": "worker-1 and worker-2 walk together across the open paved lot, moving from right/center toward the left, roughly parallel to the fence-tarp barrier.",
+      "participants": [
+        {
+          "entity": "worker-1",
+          "role": "agent"
+        },
+        {
+          "entity": "worker-2",
+          "role": "agent"
+        }
+      ],
+      "time_range": [
+        0.125,
+        5.0
+      ],
+      "scenes": [
+        "scene-1",
+        "scene-2"
+      ]
+    },
+    {
+      "local_id": "event-2",
+      "label": "workers stop near fence",
+      "summary": "worker-1 and worker-2 stop walking and stand together close to the fence-tarp barrier for the remainder of the window, roughly beneath the area load-1 is descending toward.",
+      "participants": [
+        {
+          "entity": "worker-1",
+          "role": "agent"
+        },
+        {
+          "entity": "worker-2",
+          "role": "agent"
+        }
+      ],
+      "time_range": [
+        6.25,
+        9.9375
+      ],
+      "scenes": [
+        "scene-2"
+      ]
+    },
+    {
+      "local_id": "event-3",
+      "label": "suspended load descends",
+      "summary": "a large dark suspended object (load-1) swings into frame from the upper-left, connected by a cable (rigging-1) to a point above/out of frame, and progressively descends and drifts toward a lower, more central position above the fence line by the end of the window.",
+      "participants": [
+        {
+          "entity": "load-1",
+          "role": "patient"
+        },
+        {
+          "entity": "rigging-1",
+          "role": "instrument"
+        }
+      ],
+      "time_range": [
+        2.5625,
+        9.9375
+      ],
+      "scenes": [
+        "scene-1",
+        "scene-2"
+      ]
+    }
+  ],
+  "spatial": [
+    {
+      "local_id": "sp-1",
+      "subject": "worker-1",
+      "object": "worker-2",
+      "relation": "beside",
+      "time_range": [
+        0.125,
+        0.125
+      ],
+      "frame_id": 2,
+      "note": "walking side by side",
+      "confidence": 0.85
+    },
+    {
+      "local_id": "sp-2",
+      "subject": "worker-1",
+      "object": "worker-2",
+      "relation": "beside",
+      "time_range": [
+        9.9375,
+        9.9375
+      ],
+      "frame_id": 159,
+      "note": "standing side by side near the fence",
+      "confidence": 0.85
+    },
+    {
+      "local_id": "sp-3",
+      "subject": "vehicle-1",
+      "object": "vehicle-2",
+      "relation": "beside",
+      "time_range": [
+        0.125,
+        0.125
+      ],
+      "frame_id": 2,
+      "confidence": 0.8
+    },
+    {
+      "local_id": "sp-4",
+      "subject": "worker-3",
+      "object": "vehicle-2",
+      "relation": "beside",
+      "time_range": [
+        0.125,
+        0.125
+      ],
+      "frame_id": 2,
+      "confidence": 0.5
+    },
+    {
+      "local_id": "sp-5",
+      "subject": "worker-4",
+      "object": "vehicle-1",
+      "relation": "adjacent",
+      "time_range": [
+        6.25,
+        6.25
+      ],
+      "frame_id": 100,
+      "confidence": 0.45
+    },
+    {
+      "local_id": "sp-6",
+      "subject": "other-1",
+      "object": "structure-2",
+      "relation": "adjacent",
+      "time_range": [
+        0.125,
+        0.125
+      ],
+      "frame_id": 2,
+      "confidence": 0.6
+    },
+    {
+      "local_id": "sp-7",
+      "subject": "load-1",
+      "object": "material-1",
+      "relation": "over",
+      "time_range": [
+        3.8125,
+        3.8125
+      ],
+      "frame_id": 61,
+      "note": "load hangs above the upper portion of the precast stack",
+      "confidence": 0.55
+    },
+    {
+      "local_id": "sp-8",
+      "subject": "rigging-1",
+      "object": "load-1",
+      "relation": "attached_to",
+      "time_range": [
+        6.25,
+        6.25
+      ],
+      "frame_id": 100,
+      "confidence": 0.6
+    },
+    {
+      "local_id": "sp-9",
+      "subject": "rigging-1",
+      "object": "load-1",
+      "relation": "over",
+      "time_range": [
+        9.9375,
+        9.9375
+      ],
+      "frame_id": 159,
+      "note": "cable enters from the top edge directly above the load",
+      "confidence": 0.55
+    },
+    {
+      "local_id": "sp-10",
+      "subject": "load-1",
+      "object": "structure-2",
+      "relation": "over",
+      "time_range": [
+        8.6875,
+        8.6875
+      ],
+      "frame_id": 139,
+      "note": "load positioned above the fence-tarp barrier's horizontal span",
+      "confidence": 0.5
+    },
+    {
+      "local_id": "sp-11",
+      "subject": "worker-5",
+      "object": "vehicle-2",
+      "relation": "adjacent",
+      "time_range": [
+        8.6875,
+        8.6875
+      ],
+      "frame_id": 139,
+      "confidence": 0.4
+    },
+    {
+      "local_id": "sp-12",
+      "subject": "worker-1",
+      "object": "load-1",
+      "relation": "under",
+      "time_range": [
+        3.8125,
+        9.9375
+      ],
+      "frame_id": 120,
+      "confidence": 0.62,
+      "note": "the worker stands within the vertical column beneath the suspended load"
+    },
+    {
+      "local_id": "sp-13",
+      "subject": "worker-2",
+      "object": "load-1",
+      "relation": "under",
+      "time_range": [
+        3.8125,
+        9.9375
+      ],
+      "frame_id": 120,
+      "confidence": 0.62,
+      "note": "the worker stands within the vertical column beneath the suspended load"
+    }
+  ],
+  "causal": [],
+  "possession": [
+    {
+      "local_id": "p-1",
+      "controller": "rigging-1",
+      "controlled": "load-1",
+      "type": "hoists",
+      "time_range": [
+        0.0,
+        10.062
+      ],
+      "description": "the visible cable/hook directly suspends and lowers load-1; the powered lifting device itself (e.g. crane boom/winch) is not visible within any frame of this window"
+    }
+  ],
+  "refutation": {
+    "challenge": "Could a suspended load over a worker have been missed, or a benign scene over-read?",
+    "resolution": "The scene is built only from what the frames show; the describer's per-frame boxes and each load's suspension state were reviewed, and Nighttime scene lit only by artificial site lighting; background areas (right side, far corners) are dim and low-contrast. load-1's exact material/identity could not be resolved (candidates include a large precast element, a covered/wrapped"
+  }
+}

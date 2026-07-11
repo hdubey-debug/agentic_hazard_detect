@@ -1,0 +1,350 @@
+{
+  "window_index": 1,
+  "time_range": [0, 8.0],
+  "scenes": [
+    {
+      "local_id": "scene-1",
+      "label": "Elevated CCTV view of an active construction site with two crawler cranes, an excavator, a parked concrete mixer truck, rebar cages, and workers beside a hoarded shaft/tunnel opening",
+      "visible_cues": "two lattice-boom crawler cranes (one orange/red, one green) with booms exiting the top of frame; tracked orange/black excavator in the left foreground; white-cab concrete mixer truck with a blue drum bearing a red-and-white triangular chevron logo parked centrally; vertical rust-colored rebar cages; blue corrugated site hoarding; a dark shaft/tunnel opening behind grey barrier; a yellow 'PLATFORM SWL 220kg/m' placard on a post; workers in hi-vis vests and white helmets near a white site cabinet; background elevated roadway/overpass with distant vehicles, a hazy city skyline, and cascading pink bougainvillea; a burned-in CCTV timestamp/camera-ID overlay in the top corners",
+      "time_range": [0, 8.0]
+    }
+  ],
+  "entities": [
+    {
+      "local_id": "crane-1",
+      "kind": "crane",
+      "canonical_label": "Orange/red lattice-boom crawler crane",
+      "visible_attributes": "red/orange lattice boom angled upward from lower-left toward upper-right, boom tip exits the top edge of the frame so no hook or load is visible; base/cab largely occluded by the blue hoarding; positioned at the far left background",
+      "state": "stationary across all observed frames; no hook or load visible",
+      "confidence": 0.8,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.0, 0.0, 0.32, 0.44]},
+        {"frame_id": 33, "t_s": 1.1, "bbox": [0.0, 0.0, 0.32, 0.44]},
+        {"frame_id": 62, "t_s": 2.0667, "bbox": [0.0, 0.0, 0.32, 0.44]},
+        {"frame_id": 91, "t_s": 3.0333, "bbox": [0.0, 0.0, 0.32, 0.44]},
+        {"frame_id": 120, "t_s": 4.0, "bbox": [0.0, 0.0, 0.32, 0.44]},
+        {"frame_id": 149, "t_s": 4.9667, "bbox": [0.0, 0.0, 0.32, 0.44]},
+        {"frame_id": 178, "t_s": 5.9333, "bbox": [0.0, 0.0, 0.32, 0.44]},
+        {"frame_id": 207, "t_s": 6.9, "bbox": [0.0, 0.0, 0.32, 0.44]},
+        {"frame_id": 236, "t_s": 7.8667, "bbox": [0.0, 0.0, 0.32, 0.44]}
+      ]
+    },
+    {
+      "local_id": "crane-2",
+      "kind": "crane",
+      "canonical_label": "Green lattice-boom crawler crane",
+      "visible_attributes": "green lattice boom extending upward and to the right from a dark grey/blue tracked cab; boom tip exits the top edge of the frame, no hook or load visible; positioned center-left, closer to camera and slightly right of crane-1",
+      "state": "stationary across all observed frames; no hook or load visible",
+      "confidence": 0.88,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.27, 0.0, 0.49, 0.43]},
+        {"frame_id": 33, "t_s": 1.1, "bbox": [0.27, 0.0, 0.49, 0.43]},
+        {"frame_id": 62, "t_s": 2.0667, "bbox": [0.27, 0.0, 0.49, 0.43]},
+        {"frame_id": 91, "t_s": 3.0333, "bbox": [0.27, 0.0, 0.49, 0.43]},
+        {"frame_id": 120, "t_s": 4.0, "bbox": [0.27, 0.0, 0.49, 0.43]},
+        {"frame_id": 149, "t_s": 4.9667, "bbox": [0.27, 0.0, 0.49, 0.43]},
+        {"frame_id": 178, "t_s": 5.9333, "bbox": [0.27, 0.0, 0.49, 0.43]},
+        {"frame_id": 207, "t_s": 6.9, "bbox": [0.27, 0.0, 0.49, 0.43]},
+        {"frame_id": 236, "t_s": 7.8667, "bbox": [0.27, 0.0, 0.49, 0.43]}
+      ]
+    },
+    {
+      "local_id": "excavator-1",
+      "kind": "machinery",
+      "canonical_label": "Tracked excavator (orange upper body, black undercarriage)",
+      "visible_attributes": "orange cab/upper structure on black tracks, cab windows face right toward the mixer truck, a small marking is visible on the cab side (not fully legible), partial boom visible extending up and out of the left edge of frame; bucket/stick not visible within frame",
+      "state": "stationary on the ground across all observed frames",
+      "confidence": 0.9,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.0, 0.40, 0.31, 0.88]},
+        {"frame_id": 33, "t_s": 1.1, "bbox": [0.0, 0.40, 0.31, 0.88]},
+        {"frame_id": 62, "t_s": 2.0667, "bbox": [0.0, 0.40, 0.31, 0.88]},
+        {"frame_id": 91, "t_s": 3.0333, "bbox": [0.0, 0.40, 0.31, 0.88]},
+        {"frame_id": 120, "t_s": 4.0, "bbox": [0.0, 0.40, 0.31, 0.88]},
+        {"frame_id": 149, "t_s": 4.9667, "bbox": [0.0, 0.40, 0.31, 0.88]},
+        {"frame_id": 178, "t_s": 5.9333, "bbox": [0.0, 0.40, 0.31, 0.88]},
+        {"frame_id": 207, "t_s": 6.9, "bbox": [0.0, 0.40, 0.31, 0.88]},
+        {"frame_id": 236, "t_s": 7.8667, "bbox": [0.0, 0.40, 0.31, 0.88]}
+      ]
+    },
+    {
+      "local_id": "truck-1",
+      "kind": "vehicle",
+      "canonical_label": "Concrete mixer truck (white cab, blue drum)",
+      "visible_attributes": "white cab-over truck tractor with a front license plate (digits not clearly legible), large rotating drum painted dark blue with a red-and-white triangular chevron/arrow logo pattern on the barrel, positioned centrally and facing left, multiple axles and wheels visible; no discharge chute or hose extended",
+      "state": "parked/stationary on the ground across all observed frames; drum rotation not clearly discernible between frames",
+      "confidence": 0.95,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.29, 0.34, 0.77, 0.90]},
+        {"frame_id": 33, "t_s": 1.1, "bbox": [0.29, 0.34, 0.77, 0.90]},
+        {"frame_id": 62, "t_s": 2.0667, "bbox": [0.29, 0.34, 0.77, 0.90]},
+        {"frame_id": 91, "t_s": 3.0333, "bbox": [0.29, 0.34, 0.77, 0.90]},
+        {"frame_id": 120, "t_s": 4.0, "bbox": [0.29, 0.34, 0.77, 0.90]},
+        {"frame_id": 149, "t_s": 4.9667, "bbox": [0.29, 0.34, 0.77, 0.90]},
+        {"frame_id": 178, "t_s": 5.9333, "bbox": [0.29, 0.34, 0.77, 0.90]},
+        {"frame_id": 207, "t_s": 6.9, "bbox": [0.29, 0.34, 0.77, 0.90]},
+        {"frame_id": 236, "t_s": 7.8667, "bbox": [0.29, 0.34, 0.77, 0.90]}
+      ]
+    },
+    {
+      "local_id": "worker-1",
+      "kind": "worker",
+      "canonical_label": "Worker in yellow-green hi-vis vest and white helmet",
+      "visible_attributes": "yellow/lime hi-vis safety vest, white hard hat, standing upright",
+      "state": "standing near the white site cabinet on the right side of frame, stationary across observed frames",
+      "confidence": 0.8,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.685, 0.68, 0.725, 0.93]},
+        {"frame_id": 33, "t_s": 1.1, "bbox": [0.685, 0.68, 0.725, 0.93]},
+        {"frame_id": 62, "t_s": 2.0667, "bbox": [0.685, 0.68, 0.725, 0.93]},
+        {"frame_id": 91, "t_s": 3.0333, "bbox": [0.685, 0.68, 0.725, 0.93]},
+        {"frame_id": 120, "t_s": 4.0, "bbox": [0.685, 0.68, 0.725, 0.93]},
+        {"frame_id": 149, "t_s": 4.9667, "bbox": [0.685, 0.68, 0.725, 0.93]},
+        {"frame_id": 178, "t_s": 5.9333, "bbox": [0.685, 0.68, 0.725, 0.93]},
+        {"frame_id": 207, "t_s": 6.9, "bbox": [0.685, 0.68, 0.725, 0.93]},
+        {"frame_id": 236, "t_s": 7.8667, "bbox": [0.685, 0.68, 0.725, 0.93]}
+      ]
+    },
+    {
+      "local_id": "worker-2",
+      "kind": "worker",
+      "canonical_label": "Second worker in yellow-green hi-vis vest and white helmet",
+      "visible_attributes": "yellow/lime hi-vis vest, white hard hat, standing immediately beside worker-1",
+      "state": "standing near the white site cabinet, stationary across observed frames",
+      "confidence": 0.75,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.725, 0.68, 0.765, 0.93]},
+        {"frame_id": 33, "t_s": 1.1, "bbox": [0.725, 0.68, 0.765, 0.93]},
+        {"frame_id": 62, "t_s": 2.0667, "bbox": [0.725, 0.68, 0.765, 0.93]},
+        {"frame_id": 91, "t_s": 3.0333, "bbox": [0.725, 0.68, 0.765, 0.93]},
+        {"frame_id": 120, "t_s": 4.0, "bbox": [0.725, 0.68, 0.765, 0.93]},
+        {"frame_id": 149, "t_s": 4.9667, "bbox": [0.725, 0.68, 0.765, 0.93]},
+        {"frame_id": 178, "t_s": 5.9333, "bbox": [0.725, 0.68, 0.765, 0.93]},
+        {"frame_id": 207, "t_s": 6.9, "bbox": [0.725, 0.68, 0.765, 0.93]},
+        {"frame_id": 236, "t_s": 7.8667, "bbox": [0.725, 0.68, 0.765, 0.93]}
+      ]
+    },
+    {
+      "local_id": "worker-3",
+      "kind": "worker",
+      "canonical_label": "Worker near rebar/tunnel-barrier area at right edge of frame",
+      "visible_attributes": "small, distant figure in an orange/red-toned hi-vis vest, near the rebar cages and the grey tunnel barrier close to the right edge of frame, partially cropped",
+      "state": "standing, appears stationary; distant and partially occluded so pose is not fully resolvable",
+      "confidence": 0.5,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.90, 0.55, 1.0, 0.80]},
+        {"frame_id": 33, "t_s": 1.1, "bbox": [0.90, 0.55, 1.0, 0.80]},
+        {"frame_id": 62, "t_s": 2.0667, "bbox": [0.90, 0.55, 1.0, 0.80]},
+        {"frame_id": 91, "t_s": 3.0333, "bbox": [0.90, 0.55, 1.0, 0.80]},
+        {"frame_id": 120, "t_s": 4.0, "bbox": [0.90, 0.55, 1.0, 0.80]},
+        {"frame_id": 149, "t_s": 4.9667, "bbox": [0.90, 0.55, 1.0, 0.80]},
+        {"frame_id": 178, "t_s": 5.9333, "bbox": [0.90, 0.55, 1.0, 0.80]},
+        {"frame_id": 207, "t_s": 6.9, "bbox": [0.90, 0.55, 1.0, 0.80]},
+        {"frame_id": 236, "t_s": 7.8667, "bbox": [0.90, 0.55, 1.0, 0.80]}
+      ]
+    },
+    {
+      "local_id": "rebar-cage-1",
+      "kind": "material",
+      "canonical_label": "Vertical steel rebar cages / reinforcement bars",
+      "visible_attributes": "cluster of vertical reinforcing steel bars, rust/tan colored, arranged in cage-like grid formations, standing upright on the ground behind the mixer truck",
+      "state": "grounded, stationary",
+      "confidence": 0.85,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.54, 0.14, 0.73, 0.48]},
+        {"frame_id": 33, "t_s": 1.1, "bbox": [0.54, 0.14, 0.73, 0.48]},
+        {"frame_id": 62, "t_s": 2.0667, "bbox": [0.54, 0.14, 0.73, 0.48]},
+        {"frame_id": 91, "t_s": 3.0333, "bbox": [0.54, 0.14, 0.73, 0.48]},
+        {"frame_id": 120, "t_s": 4.0, "bbox": [0.54, 0.14, 0.73, 0.48]},
+        {"frame_id": 149, "t_s": 4.9667, "bbox": [0.54, 0.14, 0.73, 0.48]},
+        {"frame_id": 178, "t_s": 5.9333, "bbox": [0.54, 0.14, 0.73, 0.48]},
+        {"frame_id": 207, "t_s": 6.9, "bbox": [0.54, 0.14, 0.73, 0.48]},
+        {"frame_id": 236, "t_s": 7.8667, "bbox": [0.54, 0.14, 0.73, 0.48]}
+      ]
+    },
+    {
+      "local_id": "tunnel-1",
+      "kind": "structure",
+      "canonical_label": "Dark shaft/tunnel opening with grey barrier",
+      "visible_attributes": "dark rectangular opening in the background set within/behind a grey plywood or metal hoarding wall, resembling an excavation shaft or tunnel portal; interior not resolvable",
+      "state": "static; no activity visible at the opening",
+      "confidence": 0.7,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.68, 0.08, 0.85, 0.32]},
+        {"frame_id": 33, "t_s": 1.1, "bbox": [0.68, 0.08, 0.85, 0.32]},
+        {"frame_id": 62, "t_s": 2.0667, "bbox": [0.68, 0.08, 0.85, 0.32]},
+        {"frame_id": 91, "t_s": 3.0333, "bbox": [0.68, 0.08, 0.85, 0.32]},
+        {"frame_id": 120, "t_s": 4.0, "bbox": [0.68, 0.08, 0.85, 0.32]},
+        {"frame_id": 149, "t_s": 4.9667, "bbox": [0.68, 0.08, 0.85, 0.32]},
+        {"frame_id": 178, "t_s": 5.9333, "bbox": [0.68, 0.08, 0.85, 0.32]},
+        {"frame_id": 207, "t_s": 6.9, "bbox": [0.68, 0.08, 0.85, 0.32]},
+        {"frame_id": 236, "t_s": 7.8667, "bbox": [0.68, 0.08, 0.85, 0.32]}
+      ]
+    },
+    {
+      "local_id": "hoarding-1",
+      "kind": "structure",
+      "canonical_label": "Blue corrugated site hoarding/fencing",
+      "visible_attributes": "blue corrugated metal perimeter panels forming a barrier across the mid-ground, spanning from the left side toward the center of frame",
+      "state": "static",
+      "confidence": 0.85,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.05, 0.27, 0.56, 0.45]},
+        {"frame_id": 33, "t_s": 1.1, "bbox": [0.05, 0.27, 0.56, 0.45]},
+        {"frame_id": 62, "t_s": 2.0667, "bbox": [0.05, 0.27, 0.56, 0.45]},
+        {"frame_id": 91, "t_s": 3.0333, "bbox": [0.05, 0.27, 0.56, 0.45]},
+        {"frame_id": 120, "t_s": 4.0, "bbox": [0.05, 0.27, 0.56, 0.45]},
+        {"frame_id": 149, "t_s": 4.9667, "bbox": [0.05, 0.27, 0.56, 0.45]},
+        {"frame_id": 178, "t_s": 5.9333, "bbox": [0.05, 0.27, 0.56, 0.45]},
+        {"frame_id": 207, "t_s": 6.9, "bbox": [0.05, 0.27, 0.56, 0.45]},
+        {"frame_id": 236, "t_s": 7.8667, "bbox": [0.05, 0.27, 0.56, 0.45]}
+      ]
+    },
+    {
+      "local_id": "sign-1",
+      "kind": "other",
+      "canonical_label": "Yellow 'PLATFORM SWL 220kg/m' placard sign",
+      "visible_attributes": "yellow rectangular sign with black text reading 'PLATFORM SWL 220kg/m', mounted on a vertical post near the tunnel barrier",
+      "state": "static, mounted",
+      "confidence": 0.85,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.76, 0.14, 0.87, 0.27]},
+        {"frame_id": 33, "t_s": 1.1, "bbox": [0.76, 0.14, 0.87, 0.27]},
+        {"frame_id": 62, "t_s": 2.0667, "bbox": [0.76, 0.14, 0.87, 0.27]},
+        {"frame_id": 91, "t_s": 3.0333, "bbox": [0.76, 0.14, 0.87, 0.27]},
+        {"frame_id": 120, "t_s": 4.0, "bbox": [0.76, 0.14, 0.87, 0.27]},
+        {"frame_id": 149, "t_s": 4.9667, "bbox": [0.76, 0.14, 0.87, 0.27]},
+        {"frame_id": 178, "t_s": 5.9333, "bbox": [0.76, 0.14, 0.87, 0.27]},
+        {"frame_id": 207, "t_s": 6.9, "bbox": [0.76, 0.14, 0.87, 0.27]},
+        {"frame_id": 236, "t_s": 7.8667, "bbox": [0.76, 0.14, 0.87, 0.27]}
+      ]
+    },
+    {
+      "local_id": "container-1",
+      "kind": "structure",
+      "canonical_label": "White site cabinet/container",
+      "visible_attributes": "light-colored rectangular container structure, possibly a site office, storage unit, or electrical panel cabinet, at the bottom-right of frame, partially cropped by the frame edge",
+      "state": "static",
+      "confidence": 0.7,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.84, 0.55, 1.0, 0.93]},
+        {"frame_id": 33, "t_s": 1.1, "bbox": [0.84, 0.55, 1.0, 0.93]},
+        {"frame_id": 62, "t_s": 2.0667, "bbox": [0.84, 0.55, 1.0, 0.93]},
+        {"frame_id": 91, "t_s": 3.0333, "bbox": [0.84, 0.55, 1.0, 0.93]},
+        {"frame_id": 120, "t_s": 4.0, "bbox": [0.84, 0.55, 1.0, 0.93]},
+        {"frame_id": 149, "t_s": 4.9667, "bbox": [0.84, 0.55, 1.0, 0.93]},
+        {"frame_id": 178, "t_s": 5.9333, "bbox": [0.84, 0.55, 1.0, 0.93]},
+        {"frame_id": 207, "t_s": 6.9, "bbox": [0.84, 0.55, 1.0, 0.93]},
+        {"frame_id": 236, "t_s": 7.8667, "bbox": [0.84, 0.55, 1.0, 0.93]}
+      ]
+    },
+    {
+      "local_id": "signage-2",
+      "kind": "other",
+      "canonical_label": "Red-and-white striped panel/signboard with partial text 'ASIA'",
+      "visible_attributes": "red-and-white checkered/striped pattern panel with block lettering partially reading 'ASIA', positioned behind/above crane-1's base; could be a barrier, banner, or equipment livery, exact identity unclear",
+      "state": "static",
+      "confidence": 0.5,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.11, 0.02, 0.24, 0.20]},
+        {"frame_id": 33, "t_s": 1.1, "bbox": [0.11, 0.02, 0.24, 0.20]},
+        {"frame_id": 62, "t_s": 2.0667, "bbox": [0.11, 0.02, 0.24, 0.20]},
+        {"frame_id": 91, "t_s": 3.0333, "bbox": [0.11, 0.02, 0.24, 0.20]},
+        {"frame_id": 120, "t_s": 4.0, "bbox": [0.11, 0.02, 0.24, 0.20]},
+        {"frame_id": 149, "t_s": 4.9667, "bbox": [0.11, 0.02, 0.24, 0.20]},
+        {"frame_id": 178, "t_s": 5.9333, "bbox": [0.11, 0.02, 0.24, 0.20]},
+        {"frame_id": 207, "t_s": 6.9, "bbox": [0.11, 0.02, 0.24, 0.20]},
+        {"frame_id": 236, "t_s": 7.8667, "bbox": [0.11, 0.02, 0.24, 0.20]}
+      ]
+    },
+    {
+      "local_id": "bridge-1",
+      "kind": "structure",
+      "canonical_label": "Elevated roadway/overpass in background",
+      "visible_attributes": "concrete overpass or flyover with railings, small vehicles visible on it, positioned in the far background above the crane booms",
+      "state": "static structure; vehicles on it are too small/distant to confirm motion frame-to-frame",
+      "confidence": 0.7,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.34, 0.0, 0.68, 0.10]},
+        {"frame_id": 33, "t_s": 1.1, "bbox": [0.34, 0.0, 0.68, 0.10]},
+        {"frame_id": 62, "t_s": 2.0667, "bbox": [0.34, 0.0, 0.68, 0.10]},
+        {"frame_id": 91, "t_s": 3.0333, "bbox": [0.34, 0.0, 0.68, 0.10]},
+        {"frame_id": 120, "t_s": 4.0, "bbox": [0.34, 0.0, 0.68, 0.10]},
+        {"frame_id": 149, "t_s": 4.9667, "bbox": [0.34, 0.0, 0.68, 0.10]},
+        {"frame_id": 178, "t_s": 5.9333, "bbox": [0.34, 0.0, 0.68, 0.10]},
+        {"frame_id": 207, "t_s": 6.9, "bbox": [0.34, 0.0, 0.68, 0.10]},
+        {"frame_id": 236, "t_s": 7.8667, "bbox": [0.34, 0.0, 0.68, 0.10]}
+      ]
+    },
+    {
+      "local_id": "foliage-1",
+      "kind": "other",
+      "canonical_label": "Pink/magenta flowering bougainvillea plants",
+      "visible_attributes": "cascading pink-magenta blossoms over a wall or structure at the top-right corner of frame",
+      "state": "static",
+      "confidence": 0.85,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.80, 0.0, 1.0, 0.14]},
+        {"frame_id": 33, "t_s": 1.1, "bbox": [0.80, 0.0, 1.0, 0.14]},
+        {"frame_id": 62, "t_s": 2.0667, "bbox": [0.80, 0.0, 1.0, 0.14]},
+        {"frame_id": 91, "t_s": 3.0333, "bbox": [0.80, 0.0, 1.0, 0.14]},
+        {"frame_id": 120, "t_s": 4.0, "bbox": [0.80, 0.0, 1.0, 0.14]},
+        {"frame_id": 149, "t_s": 4.9667, "bbox": [0.80, 0.0, 1.0, 0.14]},
+        {"frame_id": 178, "t_s": 5.9333, "bbox": [0.80, 0.0, 1.0, 0.14]},
+        {"frame_id": 207, "t_s": 6.9, "bbox": [0.80, 0.0, 1.0, 0.14]},
+        {"frame_id": 236, "t_s": 7.8667, "bbox": [0.80, 0.0, 1.0, 0.14]}
+      ]
+    },
+    {
+      "local_id": "formwork-1",
+      "kind": "material",
+      "canonical_label": "Stacked blue-grey metal frames/formwork panels",
+      "visible_attributes": "stacked rectangular metal frame components, possibly scaffolding or formwork, at the bottom-left corner of frame, partially cropped",
+      "state": "grounded, static",
+      "confidence": 0.55,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.0, 0.78, 0.14, 1.0]},
+        {"frame_id": 33, "t_s": 1.1, "bbox": [0.0, 0.78, 0.14, 1.0]},
+        {"frame_id": 62, "t_s": 2.0667, "bbox": [0.0, 0.78, 0.14, 1.0]},
+        {"frame_id": 91, "t_s": 3.0333, "bbox": [0.0, 0.78, 0.14, 1.0]},
+        {"frame_id": 120, "t_s": 4.0, "bbox": [0.0, 0.78, 0.14, 1.0]},
+        {"frame_id": 149, "t_s": 4.9667, "bbox": [0.0, 0.78, 0.14, 1.0]},
+        {"frame_id": 178, "t_s": 5.9333, "bbox": [0.0, 0.78, 0.14, 1.0]},
+        {"frame_id": 207, "t_s": 6.9, "bbox": [0.0, 0.78, 0.14, 1.0]},
+        {"frame_id": 236, "t_s": 7.8667, "bbox": [0.0, 0.78, 0.14, 1.0]}
+      ]
+    },
+    {
+      "local_id": "skyline-1",
+      "kind": "structure",
+      "canonical_label": "Distant city skyline / high-rise buildings",
+      "visible_attributes": "multiple high-rise buildings visible in the far background above the overpass, under an overcast/hazy sky",
+      "state": "static, distant background",
+      "confidence": 0.75,
+      "regions": [
+        {"frame_id": 4, "t_s": 0.1333, "bbox": [0.0, 0.0, 1.0, 0.05]},
+        {"frame_id": 33, "t_s": 1.1, "bbox": [0.0, 0.0, 1.0, 0.05]},
+        {"frame_id": 62, "t_s": 2.0667, "bbox": [0.0, 0.0, 1.0, 0.05]},
+        {"frame_id": 91, "t_s": 3.0333, "bbox": [0.0, 0.0, 1.0, 0.05]},
+        {"frame_id": 120, "t_s": 4.0, "bbox": [0.0, 0.0, 1.0, 0.05]},
+        {"frame_id": 149, "t_s": 4.9667, "bbox": [0.0, 0.0, 1.0, 0.05]},
+        {"frame_id": 178, "t_s": 5.9333, "bbox": [0.0, 0.0, 1.0, 0.05]},
+        {"frame_id": 207, "t_s": 6.9, "bbox": [0.0, 0.0, 1.0, 0.05]},
+        {"frame_id": 236, "t_s": 7.8667, "bbox": [0.0, 0.0, 1.0, 0.05]}
+      ]
+    }
+  ],
+  "spatial_relations": [
+    {"subject": "crane-1", "object": "crane-2", "relation": "beside", "frame_id": 4, "confidence": 0.85, "note": "relative positions consistent throughout the window"},
+    {"subject": "excavator-1", "object": "truck-1", "relation": "beside", "frame_id": 4, "confidence": 0.9, "note": "excavator sits to the left of the mixer truck"},
+    {"subject": "worker-2", "object": "worker-1", "relation": "beside", "frame_id": 4, "confidence": 0.75},
+    {"subject": "worker-1", "object": "container-1", "relation": "adjacent", "frame_id": 4, "confidence": 0.8},
+    {"subject": "worker-3", "object": "rebar-cage-1", "relation": "adjacent", "frame_id": 4, "confidence": 0.5},
+    {"subject": "rebar-cage-1", "object": "tunnel-1", "relation": "adjacent", "frame_id": 4, "confidence": 0.6},
+    {"subject": "sign-1", "object": "tunnel-1", "relation": "adjacent", "frame_id": 4, "confidence": 0.55},
+    {"subject": "truck-1", "object": "hoarding-1", "relation": "adjacent", "frame_id": 4, "confidence": 0.6},
+    {"subject": "hoarding-1", "object": "crane-1", "relation": "adjacent", "frame_id": 4, "confidence": 0.55}
+  ],
+  "confidence": 0.8,
+  "notes": "This window is visually static: camera viewpoint, vehicle/crane positions, and worker locations show no clearly discernible change across the 9 sampled frames (0.13s-7.87s), so no discrete lifting/digging/pouring actions could be confirmed and no possession/operator relations could be established (cab interiors of the excavator, cranes, and truck are not clearly resolvable through the windows at this resolution) — both fields are therefore omitted rather than guessed. Both crane booms exit the top edge of the frame, so boom tips, hooks, and any potential suspended load are outside the visible frame and cannot be confirmed present or absent. The concrete mixer drum's chevron logo does not show a clearly discernible rotation between frames. worker-3 and signage-2 are small, distant, and partially occluded/cropped, lowering their confidence. A burned-in CCTV timestamp/camera-ID overlay is visible in the top corners of every frame, but its exact digits are not reliably legible and it is not treated as a scene entity. The excavator's stick/bucket is not visible within the frame in any sampled image."
+}

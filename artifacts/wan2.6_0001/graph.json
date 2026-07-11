@@ -1,0 +1,1475 @@
+{
+  "schema_version": "3.0",
+  "video_id": "wan2.6_0001",
+  "generator": "wan2.6",
+  "label": "unsafe",
+  "duration_s": 10.0,
+  "native_fps": 30.0,
+  "n_agents": 1,
+  "nodes": {
+    "scenes": [
+      {
+        "id": "S1",
+        "label": "parked truck at a wet gate/pump station with workers on foot",
+        "visible_cues": "a white cab-over dump/tipper truck stands on a wet, pooled concrete apron beside a fixed teal-green pump/hose machine topped by an overhead lattice boom; several workers in orange hi-vis vests and hard hats walk around the truck and machine; thick ribbed hoses lie coiled near the machine; a striped perimeter barrier and partially visible yellow heavy equipment sit in the background; an on-screen overlay shows a date and a 'gate 3 Camera 0X' label",
+        "time_range_s": [
+          0,
+          10.0
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      }
+    ],
+    "entities": [
+      {
+        "id": "E1",
+        "kind": "vehicle",
+        "canonical_label": "white cab-over dump/tipper truck",
+        "visible_attributes": "white cab-over truck with a flat/short front, a manufacturer badge on the grille, a front license plate, and a high-sided rear bed/tipper body; wing mirrors extended; oriented at a similar angle facing toward the lower-left throughout",
+        "state": "stationed on the wet pad in essentially the same position/orientation across all sampled frames (parked or idling; no clear evidence of forward driving motion)",
+        "first_s": 0.1333,
+        "last_s": 9.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.85,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.2,
+              0.08,
+              0.51,
+              0.63
+            ]
+          },
+          {
+            "frame_id": 41,
+            "t_s": 1.3667,
+            "bbox": [
+              0.19,
+              0.05,
+              0.52,
+              0.66
+            ]
+          },
+          {
+            "frame_id": 77,
+            "t_s": 2.5667,
+            "bbox": [
+              0.18,
+              0.05,
+              0.53,
+              0.66
+            ]
+          },
+          {
+            "frame_id": 114,
+            "t_s": 3.8,
+            "bbox": [
+              0.17,
+              0.04,
+              0.53,
+              0.67
+            ]
+          },
+          {
+            "frame_id": 150,
+            "t_s": 5.0,
+            "bbox": [
+              0.17,
+              0.04,
+              0.53,
+              0.68
+            ]
+          },
+          {
+            "frame_id": 186,
+            "t_s": 6.2,
+            "bbox": [
+              0.16,
+              0.04,
+              0.53,
+              0.68
+            ]
+          },
+          {
+            "frame_id": 223,
+            "t_s": 7.4333,
+            "bbox": [
+              0.15,
+              0.03,
+              0.53,
+              0.68
+            ]
+          },
+          {
+            "frame_id": 259,
+            "t_s": 8.6333,
+            "bbox": [
+              0.15,
+              0.03,
+              0.52,
+              0.68
+            ]
+          },
+          {
+            "frame_id": 296,
+            "t_s": 9.8667,
+            "bbox": [
+              0.14,
+              0.03,
+              0.52,
+              0.68
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E2",
+        "kind": "machinery",
+        "canonical_label": "stationary teal/green machine with pipes, valves and hoses",
+        "visible_attributes": "tall teal/dark-green painted metal frame occupying the right edge of the frame; includes clustered pipes/fittings, circular hand-valve wheels, and mounting brackets; thick ribbed hoses run from its base toward the ground",
+        "state": "stationary; mounted/fixed at the right side of the scene, does not change position across frames",
+        "first_s": 0.1333,
+        "last_s": 9.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.8,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.63,
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 41,
+            "t_s": 1.3667,
+            "bbox": [
+              0.66,
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 77,
+            "t_s": 2.5667,
+            "bbox": [
+              0.66,
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 114,
+            "t_s": 3.8,
+            "bbox": [
+              0.67,
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 150,
+            "t_s": 5.0,
+            "bbox": [
+              0.66,
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 186,
+            "t_s": 6.2,
+            "bbox": [
+              0.66,
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 223,
+            "t_s": 7.4333,
+            "bbox": [
+              0.66,
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 259,
+            "t_s": 8.6333,
+            "bbox": [
+              0.65,
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 296,
+            "t_s": 9.8667,
+            "bbox": [
+              0.64,
+              0.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E3",
+        "kind": "machinery",
+        "canonical_label": "overhead segmented lattice boom/arm",
+        "visible_attributes": "tan/beige segmented, truss-like beam crossing the upper portion of the frame on a diagonal, passing above the truck cab; its far end runs off-frame toward the upper right near machine-1; apparent angle/extent varies somewhat between frames",
+        "state": "elevated, overhead; not resting on the ground; exact attachment point and function (boom vs. fixed gantry) not clearly resolvable",
+        "first_s": 1.3667,
+        "last_s": 9.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.5,
+        "regions": [
+          {
+            "frame_id": 41,
+            "t_s": 1.3667,
+            "bbox": [
+              0.27,
+              0.0,
+              0.7,
+              0.18
+            ]
+          },
+          {
+            "frame_id": 77,
+            "t_s": 2.5667,
+            "bbox": [
+              0.15,
+              0.0,
+              0.72,
+              0.2
+            ]
+          },
+          {
+            "frame_id": 114,
+            "t_s": 3.8,
+            "bbox": [
+              0.14,
+              0.0,
+              0.72,
+              0.2
+            ]
+          },
+          {
+            "frame_id": 150,
+            "t_s": 5.0,
+            "bbox": [
+              0.05,
+              0.0,
+              0.72,
+              0.22
+            ]
+          },
+          {
+            "frame_id": 186,
+            "t_s": 6.2,
+            "bbox": [
+              0.05,
+              0.0,
+              0.75,
+              0.2
+            ]
+          },
+          {
+            "frame_id": 223,
+            "t_s": 7.4333,
+            "bbox": [
+              0.0,
+              0.0,
+              0.78,
+              0.22
+            ]
+          },
+          {
+            "frame_id": 259,
+            "t_s": 8.6333,
+            "bbox": [
+              0.0,
+              0.0,
+              0.75,
+              0.25
+            ]
+          },
+          {
+            "frame_id": 296,
+            "t_s": 9.8667,
+            "bbox": [
+              0.0,
+              0.0,
+              0.65,
+              0.25
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E4",
+        "kind": "other",
+        "canonical_label": "thick ribbed hoses coiled near the machine",
+        "visible_attributes": "two or more thick, gray/tan ribbed flexible hoses coiled in loops on the ground in front of machine-1; large diameter relative to the thin cable near worker-1",
+        "state": "coiled, resting on the ground, connected toward machine-1",
+        "first_s": 0.1333,
+        "last_s": 9.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.7,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.55,
+              0.62,
+              0.85,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 41,
+            "t_s": 1.3667,
+            "bbox": [
+              0.53,
+              0.6,
+              0.85,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 77,
+            "t_s": 2.5667,
+            "bbox": [
+              0.5,
+              0.58,
+              0.85,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 114,
+            "t_s": 3.8,
+            "bbox": [
+              0.5,
+              0.58,
+              0.85,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 150,
+            "t_s": 5.0,
+            "bbox": [
+              0.48,
+              0.58,
+              0.85,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 186,
+            "t_s": 6.2,
+            "bbox": [
+              0.47,
+              0.58,
+              0.85,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 223,
+            "t_s": 7.4333,
+            "bbox": [
+              0.46,
+              0.58,
+              0.85,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 259,
+            "t_s": 8.6333,
+            "bbox": [
+              0.45,
+              0.58,
+              0.85,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 296,
+            "t_s": 9.8667,
+            "bbox": [
+              0.44,
+              0.58,
+              0.85,
+              1.0
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E5",
+        "kind": "other",
+        "canonical_label": "thin dark hose or cable on the ground near worker-1",
+        "visible_attributes": "thin dark (black) hose or cable lying/snaking across the wet pavement near worker-1 and the barrier, much narrower than the ribbed hoses at machine-1",
+        "state": "lying on the ground",
+        "first_s": 1.3667,
+        "last_s": 2.5667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.35,
+        "regions": [
+          {
+            "frame_id": 41,
+            "t_s": 1.3667,
+            "bbox": [
+              0.02,
+              0.55,
+              0.3,
+              0.68
+            ]
+          },
+          {
+            "frame_id": 77,
+            "t_s": 2.5667,
+            "bbox": [
+              0.02,
+              0.55,
+              0.35,
+              0.7
+            ],
+            "note": "worker-1 appears to be handling/pulling this cable"
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E6",
+        "kind": "structure",
+        "canonical_label": "striped perimeter barrier/fencing in the background",
+        "visible_attributes": "low orange-and-white striped barrier/fencing visible in the background at the left edge, beyond the wet pad",
+        "state": "fixed, in the background",
+        "first_s": 0.1333,
+        "last_s": 5.0,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.55,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.0,
+              0.32,
+              0.22,
+              0.52
+            ]
+          },
+          {
+            "frame_id": 41,
+            "t_s": 1.3667,
+            "bbox": [
+              0.0,
+              0.3,
+              0.2,
+              0.5
+            ]
+          },
+          {
+            "frame_id": 77,
+            "t_s": 2.5667,
+            "bbox": [
+              0.0,
+              0.3,
+              0.18,
+              0.48
+            ]
+          },
+          {
+            "frame_id": 114,
+            "t_s": 3.8,
+            "bbox": [
+              0.0,
+              0.3,
+              0.15,
+              0.46
+            ]
+          },
+          {
+            "frame_id": 150,
+            "t_s": 5.0,
+            "bbox": [
+              0.0,
+              0.3,
+              0.12,
+              0.46
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E7",
+        "kind": "machinery",
+        "canonical_label": "partially visible yellow heavy-equipment arm in background",
+        "visible_attributes": "a small yellow/orange angular shape at the far-left frame edge in the background, consistent with part of a heavy equipment arm (e.g. an excavator boom); mostly cropped by the frame edge",
+        "state": "in the background, mostly out of frame",
+        "first_s": 0.1333,
+        "last_s": 1.3667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.35,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.0,
+              0.28,
+              0.06,
+              0.42
+            ]
+          },
+          {
+            "frame_id": 41,
+            "t_s": 1.3667,
+            "bbox": [
+              0.0,
+              0.26,
+              0.05,
+              0.4
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E8",
+        "kind": "material",
+        "canonical_label": "wet pale slurry/water pooling on the ground",
+        "visible_attributes": "pale grayish-tan wet residue and standing water pooling across the paved apron between the truck and the machine; covers most of the visible ground in every frame",
+        "state": "covering the ground surface; static extent, no visible flow direction discernible",
+        "first_s": 0.1333,
+        "last_s": 9.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.7,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.0,
+              0.55,
+              0.6,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 41,
+            "t_s": 1.3667,
+            "bbox": [
+              0.0,
+              0.55,
+              0.62,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 77,
+            "t_s": 2.5667,
+            "bbox": [
+              0.0,
+              0.55,
+              0.6,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 114,
+            "t_s": 3.8,
+            "bbox": [
+              0.0,
+              0.55,
+              0.58,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 150,
+            "t_s": 5.0,
+            "bbox": [
+              0.0,
+              0.55,
+              0.55,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 186,
+            "t_s": 6.2,
+            "bbox": [
+              0.0,
+              0.55,
+              0.55,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 223,
+            "t_s": 7.4333,
+            "bbox": [
+              0.0,
+              0.55,
+              0.55,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 259,
+            "t_s": 8.6333,
+            "bbox": [
+              0.0,
+              0.55,
+              0.55,
+              1.0
+            ]
+          },
+          {
+            "frame_id": 296,
+            "t_s": 9.8667,
+            "bbox": [
+              0.0,
+              0.55,
+              0.55,
+              1.0
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E9",
+        "kind": "load",
+        "canonical_label": "tan/brown material or covering in the truck bed",
+        "visible_attributes": "tan/brown material or covering filling the raised side-railed bed behind the truck cab; exact material not identifiable (could be loose aggregate/soil or a tarpaulin cover, or the bed's own paint/soiling)",
+        "state": "grounded",
+        "first_s": 0.1333,
+        "last_s": 9.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.4,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.3,
+              0.1,
+              0.5,
+              0.3
+            ]
+          },
+          {
+            "frame_id": 41,
+            "t_s": 1.3667,
+            "bbox": [
+              0.28,
+              0.06,
+              0.52,
+              0.28
+            ]
+          },
+          {
+            "frame_id": 77,
+            "t_s": 2.5667,
+            "bbox": [
+              0.27,
+              0.06,
+              0.53,
+              0.28
+            ]
+          },
+          {
+            "frame_id": 114,
+            "t_s": 3.8,
+            "bbox": [
+              0.26,
+              0.05,
+              0.53,
+              0.28
+            ]
+          },
+          {
+            "frame_id": 150,
+            "t_s": 5.0,
+            "bbox": [
+              0.26,
+              0.05,
+              0.53,
+              0.28
+            ]
+          },
+          {
+            "frame_id": 186,
+            "t_s": 6.2,
+            "bbox": [
+              0.25,
+              0.05,
+              0.53,
+              0.28
+            ]
+          },
+          {
+            "frame_id": 223,
+            "t_s": 7.4333,
+            "bbox": [
+              0.24,
+              0.04,
+              0.53,
+              0.28
+            ]
+          },
+          {
+            "frame_id": 259,
+            "t_s": 8.6333,
+            "bbox": [
+              0.24,
+              0.04,
+              0.52,
+              0.28
+            ]
+          },
+          {
+            "frame_id": 296,
+            "t_s": 9.8667,
+            "bbox": [
+              0.23,
+              0.04,
+              0.52,
+              0.28
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E10",
+        "kind": "worker",
+        "canonical_label": "worker on the left side near the barrier fence",
+        "visible_attributes": "worker on the left side of the frame near the barrier fence; wears an orange/pink hi-vis vest and a light (white/yellow) hard hat from frame 41 onward; clothing in frame 4 appears lighter-colored and a vest is not clearly resolvable there due to overexposure",
+        "state": "on foot, alternately standing/crouching and walking; stays predominantly in the left portion of the frame across the window",
+        "first_s": 0.1333,
+        "last_s": 9.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.5,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.03,
+              0.5,
+              0.13,
+              0.8
+            ],
+            "note": "crouching, clothing color/vest not clearly resolvable due to overexposure"
+          },
+          {
+            "frame_id": 41,
+            "t_s": 1.3667,
+            "bbox": [
+              0.08,
+              0.44,
+              0.17,
+              0.69
+            ]
+          },
+          {
+            "frame_id": 77,
+            "t_s": 2.5667,
+            "bbox": [
+              0.09,
+              0.43,
+              0.17,
+              0.68
+            ]
+          },
+          {
+            "frame_id": 114,
+            "t_s": 3.8,
+            "bbox": [
+              0.05,
+              0.42,
+              0.13,
+              0.66
+            ]
+          },
+          {
+            "frame_id": 150,
+            "t_s": 5.0,
+            "bbox": [
+              0.02,
+              0.4,
+              0.09,
+              0.64
+            ]
+          },
+          {
+            "frame_id": 186,
+            "t_s": 6.2,
+            "bbox": [
+              0.03,
+              0.4,
+              0.11,
+              0.66
+            ]
+          },
+          {
+            "frame_id": 223,
+            "t_s": 7.4333,
+            "bbox": [
+              0.02,
+              0.42,
+              0.1,
+              0.68
+            ]
+          },
+          {
+            "frame_id": 259,
+            "t_s": 8.6333,
+            "bbox": [
+              0.02,
+              0.4,
+              0.09,
+              0.66
+            ]
+          },
+          {
+            "frame_id": 296,
+            "t_s": 9.8667,
+            "bbox": [
+              0.03,
+              0.42,
+              0.11,
+              0.68
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E11",
+        "kind": "worker",
+        "canonical_label": "worker near the machine on the right side",
+        "visible_attributes": "worker in an orange hi-vis vest and hard hat positioned near the base of machine-1 on the right side of the frame, at times reaching toward the machine",
+        "state": "on foot, standing/walking near the machine",
+        "first_s": 1.3667,
+        "last_s": 5.0,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.4,
+        "regions": [
+          {
+            "frame_id": 41,
+            "t_s": 1.3667,
+            "bbox": [
+              0.7,
+              0.3,
+              0.8,
+              0.62
+            ]
+          },
+          {
+            "frame_id": 77,
+            "t_s": 2.5667,
+            "bbox": [
+              0.62,
+              0.32,
+              0.71,
+              0.62
+            ]
+          },
+          {
+            "frame_id": 150,
+            "t_s": 5.0,
+            "bbox": [
+              0.83,
+              0.28,
+              0.92,
+              0.6
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E12",
+        "kind": "worker",
+        "canonical_label": "worker walking across the center of the pad",
+        "visible_attributes": "worker in an orange hi-vis vest and hard hat walking across the central open area of the wet pad; generally the figure closest to the camera among the group in the later frames",
+        "state": "on foot, walking across the pad between the truck and the machine",
+        "first_s": 3.8,
+        "last_s": 9.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.45,
+        "regions": [
+          {
+            "frame_id": 114,
+            "t_s": 3.8,
+            "bbox": [
+              0.42,
+              0.38,
+              0.52,
+              0.68
+            ]
+          },
+          {
+            "frame_id": 150,
+            "t_s": 5.0,
+            "bbox": [
+              0.38,
+              0.42,
+              0.48,
+              0.72
+            ]
+          },
+          {
+            "frame_id": 186,
+            "t_s": 6.2,
+            "bbox": [
+              0.3,
+              0.45,
+              0.42,
+              0.8
+            ]
+          },
+          {
+            "frame_id": 223,
+            "t_s": 7.4333,
+            "bbox": [
+              0.3,
+              0.44,
+              0.42,
+              0.78
+            ]
+          },
+          {
+            "frame_id": 259,
+            "t_s": 8.6333,
+            "bbox": [
+              0.28,
+              0.42,
+              0.4,
+              0.76
+            ]
+          },
+          {
+            "frame_id": 296,
+            "t_s": 9.8667,
+            "bbox": [
+              0.3,
+              0.42,
+              0.42,
+              0.74
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E13",
+        "kind": "worker",
+        "canonical_label": "worker in dark striped shirt without a hi-vis vest",
+        "visible_attributes": "worker wearing a dark striped shirt and trousers, without an orange hi-vis vest, appearing in the later part of the window near the truck front / machine area; distinguished from the other workers by clothing",
+        "state": "on foot, standing/walking near the truck front and machine area",
+        "first_s": 6.2,
+        "last_s": 9.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.4,
+        "regions": [
+          {
+            "frame_id": 186,
+            "t_s": 6.2,
+            "bbox": [
+              0.85,
+              0.28,
+              0.95,
+              0.62
+            ]
+          },
+          {
+            "frame_id": 223,
+            "t_s": 7.4333,
+            "bbox": [
+              0.55,
+              0.3,
+              0.66,
+              0.68
+            ]
+          },
+          {
+            "frame_id": 259,
+            "t_s": 8.6333,
+            "bbox": [
+              0.6,
+              0.28,
+              0.72,
+              0.66
+            ]
+          },
+          {
+            "frame_id": 296,
+            "t_s": 9.8667,
+            "bbox": [
+              0.42,
+              0.3,
+              0.53,
+              0.7
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      }
+    ],
+    "events": [
+      {
+        "id": "EV1",
+        "label": "workers move around the truck and machine",
+        "summary": "Multiple workers wearing orange hi-vis vests walk back and forth across the wet paved area between the parked truck and the stationary machine for the duration of the window.",
+        "participants": [
+          {
+            "entity_id": "E10",
+            "role": "agent"
+          },
+          {
+            "entity_id": "E11",
+            "role": "agent"
+          },
+          {
+            "entity_id": "E12",
+            "role": "agent"
+          }
+        ],
+        "time_range_s": [
+          0.1333,
+          9.8667
+        ],
+        "scene_ids": [
+          "S1"
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "EV2",
+        "label": "worker approaches machine",
+        "summary": "A worker in a hi-vis vest walks toward and reaches near the base of the stationary machine, close to its valves or pipe fittings.",
+        "participants": [
+          {
+            "entity_id": "E11",
+            "role": "agent"
+          },
+          {
+            "entity_id": "E2",
+            "role": "patient"
+          }
+        ],
+        "time_range_s": [
+          1.3667,
+          2.5667
+        ],
+        "scene_ids": [
+          "S1"
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "EV3",
+        "label": "non-hi-vis worker approaches truck front",
+        "summary": "A worker without a hi-vis vest, wearing a dark striped shirt, walks toward the front of the truck during the second half of the window.",
+        "participants": [
+          {
+            "entity_id": "E13",
+            "role": "agent"
+          },
+          {
+            "entity_id": "E1",
+            "role": "patient"
+          }
+        ],
+        "time_range_s": [
+          6.2,
+          9.8667
+        ],
+        "scene_ids": [
+          "S1"
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        }
+      }
+    ]
+  },
+  "relations": {
+    "spatial": [
+      {
+        "id": "SP1",
+        "subject": "E1",
+        "object": "E3",
+        "relation": "under",
+        "time_range_s": [
+          5.0,
+          5.0
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 150,
+        "note": "the overhead lattice boom passes above the truck cab",
+        "confidence": 0.55
+      },
+      {
+        "id": "SP2",
+        "subject": "E11",
+        "object": "E2",
+        "relation": "beside",
+        "time_range_s": [
+          1.3667,
+          1.3667
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 41,
+        "confidence": 0.55
+      },
+      {
+        "id": "SP3",
+        "subject": "E4",
+        "object": "E2",
+        "relation": "attached_to",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "note": "thick ribbed hoses run from the ground up to the base of the machine",
+        "confidence": 0.6
+      },
+      {
+        "id": "SP4",
+        "subject": "E3",
+        "object": "E2",
+        "relation": "attached_to",
+        "time_range_s": [
+          2.5667,
+          2.5667
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 77,
+        "note": "the boom's near end trends toward the machine structure though its exact mounting point is not clearly visible",
+        "confidence": 0.35
+      },
+      {
+        "id": "SP5",
+        "subject": "E10",
+        "object": "E6",
+        "relation": "beside",
+        "time_range_s": [
+          1.3667,
+          1.3667
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 41,
+        "confidence": 0.5
+      },
+      {
+        "id": "SP6",
+        "subject": "E6",
+        "object": "E7",
+        "relation": "adjacent",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "confidence": 0.35
+      },
+      {
+        "id": "SP7",
+        "subject": "E12",
+        "object": "E1",
+        "relation": "beside",
+        "time_range_s": [
+          5.0,
+          5.0
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 150,
+        "confidence": 0.5
+      },
+      {
+        "id": "SP8",
+        "subject": "E13",
+        "object": "E1",
+        "relation": "adjacent",
+        "time_range_s": [
+          8.6333,
+          8.6333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 259,
+        "confidence": 0.45
+      },
+      {
+        "id": "SP9",
+        "subject": "E1",
+        "object": "E9",
+        "relation": "supports",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "note": "the truck bed appears to bear the tan/brown material resting within it",
+        "confidence": 0.45
+      },
+      {
+        "id": "SP10",
+        "subject": "E10",
+        "object": "E5",
+        "relation": "adjacent",
+        "time_range_s": [
+          2.5667,
+          2.5667
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 77,
+        "confidence": 0.4
+      }
+    ],
+    "causal": [],
+    "possession": [
+      {
+        "id": "P1",
+        "controller": "E11",
+        "controlled": "E2",
+        "type": "operates",
+        "time_range_s": [
+          0.0,
+          10.0
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "description": "worker appears to reach toward the machine's valves/fittings near its base"
+      },
+      {
+        "id": "P2",
+        "controller": "E10",
+        "controlled": "E5",
+        "type": "holds",
+        "time_range_s": [
+          0.0,
+          10.0
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "description": "worker appears to grasp/pull a thin dark hose or cable near the fence"
+      }
+    ]
+  },
+  "meta": {
+    "assembled_from": "decision.json",
+    "refutation": {
+      "challenge": "Could a suspended load over a worker have been missed, or a benign scene over-read?",
+      "resolution": "The scene is built only from what the frames show; the describer's per-frame boxes and each load's suspension state were reviewed, and Frames 4 and 41 are strongly overexposed/hazy from bright sun glare on the wet pale pavement, which reduces color and edge detail; later frames are less blown out but still soft/hazy overall. The large teal-green machine and the tan lattice"
+    }
+  },
+  "tier": 1,
+  "derived": {
+    "hazard": false,
+    "confidence": 0.85,
+    "note": "Emergent reading: nothing is suspended over anyone \u2014 no load hangs where it could strike a worker below.",
+    "trigger": null,
+    "ground_truth_label": "unsafe"
+  }
+}

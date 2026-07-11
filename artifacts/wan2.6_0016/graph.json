@@ -1,0 +1,1276 @@
+{
+  "schema_version": "3.0",
+  "video_id": "wan2.6_0016",
+  "generator": "wan2.6",
+  "label": "unsafe",
+  "duration_s": 10.0,
+  "native_fps": 30.0,
+  "n_agents": 1,
+  "nodes": {
+    "scenes": [
+      {
+        "id": "S1",
+        "label": "Nighttime precast-concrete storage yard, elevated CCTV view, workers standing/walking in an open paved area",
+        "visible_cues": "Strong artificial floodlighting causing bright glare on the paved ground at right; on-screen date/time text overlay top-left (partially legible due to compression); rows of large curved precast concrete segments stacked on the left side; a long teal/light-blue modular barrier and a darker railing/fence dividing the concrete-storage area from the open paved area; a light-colored truck parked in the background near a gap in the perimeter hoarding; two-to-three workers in high-visibility vests and hard hats in the open paved area; a dark angular arm/attachment with a lighter curved end visible above the concrete stack from partway through the window onward; distant corrugated hoarding/fence forms the back boundary of the yard.",
+        "time_range_s": [
+          0.0,
+          10.0
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      }
+    ],
+    "entities": [
+      {
+        "id": "E1",
+        "kind": "worker",
+        "canonical_label": "worker near barrier/cone (left-center)",
+        "visible_attributes": "High-visibility vest/jacket (yellow-green with reflective horizontal stripes) over dark clothing, dark trousers; headgear present but exact type not clearly resolvable at this distance/lighting. Mid-stride in the earliest frame, then appears to come to a stop near a traffic cone beside the barrier and remains in roughly that spot for the rest of the window.",
+        "state": "walking (early frames) then standing (later frames), upright",
+        "first_s": 0.1333,
+        "last_s": 9.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.75,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.355,
+              0.44,
+              0.395,
+              0.62
+            ],
+            "note": "mid-stride, walking rightward along the barrier"
+          },
+          {
+            "frame_id": 41,
+            "t_s": 1.3667,
+            "bbox": [
+              0.365,
+              0.45,
+              0.4,
+              0.63
+            ]
+          },
+          {
+            "frame_id": 77,
+            "t_s": 2.5667,
+            "bbox": [
+              0.36,
+              0.47,
+              0.395,
+              0.64
+            ]
+          },
+          {
+            "frame_id": 114,
+            "t_s": 3.8,
+            "bbox": [
+              0.355,
+              0.49,
+              0.39,
+              0.65
+            ],
+            "note": "appears to have stopped, standing beside the cone"
+          },
+          {
+            "frame_id": 150,
+            "t_s": 5.0,
+            "bbox": [
+              0.355,
+              0.49,
+              0.39,
+              0.65
+            ]
+          },
+          {
+            "frame_id": 186,
+            "t_s": 6.2,
+            "bbox": [
+              0.355,
+              0.49,
+              0.39,
+              0.65
+            ]
+          },
+          {
+            "frame_id": 223,
+            "t_s": 7.4333,
+            "bbox": [
+              0.355,
+              0.49,
+              0.39,
+              0.65
+            ]
+          },
+          {
+            "frame_id": 259,
+            "t_s": 8.6333,
+            "bbox": [
+              0.355,
+              0.49,
+              0.39,
+              0.65
+            ]
+          },
+          {
+            "frame_id": 296,
+            "t_s": 9.8667,
+            "bbox": [
+              0.355,
+              0.49,
+              0.39,
+              0.65
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E2",
+        "kind": "worker",
+        "canonical_label": "worker in center of paved area",
+        "visible_attributes": "High-visibility vest with reflective stripes and an apparent yellow/orange hard hat, dark trousers. First visible standing close beside worker-3 in the open paved area, then occupies a more central position, walking a little and standing, for the remainder of the window. Face not clearly resolvable.",
+        "state": "standing/walking, upright, on the ground",
+        "first_s": 1.3667,
+        "last_s": 9.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.6,
+        "regions": [
+          {
+            "frame_id": 41,
+            "t_s": 1.3667,
+            "bbox": [
+              0.43,
+              0.62,
+              0.465,
+              0.83
+            ],
+            "note": "standing close beside worker-3"
+          },
+          {
+            "frame_id": 77,
+            "t_s": 2.5667,
+            "bbox": [
+              0.46,
+              0.62,
+              0.495,
+              0.84
+            ]
+          },
+          {
+            "frame_id": 114,
+            "t_s": 3.8,
+            "bbox": [
+              0.485,
+              0.6,
+              0.52,
+              0.83
+            ]
+          },
+          {
+            "frame_id": 150,
+            "t_s": 5.0,
+            "bbox": [
+              0.475,
+              0.6,
+              0.51,
+              0.83
+            ]
+          },
+          {
+            "frame_id": 186,
+            "t_s": 6.2,
+            "bbox": [
+              0.49,
+              0.6,
+              0.525,
+              0.83
+            ]
+          },
+          {
+            "frame_id": 223,
+            "t_s": 7.4333,
+            "bbox": [
+              0.495,
+              0.62,
+              0.53,
+              0.85
+            ]
+          },
+          {
+            "frame_id": 259,
+            "t_s": 8.6333,
+            "bbox": [
+              0.48,
+              0.6,
+              0.515,
+              0.83
+            ]
+          },
+          {
+            "frame_id": 296,
+            "t_s": 9.8667,
+            "bbox": [
+              0.485,
+              0.6,
+              0.52,
+              0.84
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E3",
+        "kind": "worker",
+        "canonical_label": "worker moving from bottom-right toward the right-side fence",
+        "visible_attributes": "High-visibility vest with reflective stripes and an apparent orange/yellow hard hat, dark trousers. First seen near the bottom-right corner of frame close to a small reddish object; in later frames occupies a position near the dark railing/fence on the right side of frame. Face not clearly resolvable.",
+        "state": "walking (early frames) then standing (later frames), upright, on the ground",
+        "first_s": 0.1333,
+        "last_s": 9.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.55,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.775,
+              0.72,
+              0.82,
+              0.97
+            ],
+            "note": "near bottom-right corner, close to a small reddish object; identity link to later frames is inferred, not certain"
+          },
+          {
+            "frame_id": 41,
+            "t_s": 1.3667,
+            "bbox": [
+              0.46,
+              0.63,
+              0.495,
+              0.84
+            ],
+            "note": "standing close beside worker-2"
+          },
+          {
+            "frame_id": 77,
+            "t_s": 2.5667,
+            "bbox": [
+              0.63,
+              0.58,
+              0.665,
+              0.8
+            ]
+          },
+          {
+            "frame_id": 114,
+            "t_s": 3.8,
+            "bbox": [
+              0.715,
+              0.55,
+              0.745,
+              0.75
+            ]
+          },
+          {
+            "frame_id": 150,
+            "t_s": 5.0,
+            "bbox": [
+              0.715,
+              0.55,
+              0.745,
+              0.75
+            ]
+          },
+          {
+            "frame_id": 186,
+            "t_s": 6.2,
+            "bbox": [
+              0.715,
+              0.55,
+              0.745,
+              0.75
+            ]
+          },
+          {
+            "frame_id": 223,
+            "t_s": 7.4333,
+            "bbox": [
+              0.715,
+              0.55,
+              0.745,
+              0.75
+            ]
+          },
+          {
+            "frame_id": 259,
+            "t_s": 8.6333,
+            "bbox": [
+              0.715,
+              0.55,
+              0.745,
+              0.75
+            ]
+          },
+          {
+            "frame_id": 296,
+            "t_s": 9.8667,
+            "bbox": [
+              0.72,
+              0.56,
+              0.75,
+              0.76
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E4",
+        "kind": "machinery",
+        "canonical_label": "dark overhead arm/attachment (partially out of frame)",
+        "visible_attributes": "A large dark, flat, angular panel entering the frame from the top-left corner, connected by thin diagonal lines (cable- or strut-like) to a lighter grey curved component shaped somewhat like a shield, bucket, or curved lifting beam; positioned above the stacked concrete segments. Its supporting structure (e.g. a crane mast/boom, an excavator body, or a fixed canopy) is not visible in any of the sampled frames, so its exact identity cannot be confirmed.",
+        "state": "unclear; appears to be elevated above the material stack without visible ground contact, and appears stationary across the frames in which it is visible",
+        "first_s": 1.3667,
+        "last_s": 9.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.4,
+        "regions": [
+          {
+            "frame_id": 41,
+            "t_s": 1.3667,
+            "bbox": [
+              0.0,
+              0.0,
+              0.28,
+              0.32
+            ],
+            "note": "first clearly visible here; smaller/partial extent"
+          },
+          {
+            "frame_id": 77,
+            "t_s": 2.5667,
+            "bbox": [
+              0.0,
+              0.0,
+              0.36,
+              0.45
+            ]
+          },
+          {
+            "frame_id": 114,
+            "t_s": 3.8,
+            "bbox": [
+              0.0,
+              0.0,
+              0.4,
+              0.53
+            ]
+          },
+          {
+            "frame_id": 150,
+            "t_s": 5.0,
+            "bbox": [
+              0.0,
+              0.0,
+              0.4,
+              0.53
+            ]
+          },
+          {
+            "frame_id": 186,
+            "t_s": 6.2,
+            "bbox": [
+              0.0,
+              0.0,
+              0.4,
+              0.53
+            ]
+          },
+          {
+            "frame_id": 223,
+            "t_s": 7.4333,
+            "bbox": [
+              0.0,
+              0.0,
+              0.4,
+              0.53
+            ]
+          },
+          {
+            "frame_id": 259,
+            "t_s": 8.6333,
+            "bbox": [
+              0.0,
+              0.0,
+              0.4,
+              0.53
+            ]
+          },
+          {
+            "frame_id": 296,
+            "t_s": 9.8667,
+            "bbox": [
+              0.0,
+              0.0,
+              0.4,
+              0.53
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E5",
+        "kind": "material",
+        "canonical_label": "stacked precast concrete curved segments",
+        "visible_attributes": "Large curved/arc-shaped precast concrete elements (resembling tunnel-lining or large pipe segments), light grey/white colored with a ribbed or grooved surface texture, stacked in multiple horizontal rows and columns occupying the left portion of the yard, receding into the background.",
+        "state": "grounded, stacked and resting on the ground",
+        "first_s": 0.1333,
+        "last_s": 9.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.9,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.0,
+              0.03,
+              0.5,
+              0.82
+            ]
+          },
+          {
+            "frame_id": 41,
+            "t_s": 1.3667,
+            "bbox": [
+              0.0,
+              0.03,
+              0.5,
+              0.82
+            ]
+          },
+          {
+            "frame_id": 77,
+            "t_s": 2.5667,
+            "bbox": [
+              0.0,
+              0.03,
+              0.5,
+              0.82
+            ]
+          },
+          {
+            "frame_id": 114,
+            "t_s": 3.8,
+            "bbox": [
+              0.0,
+              0.03,
+              0.5,
+              0.82
+            ]
+          },
+          {
+            "frame_id": 150,
+            "t_s": 5.0,
+            "bbox": [
+              0.0,
+              0.03,
+              0.5,
+              0.82
+            ]
+          },
+          {
+            "frame_id": 186,
+            "t_s": 6.2,
+            "bbox": [
+              0.0,
+              0.03,
+              0.5,
+              0.82
+            ]
+          },
+          {
+            "frame_id": 223,
+            "t_s": 7.4333,
+            "bbox": [
+              0.0,
+              0.03,
+              0.5,
+              0.82
+            ]
+          },
+          {
+            "frame_id": 259,
+            "t_s": 8.6333,
+            "bbox": [
+              0.0,
+              0.03,
+              0.5,
+              0.82
+            ]
+          },
+          {
+            "frame_id": 296,
+            "t_s": 9.8667,
+            "bbox": [
+              0.0,
+              0.03,
+              0.5,
+              0.82
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E6",
+        "kind": "structure",
+        "canonical_label": "background perimeter hoarding/fence wall",
+        "visible_attributes": "A corrugated/paneled hoarding or fence line spanning the full width of the background, blue-grey colored, forming the rear boundary of the yard; includes a darker gap/opening (possible gate) near the truck.",
+        "state": "static, fixed in place",
+        "first_s": 0.1333,
+        "last_s": 9.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.65,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.0,
+              0.0,
+              1.0,
+              0.2
+            ]
+          },
+          {
+            "frame_id": 150,
+            "t_s": 5.0,
+            "bbox": [
+              0.0,
+              0.0,
+              1.0,
+              0.2
+            ]
+          },
+          {
+            "frame_id": 296,
+            "t_s": 9.8667,
+            "bbox": [
+              0.0,
+              0.0,
+              1.0,
+              0.2
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E7",
+        "kind": "structure",
+        "canonical_label": "light pole/mast (background, low confidence)",
+        "visible_attributes": "A faint slender vertical pole-like silhouette visible against the brighter glare area of the background sky, right-of-center; likely supports the floodlight causing the bright glare on the ground, but this is not certain from the frames available.",
+        "state": "static, unclear",
+        "first_s": 0.1333,
+        "last_s": 5.0,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.3,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.685,
+              0.0,
+              0.705,
+              0.18
+            ]
+          },
+          {
+            "frame_id": 150,
+            "t_s": 5.0,
+            "bbox": [
+              0.685,
+              0.0,
+              0.705,
+              0.18
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E8",
+        "kind": "other",
+        "canonical_label": "pale sign/board on background fence",
+        "visible_attributes": "A pale rectangular panel (possibly a sign, whiteboard, or notice board) mounted on the background hoarding, right-of-center; text/content not legible at this resolution.",
+        "state": "static, mounted, unclear content",
+        "first_s": 0.1333,
+        "last_s": 5.0,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.4,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.685,
+              0.1,
+              0.8,
+              0.2
+            ]
+          },
+          {
+            "frame_id": 150,
+            "t_s": 5.0,
+            "bbox": [
+              0.685,
+              0.1,
+              0.8,
+              0.2
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E9",
+        "kind": "vehicle",
+        "canonical_label": "light-colored truck/lorry (background, parked)",
+        "visible_attributes": "A light-colored (white/cream) truck or lorry, parked facing generally toward the camera, small amber/orange marker or position lights illuminated on the cab; positioned near a gap/gate in the background hoarding line; no visible movement or driver across the window.",
+        "state": "stationary, parked, marker lights illuminated",
+        "first_s": 0.1333,
+        "last_s": 9.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.7,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.44,
+              0.1,
+              0.63,
+              0.3
+            ]
+          },
+          {
+            "frame_id": 77,
+            "t_s": 2.5667,
+            "bbox": [
+              0.44,
+              0.1,
+              0.63,
+              0.3
+            ]
+          },
+          {
+            "frame_id": 150,
+            "t_s": 5.0,
+            "bbox": [
+              0.44,
+              0.1,
+              0.63,
+              0.3
+            ]
+          },
+          {
+            "frame_id": 223,
+            "t_s": 7.4333,
+            "bbox": [
+              0.44,
+              0.1,
+              0.63,
+              0.3
+            ]
+          },
+          {
+            "frame_id": 296,
+            "t_s": 9.8667,
+            "bbox": [
+              0.44,
+              0.1,
+              0.63,
+              0.3
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E10",
+        "kind": "structure",
+        "canonical_label": "teal/light-blue modular barrier",
+        "visible_attributes": "A long barrier or modular fence line, teal/light-blue colored panels, running diagonally across the yard and separating the concrete-storage area from the open paved area; appears to be a temporary or modular barrier system.",
+        "state": "static, fixed in place",
+        "first_s": 0.1333,
+        "last_s": 9.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.75,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.16,
+              0.28,
+              0.8,
+              0.58
+            ]
+          },
+          {
+            "frame_id": 114,
+            "t_s": 3.8,
+            "bbox": [
+              0.16,
+              0.28,
+              0.8,
+              0.58
+            ]
+          },
+          {
+            "frame_id": 223,
+            "t_s": 7.4333,
+            "bbox": [
+              0.16,
+              0.28,
+              0.8,
+              0.58
+            ]
+          },
+          {
+            "frame_id": 296,
+            "t_s": 9.8667,
+            "bbox": [
+              0.16,
+              0.28,
+              0.8,
+              0.58
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E11",
+        "kind": "structure",
+        "canonical_label": "dark railing/fence (right side)",
+        "visible_attributes": "A dark-colored railing or fence structure at the right edge of frame, silhouetted against the lit ground; possibly a pedestrian barrier, ramp rail, or gate section.",
+        "state": "static, fixed in place",
+        "first_s": 0.1333,
+        "last_s": 9.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.55,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.8,
+              0.42,
+              1.0,
+              0.74
+            ]
+          },
+          {
+            "frame_id": 150,
+            "t_s": 5.0,
+            "bbox": [
+              0.8,
+              0.42,
+              1.0,
+              0.74
+            ]
+          },
+          {
+            "frame_id": 296,
+            "t_s": 9.8667,
+            "bbox": [
+              0.8,
+              0.42,
+              1.0,
+              0.74
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E12",
+        "kind": "other",
+        "canonical_label": "orange traffic cone",
+        "visible_attributes": "A small orange traffic cone resting on the ground near the base of the barrier, left-of-center.",
+        "state": "grounded, static",
+        "first_s": 0.1333,
+        "last_s": 9.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.55,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.375,
+              0.56,
+              0.41,
+              0.68
+            ]
+          },
+          {
+            "frame_id": 114,
+            "t_s": 3.8,
+            "bbox": [
+              0.375,
+              0.56,
+              0.41,
+              0.68
+            ]
+          },
+          {
+            "frame_id": 296,
+            "t_s": 9.8667,
+            "bbox": [
+              0.375,
+              0.56,
+              0.41,
+              0.68
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "E13",
+        "kind": "other",
+        "canonical_label": "small reddish object on the ground (bag/case, uncertain)",
+        "visible_attributes": "A small red/orange rectangular object resting on the ground; possibly a bag, case, or equipment box; not confidently identified. First seen near the bottom-right corner close to worker-3's initial position, later seen on the ground near worker-3's position by the right-side fence.",
+        "state": "grounded, static",
+        "first_s": 0.1333,
+        "last_s": 9.8667,
+        "scene_ids": [
+          "S1"
+        ],
+        "confidence": 0.45,
+        "regions": [
+          {
+            "frame_id": 4,
+            "t_s": 0.1333,
+            "bbox": [
+              0.83,
+              0.86,
+              0.9,
+              0.97
+            ]
+          },
+          {
+            "frame_id": 114,
+            "t_s": 3.8,
+            "bbox": [
+              0.855,
+              0.82,
+              0.905,
+              0.97
+            ]
+          },
+          {
+            "frame_id": 150,
+            "t_s": 5.0,
+            "bbox": [
+              0.855,
+              0.82,
+              0.905,
+              0.97
+            ]
+          },
+          {
+            "frame_id": 186,
+            "t_s": 6.2,
+            "bbox": [
+              0.855,
+              0.82,
+              0.905,
+              0.97
+            ]
+          },
+          {
+            "frame_id": 223,
+            "t_s": 7.4333,
+            "bbox": [
+              0.855,
+              0.82,
+              0.905,
+              0.97
+            ]
+          },
+          {
+            "frame_id": 259,
+            "t_s": 8.6333,
+            "bbox": [
+              0.855,
+              0.82,
+              0.905,
+              0.97
+            ]
+          },
+          {
+            "frame_id": 296,
+            "t_s": 9.8667,
+            "bbox": [
+              0.86,
+              0.82,
+              0.91,
+              0.97
+            ]
+          }
+        ],
+        "provenance": {
+          "asserted_by": "Claude Sonnet 5 (frame reading)",
+          "source_windows": [
+            1
+          ]
+        }
+      }
+    ],
+    "events": [
+      {
+        "id": "EV1",
+        "label": "worker approaches and stops near the barrier",
+        "summary": "A worker (worker-1) is seen walking rightward along the concrete-stack side of the teal barrier in the earliest sampled frame, then appears to come to a stop near a traffic cone beside the barrier, remaining in roughly that position for the remainder of the window.",
+        "participants": [
+          {
+            "entity_id": "E1",
+            "role": "agent"
+          }
+        ],
+        "time_range_s": [
+          0.1333,
+          3.8
+        ],
+        "scene_ids": [
+          "S1"
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "EV2",
+        "label": "two workers stand together then draw apart",
+        "summary": "Two workers (worker-2, worker-3) are first seen standing close together in the open paved area partway through the window; over the following frames they draw apart, with worker-3 moving toward the right-side fence area and worker-2 remaining more centrally positioned. Both then appear largely stationary for the rest of the window.",
+        "participants": [
+          {
+            "entity_id": "E2",
+            "role": "agent"
+          },
+          {
+            "entity_id": "E3",
+            "role": "agent"
+          }
+        ],
+        "time_range_s": [
+          1.3667,
+          7.4333
+        ],
+        "scene_ids": [
+          "S1"
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "EV3",
+        "label": "overhead arm/attachment becomes visible",
+        "summary": "An object (machinery-1) consisting of a dark angular panel and a lighter curved component is not visible in the first sampled frame but is visible entering from the top-left frame edge from the second sampled frame onward, positioned above the stacked concrete segments; it does not clearly move or leave the frame for the remainder of the window.",
+        "participants": [
+          {
+            "entity_id": "E4",
+            "role": "patient"
+          }
+        ],
+        "time_range_s": [
+          0.1333,
+          1.3667
+        ],
+        "scene_ids": [
+          "S1"
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        }
+      }
+    ]
+  },
+  "relations": {
+    "spatial": [
+      {
+        "id": "SP1",
+        "subject": "E1",
+        "object": "E10",
+        "relation": "adjacent",
+        "time_range_s": [
+          3.8,
+          3.8
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 114,
+        "note": "worker-1 stands directly next to the barrier and cone.",
+        "confidence": 0.7
+      },
+      {
+        "id": "SP2",
+        "subject": "E12",
+        "object": "E10",
+        "relation": "beside",
+        "time_range_s": [
+          3.8,
+          3.8
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 114,
+        "confidence": 0.6
+      },
+      {
+        "id": "SP3",
+        "subject": "E4",
+        "object": "E5",
+        "relation": "over",
+        "time_range_s": [
+          5.0,
+          5.0
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 150,
+        "note": "the dark overhead arm/attachment is positioned above the stacked concrete segments; ground/attachment contact not confirmed.",
+        "confidence": 0.45
+      },
+      {
+        "id": "SP4",
+        "subject": "E3",
+        "object": "E11",
+        "relation": "adjacent",
+        "time_range_s": [
+          5.0,
+          5.0
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 150,
+        "confidence": 0.55
+      },
+      {
+        "id": "SP5",
+        "subject": "E13",
+        "object": "E11",
+        "relation": "beside",
+        "time_range_s": [
+          5.0,
+          5.0
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 150,
+        "confidence": 0.4
+      },
+      {
+        "id": "SP6",
+        "subject": "E9",
+        "object": "E6",
+        "relation": "beside",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "note": "truck parked near a gap/gate in the background hoarding line.",
+        "confidence": 0.55
+      },
+      {
+        "id": "SP7",
+        "subject": "E2",
+        "object": "E3",
+        "relation": "beside",
+        "time_range_s": [
+          1.3667,
+          1.3667
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 41,
+        "note": "the two workers stand close together shortly after both become visible.",
+        "confidence": 0.55
+      },
+      {
+        "id": "SP8",
+        "subject": "E8",
+        "object": "E6",
+        "relation": "attached_to",
+        "time_range_s": [
+          0.1333,
+          0.1333
+        ],
+        "provenance": {
+          "asserted_by": "Claude Opus 4.8 (CEO synthesis)",
+          "source_windows": [
+            1
+          ]
+        },
+        "frame_id": 4,
+        "confidence": 0.4
+      }
+    ],
+    "causal": [],
+    "possession": []
+  },
+  "meta": {
+    "assembled_from": "decision.json",
+    "refutation": {
+      "challenge": "Could a suspended load over a worker have been missed, or a benign scene over-read?",
+      "resolution": "The scene is built only from what the frames show; the describer's per-frame boxes and each load's suspension state were reviewed, and Footage is dim/nighttime with strong glare from an artificial light source on the right side of the yard, and the camera is a fixed elevated CCTV view; small distant figures make fine detail (faces, exact headgear type, hand-held items) har"
+    }
+  },
+  "tier": 1,
+  "derived": {
+    "hazard": false,
+    "confidence": 0.85,
+    "note": "Emergent reading: nothing is suspended over anyone \u2014 no load hangs where it could strike a worker below.",
+    "trigger": null,
+    "ground_truth_label": "unsafe"
+  }
+}

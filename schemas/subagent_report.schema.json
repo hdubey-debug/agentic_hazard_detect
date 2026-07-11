@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "synthsite-kgxai-subagent-report-v2",
+  "title": "Per-window scene-description report",
+  "description": "What ONE Sonnet 5 subagent returns after Reading the frames of ONE window. It is a PURE SCENE DESCRIBER: it inventories everything visible — scenes, entities (with a neutral visible state and normalized boxes), geometric spatial relations, and actions — and reports its confidence. It is given no task beyond 'describe what you see': it never judges danger, safety, or any verdict, and is never told the ground-truth label. The CEO integrates all window reports into decision.json; a subagent never writes the graph.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["window_index", "time_range", "entities", "confidence"],
+  "properties": {
+    "window_index": {"type": "integer", "minimum": 1},
+    "time_range": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "number", "minimum": 0}},
+
+    "scenes": {
+      "type": "array",
+      "description": "Visible settings / phases in this window (e.g. 'a crane lift beside a flatbed trailer').",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["local_id", "label"],
+        "properties": {
+          "local_id": {"type": "string", "minLength": 1, "description": "e.g. scene-1 — unique within this report"},
+          "label": {"type": "string", "minLength": 1},
+          "visible_cues": {"type": "string"},
+          "time_range": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "number", "minimum": 0}}
+        }
+      }
+    },
+
+    "entities": {
+      "type": "array",
+      "description": "Everything visible worth naming. Box each entity on every frame you can see it.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["local_id", "kind", "canonical_label", "regions"],
+        "properties": {
+          "local_id": {"type": "string", "minLength": 1, "description": "e.g. worker-1, load-1 — unique within this report"},
+          "kind": {"enum": ["worker", "load", "rigging", "crane", "machinery", "structure", "material", "vehicle", "other"],
+                   "description": "'load' = any object being handled/lifted/moved; a neutral inventory kind, not a judgement"},
+          "canonical_label": {"type": "string", "minLength": 1},
+          "visible_attributes": {"type": "string"},
+          "state": {"type": "string", "description": "a NEUTRAL visible state. For a load, say whether it is 'suspended' (hanging off the ground from a crane/hook/rigging/sling), 'grounded' (resting on the ground, a truck bed or a surface), or 'unclear' if you cannot tell. Leave empty if the entity has no salient state."},
+          "confidence": {"type": "number", "minimum": 0, "maximum": 1, "description": "how sure you are this entity is present and correctly described"},
+          "regions": {
+            "type": "array", "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["frame_id", "t_s", "bbox"],
+              "properties": {
+                "frame_id": {"type": "integer", "minimum": 0, "description": "the frame_id from frames.json this box was read on"},
+                "t_s": {"type": "number", "minimum": 0},
+                "bbox": {"type": "array", "minItems": 4, "maxItems": 4, "items": {"type": "number", "minimum": 0, "maximum": 1}, "description": "[x1,y1,x2,y2] normalized, origin top-left"},
+                "note": {"type": "string"}
+              }
+            }
+          }
+        }
+      }
+    },
+
+    "spatial_relations": {
+      "type": "array",
+      "description": "PURELY GEOMETRIC positions between two entities — describe where things are, never what it means. 'under' = the subject is within the vertical column beneath the object.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["subject", "object", "relation"],
+        "properties": {
+          "subject": {"type": "string"},
+          "object": {"type": "string"},
+          "relation": {"enum": ["under", "over", "beside", "adjacent", "supports", "attached_to"]},
+          "frame_id": {"type": "integer", "minimum": 0},
+          "note": {"type": "string"},
+          "confidence": {"type": "number", "minimum": 0, "maximum": 1}
+        }
+      }
+    },
+
+    "possession_relations": {
+      "type": "array",
+      "description": "What handles/controls what (e.g. a crane hoists a load, a worker operates a machine).",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["controller", "controlled", "type"],
+        "properties": {
+          "controller": {"type": "string"},
+          "controlled": {"type": "string"},
+          "type": {"enum": ["hoists", "holds", "rigs", "operates", "carries"]},
+          "note": {"type": "string"}
+        }
+      }
+    },
+
+    "events": {
+      "type": "array",
+      "description": "Visible actions over time (e.g. 'the crane lifts the pipe off the trailer').",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["local_id", "summary"],
+        "properties": {
+          "local_id": {"type": "string", "minLength": 1},
+          "label": {"type": "string"},
+          "summary": {"type": "string", "minLength": 1},
+          "participants": {
+            "type": "array",
+            "items": {
+              "type": "object", "additionalProperties": false,
+              "required": ["entity", "role"],
+              "properties": {"entity": {"type": "string"}, "role": {"enum": ["agent", "patient", "instrument"]}}
+            }
+          },
+          "time_range": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "number", "minimum": 0}}
+        }
+      }
+    },
+
+    "confidence": {"type": "number", "minimum": 0, "maximum": 1, "description": "overall confidence in this window's description"},
+    "notes": {"type": "string", "description": "anything ambiguous or worth flagging about what you could and could not see"}
+  }
+}
